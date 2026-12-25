@@ -485,7 +485,7 @@ export const projectsData: Project[] = [
       'Executed GM Modular dynamic product catalog ads & localized dealer/retail demand capture',
       'Implemented GTM/GA4 custom purchase tracking and Meta Pixel + Conversions API (CAPI)'
     ],
-    testimonial: 'Ayaz brought immediate structure to our paid media and Shopify funnel—scaling monthly ad budgets with precision while holding a consistent 4.0x ROAS.',
+    testimonial: '',
     visuals: ['/images/case-study-fface-roas.svg'],
   },
   {
@@ -509,7 +509,7 @@ export const projectsData: Project[] = [
       'Generated high-ticket B2B & D2C commercial orders valued between ₹5 Lakhs and ₹13 Lakhs',
       'Drove 1,465+ verified local buyer interactions via Google Business Profile'
     ],
-    testimonial: 'Ayaz’s strategies were instrumental in our online growth. His expertise in both paid and organic channels delivered exceptional results.',
+    testimonial: '',
     visuals: [
       '/images/case-study-jaffri-ecommerce.svg',
       '/images/case-study-jaffri-ads.svg',
@@ -536,7 +536,7 @@ export const projectsData: Project[] = [
       'Lifted landing page conversion rates (CVR) by +20% and reduced bounce rates by 15%',
       'Managed ₹4.7 Lakhs in campaign spend with sustained positive client ROI'
     ],
-    testimonial: 'The acquisition campaigns and landing page CRO executed by Ayaz were a game-changer—delivering 9,452 qualified conversions while slashing our CPA by 35%.',
+    testimonial: '',
     visuals: ['/images/case-study-mtei-leads.svg'],
   },
   {
@@ -559,20 +559,32 @@ export const projectsData: Project[] = [
       'Established YouTube Search as a primary top-of-funnel D2C product discovery channel',
       'Assisted direct WooCommerce and Amazon store conversions'
     ],
-    testimonial: "Ayaz's work on our YouTube channel has been phenomenal. He built it from the ground up into a significant source of organic discovery and assisted sales.",
+    testimonial: '',
     visuals: ['/images/case-study-youtube-growth.svg'],
   },
 ];
 
 const experienceData: ExperienceItem[] = [
   {
+    id: 'exp-ameyaa',
+    role: 'Performance Marketing — Client Account Operations',
+    company: 'Ameyaa Digital',
+    period: '2026 – Present',
+    location: 'India',
+    bullets: [
+      'Managed campaign review and performance reporting across a 21-client portfolio, including Meta messaging, lead generation and sales objectives.',
+      'Reviewed lead quality, traffic and conversion signals; coordinated location-specific campaign assets and reporting for luxury kitchens, apparel and service brands.',
+      'Prepared client-level performance reviews, corrective action plans and lead-quality monitoring trackers.'
+    ]
+  },
+  {
     id: 'exp-fface',
-    role: 'Performance Marketing & E-commerce Specialist (Managing ₹35L+/Mo Combined Portfolio)',
+    role: 'Performance Marketing & E-commerce Specialist',
     company: 'FFACE (GM Modular & Decoy Luxury Perfumes) & Growth Consulting Mandates',
     period: 'Nov 2025 – Present',
     location: 'Kolkata, West Bengal, India (Pan-India & Global)',
     bullets: [
-      'Direct ₹35L+ in combined monthly paid media budgets across active D2C, retail, and growth consulting portfolios (including ₹6L+/mo flagship luxury & retail mandates for FFACE — GM Modular & Decoy Luxury Perfumes) at a sustained 4.0x–4.5x ROAS.',
+      'Managed flagship luxury and retail mandates for FFACE (GM Modular and Decoy Luxury), with ₹6L+ in monthly ad spend and historical 4.0x ROAS.',
       'Lead end-to-end Shopify e-commerce operations for Decoy Luxury, overseeing catalog merchandising, bundle/discovery set offers, and checkout CRO to grow AOV and repeat purchases.',
       'Execute multi-channel digital campaigns and dynamic product catalog ads for GM Modular to boost brand visibility, dealer inquiries, and localized retail demand.',
       'Partner with creative teams to test 3–5 weekly ad concepts (unboxing hooks, UGC angles, static carousels), combating ad fatigue and improving thumb-stop ratios.',
@@ -615,23 +627,6 @@ const experienceData: ExperienceItem[] = [
       'Automated email nurture workflows and lead segmentation in HubSpot CRM to shorten the B2B sales cycle.',
       'Directed technical SEO and content marketing initiatives, achieving 25% YoY organic traffic growth.'
     ]
-  }
-];
-
-const testimonialsData = [
-  {
-    projectId: 2,
-    logoUrl: '/images/logo-jaffri.svg',
-    quote: 'Ayaz’s strategies were instrumental in our online growth. His expertise in both paid and organic channels delivered exceptional results, helping us achieve ₹7.95L in direct GMV and 4.5x ROAS.',
-    author: 'Jaffri',
-    title: 'Founder, Jaffri Creations Fountain Decor Pvt. Ltd.'
-  },
-  {
-    projectId: 3,
-    logoUrl: '/images/logo-mtei.svg',
-    quote: 'The acquisition campaigns and landing page CRO run by Ayaz were a game-changer—delivering 9,452 qualified conversions while reducing our CPA/CPL by 35%.',
-    author: 'Admissions & Growth Director',
-    title: 'MTEI Services Pvt. Ltd.'
   }
 ];
 
@@ -1127,7 +1122,7 @@ const Header = ({
           <Logo />
           <div className="logo-text-group">
             <span className="logo-text">Ayaz Aftab</span>
-            <span className="logo-subtext">₹35L+/Mo Paid Media &amp; SEO</span>
+            <span className="logo-subtext">Independent growth partner</span>
           </div>
         </a>
 
@@ -1178,7 +1173,7 @@ const Header = ({
               ref={(el) => {
                 linkRefs.current.projects = el;
               }}
-              href="/#projects"
+              href="/#client-results"
               id="nav-link-projects"
               className={`pill-nav-link ${activeNavKey === 'projects' ? 'active' : ''}`}
             >
@@ -1206,7 +1201,7 @@ const Header = ({
             aria-label={theme === 'dark' ? 'Switch to Pearl Light Glass theme' : 'Switch to Obsidian Dark Glass theme'}
           >
             <Icon name={theme === 'dark' ? 'sun' : 'moon'} size={14} />
-            <span>{theme === 'dark' ? 'Pearl' : 'Obsidian'}</span>
+            <span>{theme === 'dark' ? 'Light' : 'Dark'}</span>
           </button>
           <button
             id="open-mobile-menu-btn"
@@ -1282,12 +1277,12 @@ const OffCanvasMenu = ({
           >
             <Icon name="home" size={18} /> Home
           </a>
-          <a href="/#impact" onClick={onClose} className="menu-link" tabIndex={isOpen ? 0 : -1}><Icon name="bar-chart-2" size={18} /> ₹35L+/Mo Proven Impact</a>
+          <a href="/#impact" onClick={onClose} className="menu-link" tabIndex={isOpen ? 0 : -1}><Icon name="bar-chart-2" size={18} /> Selected career results</a>
           <a href="/#services" onClick={onClose} className={`menu-link ${activeNavKey === 'services' && currentPath === '/' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="settings" size={18} /> Digital Marketing Services</a>
           <a href="/google-ads-freelancer-india" onClick={onClose} className={`menu-link ${currentPath === '/google-ads-freelancer-india' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="arrow-right" size={18} /> Google Ads Freelancer India</a>
           <a href="/meta-ads-freelancer-india" onClick={onClose} className={`menu-link ${currentPath === '/meta-ads-freelancer-india' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="arrow-right" size={18} /> Meta Ads Freelancer India</a>
           <a href="/digital-marketing-freelancer-in-kolkata" onClick={onClose} className={`menu-link ${currentPath === '/digital-marketing-freelancer-in-kolkata' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="arrow-right" size={18} /> Digital Marketing Kolkata</a>
-          <a href="/#projects" onClick={onClose} className={`menu-link ${activeNavKey === 'projects' && currentPath === '/' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="star" size={18} /> Case Studies</a>
+          <a href="/#client-results" onClick={onClose} className={`menu-link ${activeNavKey === 'projects' && currentPath === '/' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="star" size={18} /> Case Studies</a>
           <a href="/#india-freelancer" onClick={onClose} className="menu-link" tabIndex={isOpen ? 0 : -1}><Icon name="check-circle" size={18} /> Pan-India Industries</a>
           <a href="/#process" onClick={onClose} className="menu-link" tabIndex={isOpen ? 0 : -1}><Icon name="tool" size={18} /> 4-Step Growth System</a>
           <a href="/#experience" onClick={onClose} className={`menu-link ${activeNavKey === 'about' && currentPath === '/' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="briefcase" size={18} /> About &amp; 5.5+ Years Experience</a>
@@ -1357,80 +1352,37 @@ const OffCanvasMenu = ({
 };
 
 const Hero = () => (
-  <section id="top" className="hero">
-    <AnimatedSection className="container">
-      <div className="hero-centered-layout">
-        <div className="hero-kicker-glass">
-          <span>Kolkata HQ • Pan-India • ₹35L+/Mo Managed</span>
-        </div>
-
-        <h1 className="hero-headline-centered">
-          Ayaz Aftab — Performance Marketing &amp;<br />
-          Digital Marketing Freelancer India
-        </h1>
-
-        <p className="hero-subtitle-lead">
-          Direct-execution Google Ads freelancer India &amp; Meta Ads freelancer India (Kolkata HQ &amp; Pan-India) scaling 4.0x–4.5x ROAS, 9,452+ leads, and +20% conversion lift—request a free 24-hour growth audit.
-        </p>
-
-        <div id="impact" className="glass-metrics-grid" aria-label="Audited Performance Metrics">
-          <div className="glass-metric-card">
-            <div className="glass-metric-value">₹35L+/Mo</div>
-            <div className="glass-metric-label">Combined Ad Spend</div>
-          </div>
-          <div className="glass-metric-card">
-            <div className="glass-metric-value">4.0x–4.5x</div>
-            <div className="glass-metric-label">Sustained ROAS</div>
-          </div>
-          <div className="glass-metric-card">
-            <div className="glass-metric-value">9,452+</div>
-            <div className="glass-metric-label">Qualified Leads</div>
-          </div>
-          <div className="glass-metric-card">
-            <div className="glass-metric-value">+20%</div>
-            <div className="glass-metric-label">Store Conversion Lift</div>
-          </div>
-        </div>
-
-        <div className="hero-centered-actions">
-          <a href="#contact" id="hero-cta-audit" className="btn btn-primary">
-            <span>Request Free Growth Audit</span>
-            <Icon name="arrow-right" size={15} />
-          </a>
-          <a
-            href={WHATSAPP_URL}
-            id="hero-cta-whatsapp"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn-whatsapp"
-          >
-            <Icon name="whatsapp" size={15} />
-            <span>Chat on WhatsApp</span>
-          </a>
-          <a
-            href="/resume.pdf"
-            id="hero-cta-resume"
-            download
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn-secondary"
-          >
-            <Icon name="download" size={15} />
-            <span>Master Resume (PDF)</span>
-          </a>
-        </div>
-
-        <div className="hero-meta-strip">
-          <span>Direct Founder Collaboration</span>
-          <span>•</span>
-          <span>Verified Ad Accounts</span>
-          <span>•</span>
-          <span>Kolkata, India (Pan-India)</span>
-          <span>•</span>
-          <span>Response &lt; 2 Hours</span>
-        </div>
+  <section id="top" className="studio-hero">
+    <div className="container studio-container">
+      <div className="studio-hero-kicker"><span>Independent performance marketer</span><span>Based in India · Working globally</span></div>
+      <div className="studio-hero-title">
+        <h1>Ayaz Aftab<span>.</span></h1>
+        <span className="studio-index">EST.<br/>2021</span>
       </div>
-    </AnimatedSection>
+      <div className="studio-hero-grid">
+        <div className="studio-intro">
+          <h2>I help brands<br/>sell more.</h2>
+          <p>Performance marketing, e-commerce and analytics. I connect the ad account, the creative, the website and the actual business outcome.</p>
+          <div className="studio-actions"><a href="#contact" className="btn btn-primary">Start a project <Icon name="arrow-right" size={16}/></a><a href="#client-results" className="studio-underlined">Explore my work ↓</a></div>
+          <div className="studio-availability"><span/> Available for projects &amp; growth roles</div>
+        </div>
+        <figure className="studio-project-board">
+          <div className="studio-board-art">
+            <div className="studio-board-caption"><span>DECOY / FFACE</span><span>COMMERCE DESIGN</span></div>
+            <img className="studio-board-collection" src="/images/work/decoy-collection.webp" width="593" height="593" alt="Decoy Luxury Attar Trio collection design"/>
+            <img className="studio-board-mobile" src="/images/work/decoy-mobile.webp" width="390" height="1071" alt="Mobile product detail page design preview"/>
+          </div>
+          <figcaption>01 / Decoy Luxury — e-commerce product page concept, not a live result.</figcaption>
+        </figure>
+      </div>
+      <div className="studio-proof-strip" id="impact">
+        <div><strong>5.5+ yrs</strong><span>Hands-on experience</span></div>
+        <div><strong>4.0–4.5×</strong><span>Historical ROAS, selected accounts</span></div>
+        <div><strong>9,452</strong><span>Reported customer acquisitions</span></div>
+        <div><strong>₹6L+</strong><span>Flagship monthly ad spend</span></div>
+      </div>
+      <div className="studio-brandline"><span>SELECTED MANDATES</span><ul><li>GM Modular</li><li>Decoy Luxury</li><li>Nolte Küchen</li><li>Whispering Weaves</li><li>Bhawani Fitness</li></ul></div>
+    </div>
   </section>
 );
 
@@ -1486,79 +1438,32 @@ const ProvenImpact = () => (
   </section>
 );
 
+const serviceEditorial = [
+  { title: 'Paid acquisition', description: 'Campaign strategy, budget pacing and hands-on optimisation for Google and Meta. The goal is more meaningful demand, not more impressions.', list: ['Meta & Google Ads', 'WhatsApp and lead generation', 'Creative testing & reporting'] },
+  { title: 'E-commerce growth', description: 'Make the store convert better before increasing spend. I work across product pages, catalogues, offers and checkout.', list: ['Shopify & WooCommerce', 'Amazon storefront and catalogue', 'Conversion rate optimisation'] },
+  { title: 'Organic discovery', description: 'Build a sustainable discovery engine with useful content that matches the customer’s search intent.', list: ['Technical SEO', 'Local SEO & Google Business Profile', 'YouTube content and discovery'] },
+  { title: 'Measurement & CRO', description: 'Build the tracking and feedback loops needed to understand which campaigns actually work.', list: ['GA4, GTM & Meta CAPI', 'CRM and lead quality tracking', 'Funnel diagnostics & reporting'] }
+];
+
 const Services = () => (
-  <section id="services" aria-labelledby="services-heading">
+  <section id="services" className="editorial-services" aria-labelledby="services-heading">
     <AnimatedSection className="container">
-      <div className="section-header">
-        <span className="section-eyebrow">02 — SERVICES • DIGITAL MARKETING FREELANCER IN INDIA</span>
-        <h2 id="services-heading" className="section-title">Performance Marketing &amp; Digital Growth Services India</h2>
-        <p className="section-subtitle">
-          Direct founder collaboration with a senior performance marketing freelancer India and digital marketing freelancer India — delivering daily qualified leads, 4.0x–4.5x ROAS, and profitable store revenue without agency bloat.
-        </p>
+      <div className="editorial-section-head">
+        <div><span className="section-eyebrow">04 / WHAT I DO</span><h2 id="services-heading" className="section-title">One growth partner.<br/>Four connected disciplines.</h2></div>
+        <p>Hire me for a defined audit, campaign project or ongoing growth partnership. Work stays connected across acquisition, creative, conversion and measurement.</p>
       </div>
-
-      <div className="service-pillars-grid" aria-label="Core Digital Marketing Service Pillars">
-        {servicePagesData.map((sp, idx) => (
-          <article key={sp.slug} className="service-card">
-            <div className="service-card-top">
-              <span className="service-index">0{idx + 1} / 04</span>
-              <span className="project-badge">{sp.keyMetricBadge}</span>
-            </div>
-            <h3 className="service-card-title">
-              <a href={`/services/${sp.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
-                {sp.shortName}
-              </a>
-            </h3>
-            <p className="service-card-description">{sp.heroSummary}</p>
-            <ul className="service-list">
-              {sp.deliverables.slice(0, 3).map((del, dIdx) => (
-                <li key={dIdx} className="service-list-item">
-                  <Icon name="check" size={16} />
-                  <span>{del}</span>
-                </li>
-              ))}
-            </ul>
-            <a
-              id={`service-pillar-${sp.slug}`}
-              href={`/services/${sp.slug}`}
-              className="btn btn-primary service-card-btn"
-            >
-              <span>Explore {sp.shortName}</span>
-              <Icon name="arrow-right" size={15} />
-            </a>
+      <div className="editorial-service-list">
+        {servicePagesData.map((sp,i)=> {
+          const service=serviceEditorial[i];
+          return <article className="editorial-service" key={sp.slug}>
+            <span className="service-seq">0{i+1}</span>
+            <div className="editorial-service-title"><h3><a href={`/services/${sp.slug}`}>{service.title}</a></h3><p>{service.description}</p></div>
+            <ul>{service.list.map(x=><li key={x}>{x}</li>)}</ul>
+            <a id={`service-pillar-${sp.slug}`} href={`/services/${sp.slug}`} className="service-arrow" aria-label={`Explore ${service.title}`}>↗</a>
           </article>
-        ))}
+        })}
       </div>
-
-      <div className="services-grid" aria-label="Engagement Models">
-        {servicesData.map((service) => (
-          <div className="service-card" key={service.id}>
-            <h3 className="service-card-title">{service.title}</h3>
-            <p className="service-card-description">{service.description}</p>
-            <ul className="service-list">
-              {service.items.map((item, i) => (
-                <li key={i} className="service-list-item">
-                  <Icon name="check" size={16} />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-            <a
-              id={`${service.id}-cta`}
-              href={service.href}
-              className={`btn ${service.isWhatsapp ? 'btn-whatsapp' : 'btn-secondary'} service-card-btn`}
-              {...((service.download || service.isWhatsapp) && {
-                ...(service.download ? { download: true } : {}),
-                target: '_blank',
-                rel: 'noopener noreferrer'
-              })}
-            >
-              <Icon name={service.icon} size={15} />
-              <span>{service.cta}</span>
-            </a>
-          </div>
-        ))}
-      </div>
+      <div className="work-evidence-footer"><p>Not sure which service you need? Start with a review of your current growth funnel.</p><a href="#contact" className="btn btn-primary editorial-primary">Request a growth audit <Icon name="arrow-right" size={15}/></a></div>
     </AnimatedSection>
   </section>
 );
@@ -1635,134 +1540,36 @@ const IndiaFreelancerSection = () => (
   </section>
 );
 
+const caseEditorial = [
+  { id: 1, category: 'Paid media & commerce', metric: '4.0×', title: 'Scaling retail and D2C with disciplined media buying.', desc: 'Meta and Google acquisition, Shopify merchandising, funnel tracking and weekly creative tests.', tone: 'case-forest' },
+  { id: 2, category: 'E-commerce growth', metric: '₹7.95L', title: 'Building a multi-channel commerce engine.', desc: 'WooCommerce, Amazon listings, paid search and organic product discovery.', tone: 'case-sand' },
+  { id: 3, category: 'Lead generation & CRO', metric: '−35%', title: 'Reducing acquisition costs with focused experimentation.', desc: 'Creative tests, mobile-first landing pages and conversion-rate improvements.', tone: 'case-charcoal' },
+  { id: 4, category: 'Organic search & video', metric: '247K+', title: 'Turning useful product content into organic discovery.', desc: 'YouTube search intent, product demonstrations and content optimisation.', tone: 'case-cream' },
+];
+
 const FeaturedProjects = ({ onProjectClick }: { onProjectClick: (project: Project) => void }) => {
   const [activeFilter, setActiveFilter] = useState<'all' | 'ecommerce' | 'ppc' | 'seo'>('all');
-
-  const filteredProjects = activeFilter === 'all'
-    ? projectsData
-    : projectsData.filter((p) => p.category === activeFilter);
-
+  const filteredProjects = activeFilter === 'all' ? projectsData : projectsData.filter(p => p.category === activeFilter);
+  const filters = [{id:'all', label:'All work'}, {id:'ppc',label:'Paid media'}, {id:'ecommerce',label:'E-commerce'}, {id:'seo',label:'Organic growth'}] as const;
   return (
-    <section id="projects" aria-labelledby="projects-heading">
-      <AnimatedSection className="container">
-        <div className="section-header">
-          <span className="section-eyebrow">01 — CASE STUDIES • PERFORMANCE MARKETING FREELANCER INDIA</span>
-          <h2 id="projects-heading" className="section-title">Featured Performance Marketing &amp; E-commerce Case Studies</h2>
-          <p className="section-subtitle">
-            Detailed breakdowns of how a senior performance marketing freelancer in India scales Meta Ads, Google PMax, Shopify/WooCommerce CRO, Amazon, and YouTube SEO to ₹35L+/mo.
-          </p>
+    <section id="projects" aria-labelledby="projects-heading" className="studio-archive">
+      <div className="container studio-container">
+        <div className="studio-section-head"><p className="studio-overline">02 / CAREER CASE STUDIES</p><h2 id="projects-heading" className="section-title">A track record, not a pitch.</h2><p>Selected work across paid acquisition, e-commerce and organic discovery.</p></div>
+        <div className="filter-tabs studio-filters" role="tablist" aria-label="Filter case studies by channel">
+          {filters.map(f=><button id={`filter-${f.id}`} key={f.id} type="button" role="tab" aria-selected={activeFilter===f.id} className={`filter-tab ${activeFilter===f.id?'active':''}`} onClick={()=>setActiveFilter(f.id)}>{f.label}</button>)}
         </div>
-
-        <div className="filter-tabs" role="tablist" aria-label="Filter case studies by channel">
-          <button
-            id="filter-all"
-            type="button"
-            role="tab"
-            aria-selected={activeFilter === 'all'}
-            className={`filter-tab ${activeFilter === 'all' ? 'active' : ''}`}
-            onClick={() => setActiveFilter('all')}
-          >
-            All Case Studies ({projectsData.length})
-          </button>
-          <button
-            id="filter-ppc"
-            type="button"
-            role="tab"
-            aria-selected={activeFilter === 'ppc'}
-            className={`filter-tab ${activeFilter === 'ppc' ? 'active' : ''}`}
-            onClick={() => setActiveFilter('ppc')}
-          >
-            Paid Media &amp; CRO (Meta / Google)
-          </button>
-          <button
-            id="filter-ecommerce"
-            type="button"
-            role="tab"
-            aria-selected={activeFilter === 'ecommerce'}
-            className={`filter-tab ${activeFilter === 'ecommerce' ? 'active' : ''}`}
-            onClick={() => setActiveFilter('ecommerce')}
-          >
-            E-commerce &amp; Amazon
-          </button>
-          <button
-            id="filter-seo"
-            type="button"
-            role="tab"
-            aria-selected={activeFilter === 'seo'}
-            className={`filter-tab ${activeFilter === 'seo' ? 'active' : ''}`}
-            onClick={() => setActiveFilter('seo')}
-          >
-            Organic &amp; YouTube SEO
-          </button>
+        <div className="studio-archive-list">
+          {filteredProjects.map(project=>{
+            const c=caseEditorial.find(x=>x.id===project.id)!;
+            return <article id={`case-study-${project.id}`} key={project.id} className="studio-archive-row">
+              <span className="studio-row-index">0{project.id}</span>
+              <div><p className="studio-overline">{project.client} / {c.category}</p><h3><a href={`/case-studies/${project.slug}`}>{c.title}</a></h3><p>{c.desc}</p></div>
+              <div className="studio-archive-result"><strong>{c.metric}</strong><span>{project.id===1?'Historical ROAS':project.id===2?'Direct store GMV':project.id===3?'Acquisition cost': 'Organic YouTube views'}</span></div>
+              <a className="studio-row-arrow" href={`/case-studies/${project.slug}`} aria-label={`Read ${project.client} case study`}>↗</a>
+            </article>;
+          })}
         </div>
-
-        <div className="projects-grid">
-          {filteredProjects.map((project) => (
-            <article
-              id={`case-study-${project.id}`}
-              className="project-card"
-              key={project.id}
-            >
-              <a href={`/case-studies/${project.slug}`} className="project-image-container" aria-label={`View ${project.title} case study`}>
-                <img
-                  src={project.imageUrl}
-                  alt={`${project.title} — ${project.client} (${project.keyResult})`}
-                  className="project-image"
-                  loading="lazy"
-                  width="800"
-                  height="450"
-                />
-              </a>
-              <div className="project-content">
-                <div className="project-meta-row">
-                  <span className="project-client">{project.client}</span>
-                  <span className="project-badge">{project.keyResult}</span>
-                </div>
-                <h3 className="project-title">
-                  <a href={`/case-studies/${project.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
-                    {project.title}
-                  </a>
-                </h3>
-                <p className="project-summary">{project.summary}</p>
-
-                <ul className="project-highlights" aria-label={`Key results for ${project.title}`}>
-                  {project.results.slice(0, 3).map((res, idx) => (
-                    <li key={idx} className="project-highlight-item">
-                      <Icon name="check" size={15} />
-                      <span>{res}</span>
-                    </li>
-                  ))}
-                </ul>
-
-                <div className="project-tags">
-                  {project.tags.map((tag) => (
-                    <span key={tag} className="project-tag">{tag}</span>
-                  ))}
-                </div>
-
-                <div className="project-card-actions">
-                  <a
-                    id={`link-case-study-${project.id}`}
-                    href={`/case-studies/${project.slug}`}
-                    className="btn btn-primary project-card-btn"
-                  >
-                    <span>Full Case Study</span>
-                    <Icon name="arrow-right" size={15} />
-                  </a>
-                  <button
-                    id={`open-case-study-${project.id}`}
-                    type="button"
-                    onClick={() => onProjectClick(project)}
-                    className="btn btn-secondary project-card-btn"
-                  >
-                    <span>Quick Preview</span>
-                  </button>
-                </div>
-              </div>
-            </article>
-          ))}
-        </div>
-      </AnimatedSection>
+      </div>
     </section>
   );
 };
@@ -1794,10 +1601,10 @@ const ExperienceSection = () => (
   <section id="experience" aria-labelledby="experience-heading">
     <AnimatedSection className="container">
       <div className="section-header">
-        <span className="section-eyebrow">05 — 5.5+ YEARS DEDICATED FREELANCE EXPERIENCE</span>
-        <h2 id="experience-heading" className="section-title">Career Track Record: Senior Performance Marketer in India</h2>
+        <span className="section-eyebrow">05 / EXPERIENCE</span>
+        <h2 id="experience-heading" className="section-title">Experience that spans the funnel.</h2>
         <p className="section-subtitle">
-          Over 5.5 years of hands-on execution managing ₹35L+ combined monthly ad budgets across active brand portfolios like FFACE (GM Modular &amp; Decoy Luxury Perfumes), Jaffri Creations, and MTEI Services.
+          Five-plus years of hands-on work across agency accounts, D2C commerce, paid media and B2B acquisition.
         </p>
       </div>
       <div className="experience-list">
@@ -1825,57 +1632,180 @@ const ExperienceSection = () => (
   </section>
 );
 
-const Testimonials = ({ onProjectClick }: { onProjectClick: (project: Project) => void }) => (
+const recentClientCases = [
+  { name: 'Classy Couture', label: 'Fashion retail · Meta conversations', metric: '35.9%', caption: 'Lower cost per conversation', period: '1–21 November vs. 1–21 December 2026', description: 'Compared like-for-like enquiry campaigns and reviewed delivery, creative and budget efficiency. December recorded 474 conversations versus 409 in November, while spend decreased.', stats: [['₹12.46 → ₹7.99','Cost per conversation'],['409 → 474','Meta conversations'],['₹5,095 → ₹3,785','Media spend']] },
+  { name: 'Whispering Weaves', label: 'D2C apparel · Commerce analytics', metric: '61', caption: 'Meta-attributed website purchases', period: '25 October–23 December 2026 · 60 days', description: 'Reconciled paid landing-page traffic with cart, checkout and purchase events; compared Instagram reach and profile activity to identify where shoppers dropped off.', stats: [['5,994','Paid landing-page views'],['364 / 105','Add-to-cart / checkout events'],['87.6K','Instagram accounts reached (all traffic)']] },
+  { name: 'Nolte Küchen', label: 'Premium kitchens · Multi-location lead generation', metric: '7', caption: 'City markets managed', period: '24 December 2026 · Creative rollout', description: 'Coordinated location-specific offers, reviewed forms and delivery, and maintained city-level performance tracking. Rolled out 16 creatives across nine enabled campaigns in five cities with matching assets.', stats: [['16','New ads added'],['9','Enabled campaigns covered'],['7','Cities in reporting scope']] },
+  { name: 'Bhawani Fitness', label: 'International wellness · Meta account audit', metric: '193', caption: 'Historical messaging starts in one benchmark', period: 'Historical campaign audit · 16 December 2026', description: 'Compared campaign-level form submissions with messaging starts, reviewed creative performance and mapped separate acquisition and hiring objectives. Historical benchmark is not a claim of current efficiency or qualified enquiries.', stats: [['₹65.24','Cost per messaging start'],['56','Original Dubai form submissions'],['₹197.05','Original form CPL']] },
+];
+
+const clientResults = [
+  ['Aarohe','Meta conversations','172','₹20.57','1–21 Dec'],
+  ['Boria Bistar','Meta conversations','88','₹16.23','1–21 Dec'],
+  ['Classy Couture','Meta conversations','474','₹7.99','1–21 Dec'],
+  ['Zari & Stitch','Meta conversations','74','₹16.13','1–21 Dec'],
+  ['Sahasra','Meta conversations','61','₹12.93','1–21 Dec'],
+  ['PotPouri','Meta conversations','46','₹49.22','1–21 Dec'],
+  ['Sizzle N Dine','Meta conversations','20','₹56.08','1–21 Dec'],
+  ['Mayabini','Meta conversations','339','₹10.89','1–21 Dec'],
+  ['Roop Katha Jewellery','Meta conversations','53','₹29.22','1–21 Dec'],
+  ['Poppy Petals','Meta conversations','160','₹18.98','1–21 Dec'],
+  ['The Little Gym','Instant-form submissions','13','₹101.44','1–21 Dec'],
+  ['LB Pharmacy','Facebook page visits','1,202','₹0.94','1–21 Dec'],
+  ['Flawless Skin & Hair Care','Meta conversations','162','₹12.46','1–21 Dec'],
+  ['Rice and Revive','Meta conversations','69','₹36.79','1–21 Dec'],
+  ['Sanjus Creation','Meta engagement','4,609','₹0.09','1–21 Dec'],
+  ['BRDB Jadavpur','Facebook page visits','704','₹1.65','1–21 Nov'],
+];
+
+const RecentClientPortfolio = () => (
+  <section id="client-results" className="studio-recent" aria-labelledby="client-results-heading">
+    <div className="container studio-container">
+      <div className="studio-section-head studio-work-head"><div><p className="studio-overline">01 / SELECTED CLIENT WORK</p><h2 id="client-results-heading" className="section-title">The work.<br/>And the numbers.</h2></div><p>Recent projects, real campaign data and the decisions behind each one. Each result is a dated reporting snapshot.</p></div>
+      <div className="studio-featured-case">
+        <a className="studio-case-art studio-art-classy" href="/images/work/messaging-report.webp" target="_blank" rel="noopener noreferrer">
+          <span className="studio-art-kicker">CLASSY COUTURE / PAID SOCIAL</span>
+          <div className="studio-bar-graphic"><div><span>NOV</span><div style={{width:'100%'}}/><strong>₹12.46</strong></div><div><span>DEC</span><div style={{width:'64.13%'}}/><strong>₹7.99</strong></div></div>
+          <div className="studio-screenshot"><img src="/images/work/messaging-report.webp" width="1015" height="449" alt="Actual Ads Manager chart, 19–20 December: 31 messaging starts, ₹5.37 cost per result" loading="lazy"/></div>
+          <span className="studio-art-footer">1–21 Nov vs Dec / Ads Manager excerpt: 19–20 Dec ↗</span>
+        </a>
+        <div className="studio-feature-copy"><p className="studio-overline">Fashion retail / Meta Ads</p><h3>Classy Couture</h3><strong className="studio-main-stat">35.9<span>%</span></strong><span className="studio-result-label">Lower cost per conversation</span><p>{recentClientCases[0].description}</p><dl><div><dt>Conversations</dt><dd>409 → 474</dd></div><div><dt>Media spend</dt><dd>₹5,095 → ₹3,785</dd></div></dl><small>1–21 Nov vs. 1–21 Dec 2026. Meta-attributed conversations, not qualified sales.</small></div>
+      </div>
+      <div className="studio-featured-case studio-feature-reverse">
+        <div className="studio-case-art studio-art-weaves">
+          <div className="studio-art-kicker">WHISPERING WEAVES / FUNNEL REVIEW</div>
+          <div className="studio-funnel"><span>Paid traffic</span><div><strong>5,976</strong><small>Sales campaign landing-page views</small></div><span>↓</span><div><strong>364</strong><small>Add to cart</small></div><span>↓</span><div><strong>105</strong><small>Initiated checkout</small></div><span>↓</span><div><strong>61</strong><small>Website purchases</small></div></div>
+          <span className="studio-art-footer">60-day event counts / Stage diagram, not to scale</span>
+        </div>
+        <div className="studio-feature-copy"><p className="studio-overline">D2C apparel / Conversion analytics</p><h3>Whispering Weaves</h3><strong className="studio-main-stat">61</strong><span className="studio-result-label">Attributed website purchases</span><p>{recentClientCases[1].description}</p><dl><div><dt>Paid landing-page views</dt><dd>5,994</dd></div><div><dt>Instagram reach</dt><dd>87.6K</dd></div></dl><small>25 Oct–23 Dec 2026. Reach includes paid + organic.</small></div>
+      </div>
+      <div className="studio-secondary-work">
+        {recentClientCases.slice(2).map((c,i)=><article key={c.name} className="studio-secondary">
+          <p className="studio-overline">{i===0?'03 / MULTI-CITY LEAD GENERATION':'04 / INTERNATIONAL CAMPAIGN AUDIT'}</p><h3>{c.name}</h3>
+          <strong className="studio-secondary-metric">{c.metric}</strong><span className="studio-result-label">{c.caption}</span><p>{c.description}</p>
+          <dl>{c.stats.map(([v,l])=><div key={l}><dt>{l}</dt><dd>{v}</dd></div>)}</dl><small>{c.period}</small>
+        </article>)}
+      </div>
+      <div className="studio-port-summary">
+        <div><p className="studio-overline">AGENCY REPORTING / 1–23 DEC 2026</p><h3>Consistent reporting across 21 client rows.</h3><p>13 matched enquiry clients in the messaging snapshot.</p></div>
+        <div><strong>1,982</strong><span>Meta conversations</span></div><div><strong>₹15.47</strong><span>Blended cost / conversation</span></div>
+      </div>
+      <details className="studio-data-details">
+        <summary><span>See complete client performance ledger</span><span className="studio-details-plus" aria-hidden="true">+</span></summary>
+        <div className="client-results-table-wrap" tabIndex={0} role="region" aria-label="Client performance data"><table className="client-results-table">
+          <thead><tr><th>Client</th><th>Reported event</th><th>Results</th><th>Cost / result</th><th>Period (2026)</th></tr></thead>
+          <tbody>{clientResults.map(([name,objective,results,cpr,period])=><tr key={name}><th scope="row">{name}</th><td>{objective}</td><td className="client-result-num">{results}</td><td className="client-result-num">{cpr}</td><td>{period}</td></tr>)}</tbody>
+        </table></div>
+        <p className="client-results-note">Source: dated Meta Ads Manager reporting and December performance tracker, reviewed 22–24 December 2026. Meta conversations and forms are not verified qualified leads or sales.</p>
+        <h4>Additional project and reporting coverage</h4><p>Only verified results are shown above.</p><div className="studio-client-names">{['Special Minds','Travel Together Everywhere','TripleT','Sasaram','Iron District Gym','Senco Gold Basirhat','GM Modular','Decoy Luxury','Jaffri Creations','MTEI Services','HICO Tax Consultant'].map(name=><span key={name}>{name}</span>)}</div>
+      </details>
+    </div>
+  </section>
+);
+
+const workEvidence = [
+  {
+    number: '01', kind: 'Paid media / reporting', title: 'Classy Couture — messaging performance review',
+    detail: 'Reviewed daily messaging starts, cost per conversation and spending to identify demand and budget efficiency. Results are platform-reported, not necessarily qualified leads.',
+    image: '/images/work/messaging-report.webp', width: 1015, height: 449,
+    alt: 'Classy Couture Meta Ads Manager chart showing 31 conversations and ₹5.37 per conversation, 19–20 December 2026.',
+    badge: 'Actual report · redacted'
+  },
+  {
+    number: '02', kind: 'E-commerce / conversion audit', title: 'Whispering Weaves — visit-to-purchase funnel',
+    detail: 'Mapped landing-page views, cart additions and checkout starts to isolate funnel friction and prioritize checkout and tracking checks.',
+    image: '/images/work/commerce-funnel.webp', width: 330, height: 489,
+    alt: 'Whispering Weaves historical Ads Manager funnel columns showing cart additions, landing-page views and initiated checkouts. Account and campaign identifiers omitted.',
+    badge: 'Actual report · redacted'
+  },
+  {
+    number: '03', kind: 'Lead generation / setup', title: 'Bhawani Fitness — lead form setup audit',
+    detail: 'Reviewed conversion destination, form strategy and optimisation settings before recommending changes. The focus is lead quality, not merely cheap form submissions.',
+    image: '/images/work/lead-setup.webp', width: 602, height: 458,
+    alt: 'Anonymised Meta lead form and qualified-lead performance-goal settings.',
+    badge: 'Configuration review · redacted'
+  },
+  {
+    number: '04', kind: 'Shopify / creative & CRO', title: 'Decoy Luxury — fragrance product page concept',
+    detail: 'Created a product-page layout with a prominent product image, price hierarchy, fragrance notes, gallery and a clear purchase path. This is a design preview, not a claim of deployed results.',
+    image: '/images/work/fragrance-pdp-preview.webp', width: 1096, height: 744,
+    alt: 'Fragrance product page design preview featuring an attar set, gallery, product information and call to action.',
+    badge: 'Design preview · not live'
+  }
+];
+
+const WorkEvidence = () => (
+  <section id="work-evidence" className="section-alt" aria-labelledby="work-evidence-heading">
+    <AnimatedSection className="container">
+      <div className="section-header">
+        <span className="section-eyebrow">03 / PROOF OF WORK</span>
+        <h2 id="work-evidence-heading" className="section-title">See the work behind the numbers.</h2>
+        <p className="section-subtitle">Real work samples from recent marketing and commerce projects. Personal records, account identifiers and payment information are omitted; previews are labelled separately from live results.</p>
+      </div>
+      <div className="work-evidence-grid">
+        {workEvidence.map(item => (
+          <article className="work-evidence-card" key={item.number}>
+            <div className="work-evidence-copy">
+              <div className="work-evidence-index"><span>{item.number}</span><span>{item.kind}</span></div>
+              <h3>{item.title}</h3>
+              <p>{item.detail}</p>
+              <span className="work-evidence-badge">{item.badge}</span>
+            </div>
+            <figure className="work-evidence-figure">
+              <a href={item.image} target="_blank" rel="noopener noreferrer" aria-label={`Open work sample: ${item.title}`}>
+                <img src={item.image} width={item.width} height={item.height} alt={item.alt} loading="lazy" decoding="async" />
+              </a>
+              <figcaption>Open sample ↗</figcaption>
+            </figure>
+          </article>
+        ))}
+      </div>
+      <div className="work-evidence-footer">
+        <p>Want this level of visibility for your own business? Tell me where your funnel is stuck.</p>
+        <a href="#contact" className="btn btn-primary">Discuss your project <Icon name="arrow-right" size={15} /></a>
+      </div>
+    </AnimatedSection>
+  </section>
+);
+
+const Achievements = () => (
+  <section id="achievements" aria-labelledby="achievements-heading">
+    <AnimatedSection className="container">
+      <div className="section-header">
+        <span className="section-eyebrow">04 / SELECTED CAREER ACHIEVEMENTS</span>
+        <h2 id="achievements-heading" className="section-title">Results earned through consistent execution.</h2>
+        <p className="section-subtitle">Selected historical results from my professional experience, not promises of future performance.</p>
+      </div>
+      <div className="achievements-grid">
+        {[['5.5+ years','Hands-on digital marketing, e-commerce and acquisition.'],['₹6L+/mo','Flagship paid media portfolio managed at FFACE.'],['₹7.95L','Direct WooCommerce and Amazon GMV at Jaffri Creations.'],['−35%','Acquisition cost improvement in MTEI Services work.'],['+20%','Landing-page conversion lift through CRO at MTEI Services.'],['247K+','Organic YouTube views through product-led video content.']].map(([value, label]) => (
+          <article className="achievement-entry" key={value}><strong>{value}</strong><p>{label}</p></article>
+        ))}
+      </div>
+    </AnimatedSection>
+  </section>
+);
+
+const HomeAdditionalDetails = () => (
+  <div className="studio-extra">
+    <div className="container studio-container studio-extra-links"><a href="/resume">Full résumé &amp; certifications <span>↗</span></a><a href="/faq">Common questions <span>↗</span></a><a href="/digital-marketing-freelancer-in-kolkata">Service areas <span>↗</span></a></div>
+    <div id="process" className="studio-process-short container studio-container"><h2>How I work</h2><p>Audit first. Fix tracking and delivery. Test distinct creatives. Measure revenue and qualified enquiries, then scale with discipline.</p></div>
+    <div id="skills" className="studio-process-short container studio-container"><h2>Tools I work with</h2><p>Meta Ads · Google Ads · GA4 · GTM · Shopify · WooCommerce · Amazon · CRM · Looker Studio</p></div>
+    <div id="india-freelancer" className="studio-process-short container studio-container"><h2>India &amp; international</h2><p>Kolkata, pan-India and remote client projects. <a href="/digital-marketing-freelancer-in-kolkata">Explore service areas ↗</a></p></div>
+    <div id="testimonials" className="studio-process-short container studio-container"><h2>Client references</h2><p>Ask for a reference relevant to your project. The portfolio features documented work rather than unverified endorsements.</p></div>
+  </div>
+);
+
+const ClientReferences = () => (
   <section id="testimonials" className="section-alt" aria-labelledby="testimonials-heading">
     <AnimatedSection className="container">
       <div className="section-header">
-        <span className="section-eyebrow">06 — CLIENT ENDORSEMENTS • INDIA &amp; GLOBAL</span>
-        <h2 id="testimonials-heading" className="section-title">Trusted by Founders, Directors &amp; Growth Leaders Across India</h2>
-        <p className="section-subtitle">
-          Direct feedback on ROAS stability, lead quality, and transparent execution from leaders who hired Ayaz Aftab as their freelance growth partner.
-        </p>
+        <span className="section-eyebrow">CLIENT TRUST</span>
+        <h2 id="testimonials-heading" className="section-title">Put the work first.</h2>
+        <p className="section-subtitle">Explore the documented approach and historical results. Ask about relevant work samples and references during a project discussion.</p>
       </div>
-      <div className="testimonials-list">
-        {testimonialsData.map((testimonial) => {
-          const linkedProject = projectsData.find((p) => p.id === testimonial.projectId);
-          return (
-            <div className="testimonial-card" key={testimonial.projectId}>
-              <div>
-                <div className="testimonial-header">
-                  <img
-                    src={testimonial.logoUrl}
-                    alt={`${testimonial.author} — ${testimonial.title}`}
-                    className="testimonial-logo"
-                    width="160"
-                    height="40"
-                    loading="lazy"
-                  />
-                  <div className="stars" aria-label="5 out of 5 stars">
-                    ★★★★★
-                  </div>
-                </div>
-                <p className="testimonial-quote">&ldquo;{testimonial.quote}&rdquo;</p>
-              </div>
-              <div className="testimonial-footer">
-                <div>
-                  <p className="testimonial-author-name">{testimonial.author}</p>
-                  <p className="testimonial-author-title">{testimonial.title}</p>
-                </div>
-                {linkedProject && (
-                  <button
-                    id={`testimonial-view-project-${testimonial.projectId}`}
-                    type="button"
-                    onClick={() => onProjectClick(linkedProject)}
-                    className="view-project-link"
-                  >
-                    <span>View Case Study</span>
-                    <Icon name="arrow-right" size={14} />
-                  </button>
-                )}
-              </div>
-            </div>
-          );
-        })}
+      <div className="work-evidence-footer">
+        <p>From paid acquisition to analytics, operations and conversion optimisation, I can walk you through the trade-offs behind each case.</p>
+        <a href="#projects" className="btn btn-secondary">Explore case studies <Icon name="arrow-right" size={15} /></a>
       </div>
     </AnimatedSection>
   </section>
@@ -1886,9 +1816,9 @@ const Skills = () => (
     <AnimatedSection className="container">
       <div className="section-header">
         <span className="section-eyebrow">07 — CERTIFICATIONS &amp; TECHNICAL STACK</span>
-        <h2 id="skills-heading" className="section-title">Official Google, Meta, HubSpot &amp; Amazon Certified Freelancer</h2>
+        <h2 id="skills-heading" className="section-title">Tools, capabilities &amp; training</h2>
         <p className="section-subtitle">
-          Full-stack performance marketing, Shopify/WooCommerce store operations, and server-side analytics backed by Google, Meta, HubSpot, Amazon, and Semrush credentials.
+          My experience spans paid acquisition, store operations and analytics, supported by training across Google, Meta, HubSpot, Amazon and Semrush.
         </p>
       </div>
       <div className="skills-grid">
@@ -2097,10 +2027,10 @@ const Footer = () => {
       <AnimatedSection className="container">
         <div className="footer-split">
           <div className="footer-left">
-            <span className="section-eyebrow">09 — HIRE A PERFORMANCE MARKETING FREELANCER IN INDIA</span>
-            <h2 className="footer-title">Ready to Scale Your Brand with a Direct Growth Partner in India?</h2>
+            <span className="section-eyebrow">CONTACT / LET’S TALK</span>
+            <h2 className="footer-title">Let’s work on what matters next.</h2>
             <p className="footer-subtitle">
-              Looking to scale your Google &amp; Meta Ads, grow page-one Google organic traffic, or hire an Executive Growth Lead managing ₹35L+/mo? Reach out directly on WhatsApp or submit your website for a free 24-hour audit.
+              Tell me what you're building, what's working and what isn't. Let's find the next practical step.
             </p>
 
             <div className="contact-direct-bar">
@@ -2310,7 +2240,7 @@ const Footer = () => {
             <a href="/faq" className="footer-sublink">FAQ Directory</a>
           </nav>
           <p className="copyright">
-            &copy; {new Date().getFullYear()} Ayaz Aftab — Performance Marketing &amp; E-commerce Growth Lead (₹35L+/Mo Combined Ad Spend). All rights reserved.
+            &copy; {new Date().getFullYear()} Ayaz Aftab — Performance Marketing &amp; E-commerce. All rights reserved.
           </p>
         </div>
       </AnimatedSection>
@@ -3614,7 +3544,7 @@ const getNavKeyForLocation = (path: string, hash = ''): NavSectionKey => {
   if (path === '/') {
     if (hash === '#experience' || hash === '#skills' || hash === '#faq' || hash === '#education') return 'about';
     if (hash === '#services' || hash === '#india-freelancer' || hash === '#process') return 'services';
-    if (hash === '#projects') return 'projects';
+    if (hash === '#client-results' || hash === '#projects') return 'projects';
     if (hash === '#contact') return 'contact';
     return 'home';
   }
@@ -4037,14 +3967,13 @@ export const App = ({ initialPath }: { initialPath?: string } = {}) => {
           ) : (
             <>
               <Hero />
+              <RecentClientPortfolio />
               <FeaturedProjects onProjectClick={handleProjectClick} />
+              <WorkEvidence />
+              <Achievements />
               <Services />
-              <IndiaFreelancerSection />
-              <GrowthProcess />
               <ExperienceSection />
-              <Testimonials onProjectClick={handleProjectClick} />
-              <Skills />
-              <FAQSection />
+              <HomeAdditionalDetails />
             </>
           )}
         </div>
