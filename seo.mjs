@@ -73,6 +73,11 @@ export const pages = {
     description: 'A YouTube and organic discovery case study: product demonstrations, searchable video content and 247K+ reported organic views.',
     label: 'Jaffri YouTube Case Study', type: 'article'
   },
+  "/case-studies/classy-couture-meta-ads-case-study": {"title":"Classy Couture Meta Ads Case Study | Ayaz Aftab","description":"A like-for-like Meta messaging comparison for 1–21 November and December 2026: 474 conversations versus 409, with lower media spend.","label":"Classy Couture Case Study","type":"article"},
+  "/case-studies/whispering-weaves-ecommerce-funnel-audit": {"title":"Whispering Weaves E-commerce Funnel Audit | Ayaz Aftab","description":"A paid-media and Instagram funnel audit, measuring what happened from website traffic to cart, checkout and purchase events.","label":"Whispering Weaves Case Study","type":"article"},
+  "/case-studies/nolte-kuchen-multi-city-lead-generation": {"title":"Nolte Küchen Multi-city Lead Generation | Ayaz Aftab","description":"A coordinated Meta lead generation workflow for premium kitchens: city-level reporting, local creative rollout and delivery QA.","label":"Nolte Küchen Case Study","type":"article"},
+  "/case-studies/international-wellness-meta-campaign-audit": {"title":"International Wellness Meta Campaign Audit | Ayaz Aftab","description":"Reviewed historical Meta campaign benchmarks, objective alignment and creative performance for separate messaging and form campaigns.","label":"Bhawani Fitness Case Study","type":"article"},
+  "/case-studies/multi-client-meta-ads-reporting-case-study": {"title":"Multi-client Meta Ads Reporting Case Study | Ayaz Aftab","description":"Consistent reporting across 21 client rows, distinguishing enquiry, sales, engagement, profile visits and form objectives.","label":"Ameyaa Digital Case Study","type":"article"},
   '/faq': {
     title: 'Digital Marketing & E-commerce FAQs | Ayaz Aftab',
     description: 'Answers to common questions about working with Ayaz Aftab: Google and Meta advertising, fees, tracking, SEO and e-commerce support.',

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="AMEYAA DIGITAL / 21-CLIENT REPORTING: 1,982 META CONVERSATIONS">
+ <rect width="800" height="450" fill="#ede3d6"/>
+ <rect x="32" y="32" width="736" height="386" fill="none" stroke="#3b302b" stroke-opacity=".45"/>
+ <g fill="#3b302b" font-family="Arial, Helvetica, sans-serif">
+ <text x="58" y="70" font-size="15" letter-spacing="1.8">AMEYAA DIGITAL / 21-CLIENT REPORTING</text>
+ <path d="M58 92H742" stroke="#3b302b" stroke-opacity=".45"/>
+ <text x="54" y="237" font-size="138" font-weight="700" letter-spacing="-7">1,982</text>
+ <text x="60" y="280" font-size="21" letter-spacing="2.4" font-weight="700">META CONVERSATIONS</text>
+ <text x="60" y="323" font-size="22">₹15.47 blended cost / conversation</text>
+ <path d="M58 350H742" stroke="#3b302b" stroke-opacity=".45"/>
+ <text x="60" y="385" font-size="13" letter-spacing=".9">1–23 DEC 2026 / META-ATTRIBUTED</text>
+ </g></svg>

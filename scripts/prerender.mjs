@@ -4,30 +4,13 @@ import { fileURLToPath } from 'url';
 import { createServer } from 'vite';
 import React from 'react';
 import ReactDOMServer from 'react-dom/server';
-import { getPageSEO, getSchema, siteName, ogImage } from '../seo.mjs';
+import { getPageSEO, getSchema, siteName, ogImage, pages } from '../seo.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const rootDir = path.resolve(__dirname, '..');
 
-const routes = [
-  { path: '/', file: 'index.html' },
-  { path: '/resume', file: 'resume/index.html' },
-  { path: '/case-studies/fface-gm-modular-decoy-luxury-paid-media-ecommerce', file: 'case-studies/fface-gm-modular-decoy-luxury-paid-media-ecommerce/index.html' },
-  { path: '/case-studies/jaffri-creations-ecommerce-ppc-seo', file: 'case-studies/jaffri-creations-ecommerce-ppc-seo/index.html' },
-  { path: '/case-studies/mtei-services-meta-ads-lead-generation', file: 'case-studies/mtei-services-meta-ads-lead-generation/index.html' },
-  { path: '/case-studies/jaffri-creations-youtube-seo-organic-growth', file: 'case-studies/jaffri-creations-youtube-seo-organic-growth/index.html' },
-  { path: '/services/performance-marketing-meta-google-ads', file: 'services/performance-marketing-meta-google-ads/index.html' },
-  { path: '/services/ecommerce-growth-shopify-woocommerce-amazon', file: 'services/ecommerce-growth-shopify-woocommerce-amazon/index.html' },
-  { path: '/services/seo-local-seo-youtube-growth', file: 'services/seo-local-seo-youtube-growth/index.html' },
-  { path: '/services/ga4-gtm-capi-tracking-cro', file: 'services/ga4-gtm-capi-tracking-cro/index.html' },
-  { path: '/google-ads-freelancer-india', file: 'google-ads-freelancer-india/index.html' },
-  { path: '/meta-ads-freelancer-india', file: 'meta-ads-freelancer-india/index.html' },
-  { path: '/digital-marketing-freelancer-in-kolkata', file: 'digital-marketing-freelancer-in-kolkata/index.html' },
-  { path: '/faq', file: 'faq/index.html' },
-  { path: '/terms', file: 'terms/index.html' },
-  { path: '/privacy', file: 'privacy/index.html' },
-];
+const routes = Object.keys(pages).map(path => ({path, file: path === '/' ? 'index.html' : path.slice(1) + '/index.html'}));
 
 function escapeAttr(value) {
   return String(value).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

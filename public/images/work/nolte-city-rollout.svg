@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="NOLTE KÜCHEN / CREATIVE ROLLOUT: 16 NEW ADS">
+ <rect width="800" height="450" fill="#e8e5dd"/>
+ <rect x="32" y="32" width="736" height="386" fill="none" stroke="#272d29" stroke-opacity=".45"/>
+ <g fill="#272d29" font-family="Arial, Helvetica, sans-serif">
+ <text x="58" y="70" font-size="15" letter-spacing="1.8">NOLTE KÜCHEN / CREATIVE ROLLOUT</text>
+ <path d="M58 92H742" stroke="#272d29" stroke-opacity=".45"/>
+ <text x="54" y="237" font-size="138" font-weight="700" letter-spacing="-7">16</text>
+ <text x="60" y="280" font-size="21" letter-spacing="2.4" font-weight="700">NEW ADS</text>
+ <text x="60" y="323" font-size="22">9 campaigns · 7 city markets</text>
+ <path d="M58 350H742" stroke="#272d29" stroke-opacity=".45"/>
+ <text x="60" y="385" font-size="13" letter-spacing=".9">24 DEC 2026 / ROLLOUT DATA</text>
+ </g></svg>
