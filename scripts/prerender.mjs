@@ -4,6 +4,7 @@ import { fileURLToPath } from 'url';
 import { createServer } from 'vite';
 import React from 'react';
 import ReactDOMServer from 'react-dom/server';
+import { getPageSEO, getSchema, siteName, ogImage } from '../seo.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -27,6 +28,39 @@ const routes = [
   { path: '/terms', file: 'terms/index.html' },
   { path: '/privacy', file: 'privacy/index.html' },
 ];
+
+function escapeAttr(value) {
+  return String(value).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function applySEO(html, route) {
+  const seo = getPageSEO(route);
+  const meta = (key, content, attr = 'name') => `<meta ${attr}="${key}" content="${escapeAttr(content)}" />`;
+  const data = JSON.stringify(getSchema(route)).replace(/</g, '\\u003c');
+  // Keep ownership verification, charset, viewport and existing asset links.
+  // Regenerate only the semantic search metadata; no stale schema survives.
+  let result = html.replace(/<title>[\s\S]*?<\/title>/i, '');
+  result = result.replace(/<meta\b[^>]*\bname=["'](?:description|keywords|robots|twitter:[^"']+)["'][^>]*>/gi, '');
+  result = result.replace(/<meta\b[^>]*\bproperty=["'](?:og:[^"']+|profile:[^"']+)["'][^>]*>/gi, '');
+  result = result.replace(/<link\b[^>]*\brel=["']canonical["'][^>]*>/gi, '');
+  result = result.replace(/<script\b[^>]*\btype=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>/gi, '');
+  const tags = [
+    `<title>${escapeAttr(seo.title)}</title>`,
+    meta('description', seo.description),
+    meta('robots', 'index, follow, max-image-preview:large'),
+    `<link rel="canonical" href="${escapeAttr(seo.canonical)}" />`,
+    meta('og:type', seo.type === 'article' ? 'article' : seo.type === 'profile' ? 'profile' : 'website', 'property'),
+    meta('og:title', seo.title, 'property'), meta('og:description', seo.description, 'property'),
+    meta('og:url', seo.canonical, 'property'), meta('og:site_name', siteName, 'property'),
+    meta('og:locale', 'en_IN', 'property'), meta('og:image', ogImage, 'property'),
+    meta('og:image:width', '1200', 'property'), meta('og:image:height', '630', 'property'),
+    meta('og:image:alt', 'Ayaz Aftab portfolio', 'property'),
+    meta('twitter:card', 'summary_large_image'), meta('twitter:title', seo.title),
+    meta('twitter:description', seo.description), meta('twitter:image', ogImage),
+    `<script type="application/ld+json">${data}</script>`
+  ].join('\n    ');
+  return result.replace('</head>', `    ${tags}\n  </head>`).replace(/^[ \t]+$/gm, '');
+}
 
 async function prerender() {
   console.log('🚀 Initializing Vite SSR server for pre-rendering...');
@@ -60,7 +94,7 @@ async function prerender() {
       }
 
       const updatedHtml = htmlContent.replace(rootRegex, `<div id="root">${renderedHtml}</div>$1`);
-      fs.writeFileSync(filePath, updatedHtml, 'utf-8');
+      fs.writeFileSync(filePath, applySEO(updatedHtml, route.path), 'utf-8');
       console.log(`✓ Successfully injected SSR content (${renderedHtml.length} chars) into ${route.file}`);
     }
 

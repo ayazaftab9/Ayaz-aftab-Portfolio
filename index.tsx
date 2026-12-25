@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef, useLayoutEffect } from 'react';
 import { createRoot } from 'react-dom/client';
 import { Analytics } from '@vercel/analytics/react';
+import { getPageSEO, getSchema } from './seo.mjs';
 
 // Augment React's HTMLAttributes to support Declarative WebMCP attributes
 declare module 'react' {
@@ -1354,7 +1355,7 @@ const OffCanvasMenu = ({
 const Hero = () => (
   <section id="top" className="studio-hero">
     <div className="container studio-container">
-      <div className="studio-hero-kicker"><span>Independent performance marketer</span><span>Based in India · Working globally</span></div>
+      <div className="studio-hero-kicker"><span>Performance marketing &amp; e-commerce freelancer</span><span>Based in Kolkata, India · Working globally</span></div>
       <div className="studio-hero-title">
         <h1>Ayaz Aftab<span>.</span></h1>
         <span className="studio-index">EST.<br/>2021</span>
@@ -1362,7 +1363,7 @@ const Hero = () => (
       <div className="studio-hero-grid">
         <div className="studio-intro">
           <h2>I help brands<br/>sell more.</h2>
-          <p>Performance marketing, e-commerce and analytics. I connect the ad account, the creative, the website and the actual business outcome.</p>
+          <p>I manage Google and Meta Ads, e-commerce growth and conversion tracking. I connect the ad account, the creative, the website and the business outcome.</p>
           <div className="studio-actions"><a href="#contact" className="btn btn-primary">Start a project <Icon name="arrow-right" size={16}/></a><a href="#client-results" className="studio-underlined">Explore my work ↓</a></div>
           <div className="studio-availability"><span/> Available for projects &amp; growth roles</div>
         </div>
@@ -1789,7 +1790,7 @@ const HomeAdditionalDetails = () => (
   <div className="studio-extra">
     <div className="container studio-container studio-extra-links"><a href="/resume">Full résumé &amp; certifications <span>↗</span></a><a href="/faq">Common questions <span>↗</span></a><a href="/digital-marketing-freelancer-in-kolkata">Service areas <span>↗</span></a></div>
     <div id="process" className="studio-process-short container studio-container"><h2>How I work</h2><p>Audit first. Fix tracking and delivery. Test distinct creatives. Measure revenue and qualified enquiries, then scale with discipline.</p></div>
-    <div id="skills" className="studio-process-short container studio-container"><h2>Tools I work with</h2><p>Meta Ads · Google Ads · GA4 · GTM · Shopify · WooCommerce · Amazon · CRM · Looker Studio</p></div>
+    <div id="skills" className="studio-process-short container studio-container"><h2>Tools I work with</h2><p><a href="/meta-ads-freelancer-india">Meta Ads</a> · <a href="/google-ads-freelancer-india">Google Ads</a> · <a href="/services/ga4-gtm-capi-tracking-cro">GA4 &amp; GTM</a> · <a href="/services/ecommerce-growth-shopify-woocommerce-amazon">Shopify, WooCommerce &amp; Amazon</a> · CRM · Looker Studio</p></div>
     <div id="india-freelancer" className="studio-process-short container studio-container"><h2>India &amp; international</h2><p>Kolkata, pan-India and remote client projects. <a href="/digital-marketing-freelancer-in-kolkata">Explore service areas ↗</a></p></div>
     <div id="testimonials" className="studio-process-short container studio-container"><h2>Client references</h2><p>Ask for a reference relevant to your project. The portfolio features documented work rather than unverified endorsements.</p></div>
   </div>
@@ -3898,32 +3899,19 @@ export const App = ({ initialPath }: { initialPath?: string } = {}) => {
   useEffect(() => {
     if (typeof document === 'undefined' || routeTransitionId === 0) return;
 
-    let nextTitle = 'Ayaz Aftab — Digital Marketing Freelancer & Performance Marketing Freelancer India';
-    let nextDesc =
-      'Performance Marketing Freelancer India & Kolkata HQ Growth Lead managing ₹35L+/mo combined ad spend across Google & Meta Ads at 4.0x–4.5x ROAS.';
-
-    if (currentPath === '/resume') {
-      nextTitle = 'Ayaz Aftab Resume | Performance Marketing & E-commerce Growth Lead (₹35L+/Mo Managed)';
-    } else if (currentPath === '/faq') {
-      nextTitle = 'Frequently Asked Questions | Ayaz Aftab — Performance Marketing Freelancer India';
-    } else if (currentPath === '/terms') {
-      nextTitle = 'Terms & Conditions | Ayaz Aftab — Performance Marketing & Growth Consulting';
-    } else if (currentPath === '/privacy') {
-      nextTitle = 'Privacy Policy | Ayaz Aftab — Data Protection & Privacy Practices (DPDP Act 2023)';
-    } else if (matchedCaseStudy) {
-      nextTitle = `${matchedCaseStudy.title} | Ayaz Aftab Case Study`;
-      nextDesc = matchedCaseStudy.summary;
-    } else if (matchedService) {
-      nextTitle = matchedService.metaTitle;
-      nextDesc = matchedService.metaDescription;
-    } else if (matchedLandingPage) {
-      nextTitle = `${matchedLandingPage.navLabel} | Ayaz Aftab`;
-      nextDesc = matchedLandingPage.subtitle;
-    }
-
-    document.title = nextTitle;
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute('content', nextDesc);
+    const seo = getPageSEO(currentPath);
+    document.title = seo.title;
+    const setMeta = (selector: string, value: string) => document.querySelector(selector)?.setAttribute('content', value);
+    setMeta('meta[name="description"]', seo.description);
+    setMeta('meta[property="og:title"]', seo.title);
+    setMeta('meta[property="og:description"]', seo.description);
+    setMeta('meta[property="og:url"]', seo.canonical);
+    setMeta('meta[property="og:type"]', seo.type === 'article' ? 'article' : seo.type === 'profile' ? 'profile' : 'website');
+    setMeta('meta[name="twitter:title"]', seo.title);
+    setMeta('meta[name="twitter:description"]', seo.description);
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', seo.canonical);
+    const schema = document.querySelector('script[type="application/ld+json"]');
+    if (schema) schema.textContent = JSON.stringify(getSchema(currentPath));
   }, [currentPath, routeTransitionId, matchedCaseStudy, matchedService, matchedLandingPage]);
 
   const mainStageClass = [
