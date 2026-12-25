@@ -1,0 +1,103 @@
+// Dated, aggregate performance snapshots only. No lead-level records or account IDs.
+// The 1–21 Dec comparisons are separate from the 1–23 Dec reporting rollup.
+export const evidenceCases = [
+ {
+ id:5, slug:'classy-couture-meta-ads-case-study', category:'ppc', client:'Classy Couture',
+ title:'Classy Couture: more conversations at 35.9% lower cost',
+ imageUrl:'/images/work/messaging-report.webp', keyResult:'35.9% lower cost per conversation',
+ summary:'A like-for-like Meta messaging comparison for 1–21 November and December 2026: 474 conversations versus 409, with lower media spend.',
+ tags:['Meta Ads','WhatsApp enquiries','Fashion retail','Campaign reporting'],
+ challenge:'Generate more fashion enquiries without relying on higher spend. Compare the same number of days and the same result type before recommending changes.',
+ role:'Reviewed the paid social account, campaign results and reporting periods; prepared performance summaries for the client.',
+ strategy:'Evaluate spend, conversation starts and cost per conversation together. Avoid calling a conversation a sale or a qualified lead.',
+ execution:'Reviewed campaign performance and prepared a separate 19–20 December Ads Manager chart. The two-day snapshot showed 31 messaging starts at ₹5.37 per result; it is not the full-month comparison.',
+ results:['409 → 474 messaging starts (+15.9%)','₹12.46 → ₹7.99 cost per conversation (−35.9%)','₹5,095.45 → ₹3,785.14 spend (−25.7%)'],
+ testimonial:'', visuals:['/images/work/messaging-report.webp'],
+ evidence:{period:'1–21 Nov vs 1–21 Dec 2026',columns:['Metric','November','December'],rows:[['Meta conversations','409','474'],['Media spend','₹5,095.45','₹3,785.14'],['Cost per conversation','₹12.46','₹7.99']],note:'Source: Meta Ads Manager dated comparison, reviewed 22 December 2026. Cost per conversation uses spend divided by reported conversations. Qualification and purchase outcomes were not established.'},
+ editorial:{category:'Fashion retail · messaging',metric:'−35.9%',label:'Cost per conversation'}
+ },
+ {
+ id:6, slug:'whispering-weaves-ecommerce-funnel-audit', category:'ecommerce', client:'Whispering Weaves',
+ title:'Whispering Weaves: separating traffic from conversion',
+ imageUrl:'/images/work/commerce-funnel.webp', keyResult:'61 attributed purchases in 60 days',
+ summary:'A paid-media and Instagram funnel audit, measuring what happened from website traffic to cart, checkout and purchase events.',
+ tags:['Meta Ads','E-commerce','Funnel analytics','CRO'],
+ challenge:'Determine whether reduced sales came from a lack of visits or an inability to convert existing traffic.',
+ role:'Reviewed historical paid campaign events, Instagram insights and December performance; prepared a funnel report for the client.',
+ strategy:'Separate paid landing-page views from overall Instagram reach. Compare funnel events, using equal reporting windows, to identify the most important checkout measurement questions.',
+ execution:'The 1–23 December snapshot had more add-to-cart events than November, but fewer initiated checkouts and purchases. Recommended checking checkout friction and reconciling purchase events against store orders before increasing spend.',
+ results:['5,994 paid landing-page views (60 days)','364 add-to-cart and 105 initiated checkout events','61 attributed website purchases','87.6K Instagram accounts reached (paid + organic)','Historical audit: 2,295 ATC, 739 IC, 296 attributed purchases (23 Nov 2023–23 Dec 2026)'],
+ testimonial:'', visuals:['/images/work/commerce-funnel.webp'],
+ evidence:{period:'1–23 Nov vs 1–23 Dec 2026',columns:['Meta event','November','December'],rows:[['Add to cart','126','146'],['Initiate checkout','45','22'],['Purchase','35','11'],['Checkout events / cart events','35.7%','15.1%']],note:'Sources: Meta Ads Manager and Instagram insights, 60-day period 25 Oct–23 Dec 2026; matched November/December event review and full history. Events may repeat for the same person. The ratio is not a cohort conversion rate; neither store revenue nor all-channel website traffic was verified.'},
+ editorial:{category:'Commerce · conversion analytics',metric:'5,994',label:'Paid landing-page views'}
+ },
+ {
+ id:7, slug:'nolte-kuchen-multi-city-lead-generation', category:'ppc', client:'Nolte Küchen',
+ title:'Nolte Küchen: location-specific lead generation across seven cities',
+ imageUrl:'/images/work/nolte-city-rollout.svg', keyResult:'7 city markets in reporting scope',
+ summary:'A coordinated Meta lead generation workflow for premium kitchens: city-level reporting, local creative rollout and delivery QA.',
+ tags:['Meta lead forms','Multi-location marketing','Creative operations','Reporting'],
+ challenge:'Maintain consistent campaign measurement and location-specific messaging without mixing city offers or lead records.',
+ role:'Reviewed leads and city trackers, mapped supplied creative folders to eligible campaigns, and checked ads after publication.',
+ strategy:'Keep the seven agreed city markets separate. Match creative assets to the correct location and review payment or delivery blockers separately from performance.',
+ execution:'Rolled out new ads in five cities with matching supplied creatives. Pune and Jaipur remained within reporting coverage; no mismatched creative was substituted.',
+ results:['7 locations in reporting scope: Bengaluru, Chennai, Delhi, Hyderabad, Kochi, Pune, Jaipur','16 new ads across 9 enabled campaigns in 5 cities','Delivery checks separated active campaigns from billing-blocked campaigns'],
+ testimonial:'', visuals:[],
+ evidence:{period:'24 Dec 2026 · creative rollout',columns:['Market','New ads','Enabled campaigns covered'],rows:[['Bengaluru','4','2'],['Chennai','2','1'],['Delhi','4','2'],['Hyderabad','4','2'],['Kochi','2','2'],['Pune','Not supplied','—'],['Jaipur','Not supplied','—'],['Total','16','9']],note:'Source: dated creative rollout and Ads Manager checks, 24 December 2026. Counts describe ads added and campaigns enabled, not leads, delivery, revenue or campaign performance. No individual lead information is included.'},
+ editorial:{category:'Premium retail · multi-location',metric:'7',label:'Locations reported'}
+ },
+ {
+ id:8, slug:'international-wellness-meta-campaign-audit', category:'ppc', client:'Bhawani Fitness',
+ title:'International wellness campaign audit: distinguishing enquiries and form submissions',
+ imageUrl:'/images/work/wellness-audit.svg', keyResult:'193 historical messaging starts',
+ summary:'Reviewed historical Meta campaign benchmarks, objective alignment and creative performance for separate messaging and form campaigns.',
+ tags:['Meta Ads','Campaign audit','WhatsApp messaging','Measurement'],
+ challenge:'Identify useful historical campaign benchmarks without combining unrelated objectives or treating all enquiries as equally qualified.',
+ role:'Reviewed campaign- and ad-level reporting, historical results and delivery settings; prepared an audit and action notes.',
+ strategy:'Compare like-for-like objectives, prioritise reliable reporting windows and separate message starts from form submissions. Review customer qualification separately.',
+ execution:'Identified historical examples of messaging and form campaigns and documented their cost per reported result. The examples are historical benchmarks only, not promises of outcomes.',
+ results:['193 historical messaging starts in one benchmark at ₹65.24 per result','56 form submissions in an original Dubai benchmark at ₹197.05 per result','Separate audit of messaging and hiring objectives'],
+ testimonial:'', visuals:[],
+ evidence:{period:'Historical benchmarks reviewed 16 Dec 2026',columns:['Reported objective','Results','Cost per reported result'],rows:[['Messaging starts','193','₹65.24'],['Dubai instant form','56','₹197.05']],note:'Source: historical Meta campaign audit reviewed 16 December 2026. These distinct campaigns cannot be combined. No health-related customer information, contact details or treatment claims are included. Results do not establish current efficiency or qualified outcomes.'},
+ editorial:{category:'International wellness · audit',metric:'193',label:'Historical messaging starts'}
+ },
+ {
+ id:9, slug:'multi-client-meta-ads-reporting-case-study', category:'ppc', client:'Ameyaa Digital',
+ title:'A 21-client Meta Ads reporting workflow',
+ imageUrl:'/images/work/agency-reporting.svg', keyResult:'1,982 Meta conversations in a 23-day snapshot',
+ summary:'Consistent reporting across 21 client rows, distinguishing enquiry, sales, engagement, profile visits and form objectives.',
+ tags:['Meta Ads','Client reporting','Lead quality monitoring','Agency operations'],
+ challenge:'Keep campaign and client reporting comparable across brands with different business goals, while surfacing missing or unverified data rather than assigning zeros.',
+ role:'Maintained the client tracker, reviewed campaign metrics and built a lead-quality monitoring structure across 21 assigned client rows.',
+ strategy:'Use a consistent reporting window for each objective. Separate platform-attributed conversation starts from actual qualified leads, and show unavailable data explicitly.',
+ execution:'Reviewed November and December comparable snapshots, calculated matching cost-per-result figures, and established a tracker for valid, invalid, qualified, responded and converted dispositions. Client-side outcomes were not available for the snapshot.',
+ results:['21 named client rows in reporting scope','13 matched messaging clients, 1–23 Dec 2026','1,982 reported Meta conversations at ₹15.47 blended cost per conversation','Separate reporting for sales, forms, visits and engagement'],
+ testimonial:'', visuals:[],
+ evidence:{period:'1–23 Dec 2026 · aggregate messaging snapshot',columns:['Metric','Reported value'],rows:[['Client rows in scope','21'],['Matched messaging clients','13'],['Meta conversations','1,982'],['Blended cost per conversation','₹15.47']],note:'Source: Ameyaa Meta tracker and campaign reports, reviewed 24 December 2026. This rollup is a separate 23-day window; it must not be summed with the 1–21 December ledger. Conversation starts are not qualified leads or sales.'},
+ editorial:{category:'Agency · performance reporting',metric:'1,982',label:'Meta conversations'}
+ }
+];
+
+export const clientLedger = [
+ ['Whispering Weaves','Attributed purchases','35','11','—','—','1–23 Nov / Dec'],
+ ['Aarohe','Meta conversations','77','172','₹12.37','₹20.57','1–21 Nov / Dec'],
+ ['Boria Bistar','Meta conversations','319','88','₹8.40','₹16.23','1–21 Nov / Dec'],
+ ['Classy Couture','Meta conversations','409','474','₹12.46','₹7.99','1–21 Nov / Dec'],
+ ['Zari & Stitch','Meta conversations','—','74','—','₹16.13','1–21 Dec'],
+ ['BRDB Jadavpur','Facebook page visits','704','—','₹1.65','—','1–21 Nov'],
+ ['Sahasra','Meta conversations','72','61','₹24.19','₹12.93','1–21 Nov / Dec'],
+ ['PotPouri','Meta conversations','91','46','₹19.56','₹49.22','1–21 Nov / Dec'],
+ ['Sizzle N Dine','Meta conversations','11','20','₹63.83','₹56.08','1–21 Nov / Dec'],
+ ['Mayabini','Meta conversations','34','339','₹7.16','₹10.89','1–21 Nov / Dec'],
+ ['Roop Katha Jewellery','Meta conversations','—','53','—','₹29.22','1–21 Dec'],
+ ['Poppy Petals','Meta conversations','102','160','₹18.46','₹18.98','1–21 Nov / Dec'],
+ ['The Little Gym','Instant-form submissions','—','13','—','₹101.44','1–21 Dec'],
+ ['TripleT','Mapping not verified','—','—','—','—','Not available'],
+ ['LB Pharmacy','Facebook page visits','—','1,202','—','₹0.94','1–21 Dec'],
+ ['Sasaram','Mapping not verified','—','—','—','—','Not available'],
+ ['Iron District Gym','Mapping not verified','—','—','—','—','Not available'],
+ ['Flawless Skin & Hair Care','Meta conversations','—','162','—','₹12.46','1–21 Dec'],
+ ['Senco Gold Basirhat','Mapping not verified','—','—','—','—','Not available'],
+ ['Rice and Revive','Meta conversations','—','69','—','₹36.79','1–21 Dec'],
+ ['Sanjus Creation','Meta engagement','—','4,609','—','₹0.09','1–21 Dec']
+];

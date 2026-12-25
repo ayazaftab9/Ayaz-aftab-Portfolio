@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef, useLayoutEffect } from 'react';
 import { createRoot } from 'react-dom/client';
 import { Analytics } from '@vercel/analytics/react';
 import { getPageSEO, getSchema } from './seo.mjs';
+import { evidenceCases, clientLedger } from './client-evidence.mjs';
 
 // Augment React's HTMLAttributes to support Declarative WebMCP attributes
 declare module 'react' {
@@ -39,6 +40,8 @@ interface Project {
   results: string[];
   testimonial: string;
   visuals: string[];
+  evidence?: { period: string; columns: string[]; rows: string[][]; note: string };
+  editorial?: { category: string; metric: string; label: string };
 }
 
 interface ExperienceItem {
@@ -563,6 +566,7 @@ export const projectsData: Project[] = [
     testimonial: '',
     visuals: ['/images/case-study-youtube-growth.svg'],
   },
+  ...evidenceCases as Project[],
 ];
 
 const experienceData: ExperienceItem[] = [
@@ -1561,11 +1565,11 @@ const FeaturedProjects = ({ onProjectClick }: { onProjectClick: (project: Projec
         </div>
         <div className="studio-archive-list">
           {filteredProjects.map(project=>{
-            const c=caseEditorial.find(x=>x.id===project.id)!;
+            const c=caseEditorial.find(x=>x.id===project.id) || {category:project.editorial?.category || project.category, title:project.title, desc:project.summary, metric:project.editorial?.metric || project.keyResult};
             return <article id={`case-study-${project.id}`} key={project.id} className="studio-archive-row">
               <span className="studio-row-index">0{project.id}</span>
               <div><p className="studio-overline">{project.client} / {c.category}</p><h3><a href={`/case-studies/${project.slug}`}>{c.title}</a></h3><p>{c.desc}</p></div>
-              <div className="studio-archive-result"><strong>{c.metric}</strong><span>{project.id===1?'Historical ROAS':project.id===2?'Direct store GMV':project.id===3?'Acquisition cost': 'Organic YouTube views'}</span></div>
+              <div className="studio-archive-result"><strong>{c.metric}</strong><span>{project.editorial?.label || (project.id===1?'Historical ROAS':project.id===2?'Direct store GMV':project.id===3?'Acquisition cost': 'Organic YouTube views')}</span></div>
               <a className="studio-row-arrow" href={`/case-studies/${project.slug}`} aria-label={`Read ${project.client} case study`}>↗</a>
             </article>;
           })}
@@ -1640,25 +1644,6 @@ const recentClientCases = [
   { name: 'Bhawani Fitness', label: 'International wellness · Meta account audit', metric: '193', caption: 'Historical messaging starts in one benchmark', period: 'Historical campaign audit · 16 December 2026', description: 'Compared campaign-level form submissions with messaging starts, reviewed creative performance and mapped separate acquisition and hiring objectives. Historical benchmark is not a claim of current efficiency or qualified enquiries.', stats: [['₹65.24','Cost per messaging start'],['56','Original Dubai form submissions'],['₹197.05','Original form CPL']] },
 ];
 
-const clientResults = [
-  ['Aarohe','Meta conversations','172','₹20.57','1–21 Dec'],
-  ['Boria Bistar','Meta conversations','88','₹16.23','1–21 Dec'],
-  ['Classy Couture','Meta conversations','474','₹7.99','1–21 Dec'],
-  ['Zari & Stitch','Meta conversations','74','₹16.13','1–21 Dec'],
-  ['Sahasra','Meta conversations','61','₹12.93','1–21 Dec'],
-  ['PotPouri','Meta conversations','46','₹49.22','1–21 Dec'],
-  ['Sizzle N Dine','Meta conversations','20','₹56.08','1–21 Dec'],
-  ['Mayabini','Meta conversations','339','₹10.89','1–21 Dec'],
-  ['Roop Katha Jewellery','Meta conversations','53','₹29.22','1–21 Dec'],
-  ['Poppy Petals','Meta conversations','160','₹18.98','1–21 Dec'],
-  ['The Little Gym','Instant-form submissions','13','₹101.44','1–21 Dec'],
-  ['LB Pharmacy','Facebook page visits','1,202','₹0.94','1–21 Dec'],
-  ['Flawless Skin & Hair Care','Meta conversations','162','₹12.46','1–21 Dec'],
-  ['Rice and Revive','Meta conversations','69','₹36.79','1–21 Dec'],
-  ['Sanjus Creation','Meta engagement','4,609','₹0.09','1–21 Dec'],
-  ['BRDB Jadavpur','Facebook page visits','704','₹1.65','1–21 Nov'],
-];
-
 const RecentClientPortfolio = () => (
   <section id="client-results" className="studio-recent" aria-labelledby="client-results-heading">
     <div className="container studio-container">
@@ -1670,7 +1655,7 @@ const RecentClientPortfolio = () => (
           <div className="studio-screenshot"><img src="/images/work/messaging-report.webp" width="1015" height="449" alt="Actual Ads Manager chart, 19–20 December: 31 messaging starts, ₹5.37 cost per result" loading="lazy"/></div>
           <span className="studio-art-footer">1–21 Nov vs Dec / Ads Manager excerpt: 19–20 Dec ↗</span>
         </a>
-        <div className="studio-feature-copy"><p className="studio-overline">Fashion retail / Meta Ads</p><h3>Classy Couture</h3><strong className="studio-main-stat">35.9<span>%</span></strong><span className="studio-result-label">Lower cost per conversation</span><p>{recentClientCases[0].description}</p><dl><div><dt>Conversations</dt><dd>409 → 474</dd></div><div><dt>Media spend</dt><dd>₹5,095 → ₹3,785</dd></div></dl><small>1–21 Nov vs. 1–21 Dec 2026. Meta-attributed conversations, not qualified sales.</small></div>
+        <div className="studio-feature-copy"><p className="studio-overline">Fashion retail / Meta Ads</p><h3>Classy Couture</h3><strong className="studio-main-stat">35.9<span>%</span></strong><span className="studio-result-label">Lower cost per conversation</span><p>{recentClientCases[0].description}</p><dl><div><dt>Conversations</dt><dd>409 → 474</dd></div><div><dt>Media spend</dt><dd>₹5,095 → ₹3,785</dd></div></dl><small>1–21 Nov vs. 1–21 Dec 2026. Meta-attributed conversations, not qualified sales.</small><a className="studio-underlined" href="/case-studies/classy-couture-meta-ads-case-study">Read the case study ↗</a></div>
       </div>
       <div className="studio-featured-case studio-feature-reverse">
         <div className="studio-case-art studio-art-weaves">
@@ -1678,27 +1663,27 @@ const RecentClientPortfolio = () => (
           <div className="studio-funnel"><span>Paid traffic</span><div><strong>5,976</strong><small>Sales campaign landing-page views</small></div><span>↓</span><div><strong>364</strong><small>Add to cart</small></div><span>↓</span><div><strong>105</strong><small>Initiated checkout</small></div><span>↓</span><div><strong>61</strong><small>Website purchases</small></div></div>
           <span className="studio-art-footer">60-day event counts / Stage diagram, not to scale</span>
         </div>
-        <div className="studio-feature-copy"><p className="studio-overline">D2C apparel / Conversion analytics</p><h3>Whispering Weaves</h3><strong className="studio-main-stat">61</strong><span className="studio-result-label">Attributed website purchases</span><p>{recentClientCases[1].description}</p><dl><div><dt>Paid landing-page views</dt><dd>5,994</dd></div><div><dt>Instagram reach</dt><dd>87.6K</dd></div></dl><small>25 Oct–23 Dec 2026. Reach includes paid + organic.</small></div>
+        <div className="studio-feature-copy"><p className="studio-overline">D2C apparel / Conversion analytics</p><h3>Whispering Weaves</h3><strong className="studio-main-stat">61</strong><span className="studio-result-label">Attributed website purchases</span><p>{recentClientCases[1].description}</p><dl><div><dt>Paid landing-page views</dt><dd>5,994</dd></div><div><dt>Instagram reach</dt><dd>87.6K</dd></div></dl><small>25 Oct–23 Dec 2026. Reach includes paid + organic.</small><a className="studio-underlined" href="/case-studies/whispering-weaves-ecommerce-funnel-audit">Read the funnel audit ↗</a></div>
       </div>
       <div className="studio-secondary-work">
         {recentClientCases.slice(2).map((c,i)=><article key={c.name} className="studio-secondary">
           <p className="studio-overline">{i===0?'03 / MULTI-CITY LEAD GENERATION':'04 / INTERNATIONAL CAMPAIGN AUDIT'}</p><h3>{c.name}</h3>
           <strong className="studio-secondary-metric">{c.metric}</strong><span className="studio-result-label">{c.caption}</span><p>{c.description}</p>
-          <dl>{c.stats.map(([v,l])=><div key={l}><dt>{l}</dt><dd>{v}</dd></div>)}</dl><small>{c.period}</small>
+          <dl>{c.stats.map(([v,l])=><div key={l}><dt>{l}</dt><dd>{v}</dd></div>)}</dl><small>{c.period}</small><a className="studio-underlined" href={`/case-studies/${evidenceCases[i+2].slug}`}>Read the case study ↗</a>
         </article>)}
       </div>
       <div className="studio-port-summary">
-        <div><p className="studio-overline">AGENCY REPORTING / 1–23 DEC 2026</p><h3>Consistent reporting across 21 client rows.</h3><p>13 matched enquiry clients in the messaging snapshot.</p></div>
+        <div><p className="studio-overline">AGENCY REPORTING / 1–23 DEC 2026</p><h3>Consistent reporting across 21 client rows.</h3><p>13 matched enquiry clients in the messaging snapshot.</p><a className="studio-underlined" href="/case-studies/multi-client-meta-ads-reporting-case-study">Explore the reporting methodology ↗</a></div>
         <div><strong>1,982</strong><span>Meta conversations</span></div><div><strong>₹15.47</strong><span>Blended cost / conversation</span></div>
       </div>
       <details className="studio-data-details">
-        <summary><span>See complete client performance ledger</span><span className="studio-details-plus" aria-hidden="true">+</span></summary>
+        <summary><span>Explore all 21 client reporting rows</span><span className="studio-details-plus" aria-hidden="true">+</span></summary>
         <div className="client-results-table-wrap" tabIndex={0} role="region" aria-label="Client performance data"><table className="client-results-table">
-          <thead><tr><th>Client</th><th>Reported event</th><th>Results</th><th>Cost / result</th><th>Period (2026)</th></tr></thead>
-          <tbody>{clientResults.map(([name,objective,results,cpr,period])=><tr key={name}><th scope="row">{name}</th><td>{objective}</td><td className="client-result-num">{results}</td><td className="client-result-num">{cpr}</td><td>{period}</td></tr>)}</tbody>
+          <thead><tr><th>Client</th><th>Reported event</th><th>Nov results</th><th>Dec results</th><th>Nov cost / result</th><th>Dec cost / result</th><th>Period (2026)</th></tr></thead>
+          <tbody>{clientLedger.map(([name,objective,nov,dec,nCost,dCost,period])=><tr key={name}><th scope="row">{name}</th><td>{objective}</td>{[nov,dec,nCost,dCost].map((v,j)=><td className="client-result-num" key={j}>{v}</td>)}<td>{period}</td></tr>)}</tbody>
         </table></div>
-        <p className="client-results-note">Source: dated Meta Ads Manager reporting and December performance tracker, reviewed 22–24 December 2026. Meta conversations and forms are not verified qualified leads or sales.</p>
-        <h4>Additional project and reporting coverage</h4><p>Only verified results are shown above.</p><div className="studio-client-names">{['Special Minds','Travel Together Everywhere','TripleT','Sasaram','Iron District Gym','Senco Gold Basirhat','GM Modular','Decoy Luxury','Jaffri Creations','MTEI Services','HICO Tax Consultant'].map(name=><span key={name}>{name}</span>)}</div>
+        <p className="client-results-note">Source: dated Meta Ads Manager reporting and December performance tracker, reviewed 22–24 December 2026. A dash means no comparable verified figure, not zero. Meta conversations and forms are not verified qualified leads or sales. These matched periods are separate from the 23-day rollup.</p>
+        <h4>Additional project and reporting coverage</h4><p>Broader work includes e-commerce store operations, local advertising, campaign preparation and historical acquisition. Named projects without comparable results are not assigned invented figures.</p><div className="studio-client-names">{['Special Minds','Travel Together Everywhere','Nolte Küchen','Bhawani Fitness','GM Modular','Decoy Luxury','Jaffri Creations','MTEI Services','HICO Tax Consultant'].map(name=><span key={name}>{name}</span>)}</div>
       </details>
     </div>
   </section>
@@ -2408,7 +2393,7 @@ const ProjectModal = ({ project, onClose }: { project: Project | null; onClose: 
 };
 
 const CaseStudyPage = ({ project }: { project: Project }) => {
-  const relatedProjects = projectsData.filter((p) => p.id !== project.id);
+  const relatedProjects = projectsData.filter((p) => p.id !== project.id).sort((a,b) => Number(b.category === project.category) - Number(a.category === project.category)).slice(0,4);
 
   return (
     <>
@@ -2475,8 +2460,17 @@ const CaseStudyPage = ({ project }: { project: Project }) => {
                 </div>
               )}
 
-              <div className="modal-section" style={{ marginTop: '2rem', marginBottom: 0 }}>
-                <h2 className="modal-section-title">6. Campaign Performance Visuals</h2>
+              {project.evidence && <section className="modal-section" aria-label="Dated campaign evidence">
+                <h2 className="modal-section-title">Performance evidence</h2>
+                <p className="studio-overline">{project.evidence.period}</p>
+                <div className="client-results-table-wrap" tabIndex={0} role="region" aria-label="Performance metrics">
+                <table className="client-results-table"><thead><tr>{project.evidence.columns.map(c=><th key={c}>{c}</th>)}</tr></thead><tbody>
+                {project.evidence.rows.map(([label,...values])=><tr key={label}><th scope="row">{label}</th>{values.map((v,i)=><td key={i}>{v}</td>)}</tr>)}
+                </tbody></table></div><p className="client-results-note">{project.evidence.note}</p>
+                {project.id===9 && <><h3>Client-by-client reporting coverage</h3><div className="client-results-table-wrap" tabIndex={0} role="region" aria-label="21 client reporting rows"><table className="client-results-table"><thead><tr>{['Client','Result type','Nov results','Dec results','Nov cost','Dec cost','Period'].map(c=><th key={c}>{c}</th>)}</tr></thead><tbody>{clientLedger.map(([name,...values])=><tr key={name}><th scope="row">{name}</th>{values.map((v,i)=><td key={i}>{v}</td>)}</tr>)}</tbody></table></div><p className="client-results-note">A dash means no verified comparable figure, not zero. Results have different objectives and cannot be added together.</p></>}
+              </section>}
+              {project.visuals.length>0 && <div className="modal-section" style={{ marginTop: '2rem', marginBottom: 0 }}>
+                <h2 className="modal-section-title">Campaign Performance Visuals</h2>
                 <div className="visuals-stack">
                   {project.visuals.map((vis, idx) => (
                     <img
@@ -2490,7 +2484,7 @@ const CaseStudyPage = ({ project }: { project: Project }) => {
                     />
                   ))}
                 </div>
-              </div>
+              </div>}
             </div>
 
             <aside className="modal-sidebar" aria-label="Verified Key Results">
@@ -2537,7 +2531,7 @@ const CaseStudyPage = ({ project }: { project: Project }) => {
                 <a href={`/case-studies/${rel.slug}`} className="project-image-container">
                   <img
                     src={rel.imageUrl}
-                    alt={`${rel.title} — ${rel.client}`}
+                    alt={`${rel.client} — ${rel.keyResult}`}
                     className="project-image"
                     loading="lazy"
                     width="800"
@@ -3106,7 +3100,7 @@ const PrivacyPolicyPage = () => {
 };
 
 const ServiceLandingPage = ({ service }: { service: ServicePageData }) => {
-  const relatedStudies = projectsData.filter((p) => service.relatedCaseStudyIds.includes(p.id));
+  const relatedStudies = projectsData.filter((p) => service.relatedCaseStudyIds.includes(p.id) || (service.slug.includes('performance-marketing') && [5,7,8,9].includes(p.id)) || (service.slug.includes('ecommerce-growth') && p.id===6) || (service.slug.includes('tracking-cro') && p.id===6));
   const otherServices = servicePagesData.filter((s) => s.slug !== service.slug);
 
   return (
@@ -3239,7 +3233,7 @@ const ServiceLandingPage = ({ service }: { service: ServicePageData }) => {
                 <a href={`/case-studies/${rel.slug}`} className="project-image-container">
                   <img
                     src={rel.imageUrl}
-                    alt={`${rel.title} — ${rel.client}`}
+                    alt={`${rel.client} — ${rel.keyResult}`}
                     className="project-image"
                     loading="lazy"
                     width="800"
@@ -3292,7 +3286,7 @@ const ServiceLandingPage = ({ service }: { service: ServicePageData }) => {
 };
 
 const DedicatedLandingPage = ({ page }: { page: LandingPageData }) => {
-  const relatedStudies = projectsData.filter((p) => page.relatedCaseStudyIds.includes(p.id));
+  const relatedStudies = projectsData.filter((p) => page.relatedCaseStudyIds.includes(p.id) || (page.slug==='meta-ads-freelancer-india' && [5,7,9].includes(p.id)));
   const siblingPages = dedicatedLandingPagesData.filter((l) => l.slug !== page.slug);
   const relatedServices = servicePagesData.filter((s) => page.relatedServiceSlugs.includes(s.slug));
 
@@ -3467,7 +3461,7 @@ const DedicatedLandingPage = ({ page }: { page: LandingPageData }) => {
                 <a href={`/case-studies/${rel.slug}`} className="project-image-container">
                   <img
                     src={rel.imageUrl}
-                    alt={`${rel.title} — ${rel.client}`}
+                    alt={`${rel.client} — ${rel.keyResult}`}
                     className="project-image"
                     loading="lazy"
                     width="800"
