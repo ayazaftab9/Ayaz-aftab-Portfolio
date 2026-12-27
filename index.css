@@ -195,12 +195,12 @@ body.no-scroll {
   0% {
     opacity: 0.22;
     transform: translate3d(0, 12px, 0) scale(0.995);
-    filter: blur(6px);
+
   }
   100% {
     opacity: 1;
     transform: translate3d(0, 0, 0) scale(1);
-    filter: blur(0);
+
   }
 }
 
@@ -208,12 +208,12 @@ body.no-scroll {
   0% {
     opacity: 0.62;
     transform: translate3d(0, 8px, 0);
-    filter: blur(3.5px);
+
   }
   100% {
     opacity: 1;
     transform: translate3d(0, 0, 0);
-    filter: blur(0);
+
   }
 }
 
@@ -390,8 +390,8 @@ section {
   min-height: 2.9rem;
   padding: 0.34rem 0.42rem;
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.78) 0%, rgba(255, 255, 255, 0.5) 100%);
-  backdrop-filter: blur(28px) saturate(200%);
-  -webkit-backdrop-filter: blur(28px) saturate(200%);
+
+
   border: 1px solid rgba(0, 0, 0, 0.085);
   border-radius: var(--radius-pill);
   box-shadow:
@@ -560,8 +560,8 @@ section {
   padding: 0 0.82rem;
   border-radius: var(--radius-pill);
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.82) 0%, rgba(255, 255, 255, 0.56) 100%);
-  backdrop-filter: blur(22px) saturate(190%);
-  -webkit-backdrop-filter: blur(22px) saturate(190%);
+
+
   border: 1px solid rgba(12, 12, 14, 0.1);
   color: var(--text-primary);
   font-size: 0.74rem;
@@ -592,8 +592,8 @@ section {
   width: 2.4rem;
   height: 2.4rem;
   background: var(--glass-card-bg);
-  backdrop-filter: blur(22px) saturate(190%);
-  -webkit-backdrop-filter: blur(22px) saturate(190%);
+
+
   border: var(--glass-card-border);
   border-radius: 50%;
   color: var(--text-primary);
@@ -684,8 +684,8 @@ section {
 
 .btn-whatsapp {
   background: var(--bg-surface-elevated);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+
+
   color: var(--text-primary);
   border-color: var(--border-strong);
   box-shadow: var(--shadow-sm);
@@ -699,8 +699,8 @@ section {
 
 .btn-secondary {
   background-color: var(--bg-surface);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+
+
   color: var(--text-primary);
   border-color: var(--border-default);
   box-shadow: var(--shadow-sm);
@@ -727,8 +727,8 @@ section {
   position: fixed;
   inset: 0;
   background-color: rgba(11, 11, 14, 0.45);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
+
+
   z-index: 200;
   opacity: 0;
   visibility: hidden;
@@ -753,8 +753,8 @@ section {
   width: min(320px, 86vw);
   height: 100dvh;
   background-color: var(--bg-glass-strong);
-  backdrop-filter: blur(32px) saturate(200%);
-  -webkit-backdrop-filter: blur(32px) saturate(200%);
+
+
   border-left: var(--glass-card-border);
   box-shadow: var(--shadow-lg), var(--glass-specular);
   padding: 1.25rem;
@@ -780,8 +780,8 @@ section {
 
 .close-menu-btn {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(16px) saturate(180%);
-  -webkit-backdrop-filter: blur(16px) saturate(180%);
+
+
   border: var(--glass-card-border);
   box-shadow: var(--glass-card-shadow);
   color: var(--text-primary);
@@ -865,8 +865,8 @@ section {
   max-width: 100%;
   border-radius: var(--radius-pill);
   background: rgba(255, 255, 255, 0.48);
-  backdrop-filter: blur(20px) saturate(180%);
-  -webkit-backdrop-filter: blur(20px) saturate(180%);
+
+
   border: 1px solid rgba(0, 0, 0, 0.11);
   box-shadow:
     0 4px 14px -3px rgba(0, 0, 0, 0.04),
@@ -933,8 +933,8 @@ section {
 
 .glass-metric-card {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(28px) saturate(195%);
-  -webkit-backdrop-filter: blur(28px) saturate(195%);
+
+
   border: var(--glass-card-border);
   border-radius: 16px;
   padding: 1.65rem 0.85rem;
@@ -1023,8 +1023,8 @@ section {
 /* Right Column / Mobile Above-the-Fold 2x2 Architectural Bento Panel */
 .hero-bento-panel {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(28px) saturate(180%);
-  -webkit-backdrop-filter: blur(28px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   padding: clamp(1.1rem, 2.5vw, 1.5rem);
@@ -1054,8 +1054,8 @@ section {
 
 .info-card {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   padding: clamp(0.9rem, 2vw, 1.2rem);
@@ -1133,14 +1133,14 @@ section {
   border-radius: var(--radius-pill);
   border: var(--glass-card-border);
   background: var(--glass-card-bg);
-  backdrop-filter: blur(20px) saturate(180%);
-  -webkit-backdrop-filter: blur(20px) saturate(180%);
+
+
   color: var(--text-secondary);
   cursor: pointer;
   white-space: nowrap;
   flex-shrink: 0;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
-  transition: all var(--transition-fast);
+  transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast);
 }
 
 .filter-tab.active {
@@ -1170,8 +1170,8 @@ section {
 
 .project-card {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   overflow: hidden;
@@ -1247,8 +1247,8 @@ section {
   line-height: 1.35;
   text-align: left;
   border-radius: var(--radius-pill);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+
+
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
 
@@ -1321,8 +1321,8 @@ section {
   border: 1px solid rgba(0, 0, 0, 0.08);
   padding: 0.18rem 0.55rem;
   border-radius: var(--radius-pill);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+
+
 }
 
 [data-theme='dark'] .project-tag {
@@ -1373,8 +1373,8 @@ section {
 
 .service-card {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   padding: clamp(1.2rem, 2.5vw, 1.65rem);
@@ -1472,8 +1472,8 @@ section {
 
 .industry-cell {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   padding: 1.2rem 1.3rem;
@@ -1536,10 +1536,10 @@ section {
   border-radius: var(--radius-pill);
   white-space: nowrap;
   flex-shrink: 0;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+
+
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
-  transition: all var(--transition-fast);
+  transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast);
 }
 
 [data-theme='dark'] .india-seo-pill {
@@ -1581,8 +1581,8 @@ section {
 
 .dedicated-hub-card {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   padding: 1.25rem 1.35rem;
@@ -1623,8 +1623,8 @@ section {
   min-width: 0;
   max-width: 100%;
   background: var(--glass-card-bg);
-  backdrop-filter: blur(20px) saturate(180%);
-  -webkit-backdrop-filter: blur(20px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   box-shadow: var(--glass-card-shadow);
@@ -1651,8 +1651,8 @@ section {
 
 .process-card {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   padding: 1.35rem;
@@ -1698,8 +1698,8 @@ section {
 
 .experience-card {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   padding: clamp(1.2rem, 2.5vw, 1.75rem);
@@ -1791,8 +1791,8 @@ section {
 
 .testimonial-card {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   padding: clamp(1.25rem, 2.5vw, 1.75rem);
@@ -1884,8 +1884,8 @@ section {
 
 .skill-card {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   padding: 1.35rem;
@@ -1929,8 +1929,8 @@ section {
   border: 1px solid rgba(0, 0, 0, 0.08);
   padding: 0.26rem 0.65rem;
   border-radius: var(--radius-pill);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+
+
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
 }
 
@@ -1979,8 +1979,8 @@ section {
 
 .education-card {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   padding: 1.15rem 1.35rem;
@@ -2034,8 +2034,8 @@ section {
 
 .faq-item {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   overflow: hidden;
@@ -2149,8 +2149,8 @@ section {
   border-radius: var(--radius-pill);
   border: var(--glass-card-border);
   background: var(--glass-card-bg);
-  backdrop-filter: blur(18px) saturate(185%);
-  -webkit-backdrop-filter: blur(18px) saturate(185%);
+
+
   box-shadow: var(--glass-card-shadow);
   cursor: pointer;
   transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
@@ -2164,8 +2164,8 @@ section {
 
 .contact-form {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(28px) saturate(180%);
-  -webkit-backdrop-filter: blur(28px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   padding: clamp(1.25rem, 3vw, 1.85rem);
@@ -2211,8 +2211,8 @@ section {
   color: var(--text-primary);
   font-family: var(--font-sans);
   font-size: 1rem;
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+
+
   box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.03);
   transition: border-color var(--transition-fast), background-color var(--transition-fast), box-shadow var(--transition-fast);
 }
@@ -2309,8 +2309,8 @@ section {
   position: fixed;
   inset: 0;
   background-color: rgba(11, 11, 14, 0.52);
-  backdrop-filter: blur(14px) saturate(160%);
-  -webkit-backdrop-filter: blur(14px) saturate(160%);
+
+
   z-index: 300;
   display: flex;
   align-items: center;
@@ -2320,8 +2320,8 @@ section {
 
 .modal-content {
   background: var(--bg-surface-elevated);
-  backdrop-filter: blur(32px) saturate(200%);
-  -webkit-backdrop-filter: blur(32px) saturate(200%);
+
+
   border: var(--glass-card-border);
   border-radius: 16px;
   width: 100%;
@@ -2402,8 +2402,8 @@ section {
 
 .modal-sidebar-box {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   padding: 1.35rem;
@@ -2455,8 +2455,8 @@ section {
   height: 2.5rem;
   border-radius: 50%;
   background: var(--bg-glass-strong);
-  backdrop-filter: blur(18px) saturate(185%);
-  -webkit-backdrop-filter: blur(18px) saturate(185%);
+
+
   border: var(--glass-card-border);
   box-shadow: var(--glass-card-shadow);
   color: var(--text-primary);
@@ -2482,8 +2482,8 @@ section {
 
 .subpage-hero .container {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
+
+
   border: var(--glass-card-border);
   border-radius: 14px;
   padding: clamp(1.35rem, 3.5vw, 2.35rem);
@@ -2541,8 +2541,8 @@ section {
   font-size: 0.95rem;
   border-radius: var(--radius-md);
   background: var(--glass-card-bg);
-  backdrop-filter: blur(18px) saturate(180%);
-  -webkit-backdrop-filter: blur(18px) saturate(180%);
+
+
   border: var(--glass-card-border);
   box-shadow: var(--glass-card-shadow);
   color: var(--text-primary);
@@ -2580,15 +2580,15 @@ section {
   padding: 0.45rem 0.95rem;
   border-radius: 9999px;
   background: var(--glass-card-bg);
-  backdrop-filter: blur(16px) saturate(180%);
-  -webkit-backdrop-filter: blur(16px) saturate(180%);
+
+
   border: var(--glass-card-border);
   box-shadow: var(--glass-specular);
   color: var(--text-secondary);
   font-size: 0.82rem;
   font-weight: 500;
   cursor: pointer;
-  transition: all var(--transition-base);
+  transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast);
   white-space: nowrap;
   flex-shrink: 0;
 }
@@ -2619,8 +2619,8 @@ section {
 /* --- LEGAL & POLICY DOCUMENT STYLES (Terms & Privacy) --- */
 .legal-summary-box {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+
+
   border: 1px solid var(--border-default);
   border-radius: var(--radius-lg);
   padding: clamp(1.25rem, 3vw, 1.85rem);
@@ -2677,8 +2677,8 @@ section {
 
 .legal-clause-card {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+
+
   border: var(--glass-card-border);
   border-radius: var(--radius-lg);
   padding: clamp(1.35rem, 3vw, 2rem);
@@ -2740,8 +2740,8 @@ section {
 
 .legal-callout-card {
   background: var(--glass-card-bg);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+
+
   border: var(--glass-card-border);
   border-radius: var(--radius-lg);
   padding: 1.5rem;

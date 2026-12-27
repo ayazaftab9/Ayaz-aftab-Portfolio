@@ -1,8 +1,11 @@
-import React, { useState, useEffect, useRef, useLayoutEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { createRoot } from 'react-dom/client';
 import { Analytics } from '@vercel/analytics/react';
 import { getPageSEO, getSchema } from './seo.mjs';
 import { evidenceCases, clientLedger } from './client-evidence.mjs';
+import { expandedCases } from './portfolio-2027-evidence.mjs';
+import { EditorialHero, AudienceLens, BrandDirectory, PersonalInsights } from './portfolio-2027';
+import { installMotionTier, motionBehavior } from './motion-tier.mjs';
 
 // Augment React's HTMLAttributes to support Declarative WebMCP attributes
 declare module 'react' {
@@ -102,11 +105,11 @@ export const servicePagesData: ServicePageData[] = [
     slug: 'performance-marketing-meta-google-ads',
     shortName: 'Google Ads & Meta Ads (Facebook/Instagram)',
     eyebrow: 'Paid Media & Daily Lead Generation Services India',
-    title: 'Google Ads & Meta Ads Freelancer India: ₹35L+/Mo Combined Ad Spend Managed at 4.0x–4.5x ROAS',
-    metaTitle: 'Google Ads & Meta Ads Freelancer India (₹35L+/Mo Managed) | Ayaz Aftab',
-    metaDescription: 'Work directly with a senior Google Ads freelancer and Meta Ads freelancer in India managing ₹35L+ monthly ad budgets at 4.0x–4.5x ROAS and 9,452+ leads at 35% lower CPA.',
-    heroSummary: 'Stop burning budget on clicks that never convert. I personally architect and scale high-converting Google Ads and Facebook/Instagram (Meta) Ads that deliver daily qualified leads, WhatsApp inquiries, and direct online orders—backed by ₹35L+ in combined monthly ad spend managed at a sustained 4.0x–4.5x ROAS.',
-    keyMetricBadge: '₹35L+/Mo Combined • 4.0x–4.5x ROAS',
+    title: 'Google & Meta campaigns that connect spend to business outcomes',
+    metaTitle: 'Performance Marketing Services | Ayaz Aftab',
+    metaDescription: 'Google Ads, Meta Ads, creative testing, conversion measurement and budget pacing for ecommerce and enquiries.',
+    heroSummary: 'I review campaign delivery, conversion signals and landing pages before recommending a budget change. Then I test creative and intent with clear reporting.',
+    keyMetricBadge: 'Paid media · tracking · reporting',
     targetAudience: 'Built for D2C brands, e-commerce stores, real estate developers, healthcare clinics, coaching institutes, and B2B enterprises across India (Kolkata, Mumbai, Delhi NCR, Bengaluru, Hyderabad, Pune, Chennai) and global markets seeking predictable paid growth.',
     deliverables: [
       'Meta Ads Manager Architecture (Facebook & Instagram CBO/ABO, Lookalikes, Dynamic Product Catalog Ads & Retargeting)',
@@ -118,23 +121,23 @@ export const servicePagesData: ServicePageData[] = [
     ],
     methodology: 'Every campaign is built on a simple, disciplined 3-step system: (1) Capture high-intent buyers actively searching on Google or scrolling on Instagram/Facebook, (2) Test 3–5 clear, thumb-stopping video and carousel ad hooks every week, and (3) Track every single call, WhatsApp lead, and purchase via server-side GA4 & Meta CAPI so budget flows strictly into profitable ads.',
     proofPoints: [
-      'Currently managing ₹35L+ in combined monthly paid media budgets across multi-brand D2C, retail, and lead generation portfolios (including FFACE — GM Modular & Decoy Luxury Perfumes) at 4.0x–4.5x ROAS',
-      'Scaled Google PMax, Search & Meta retargeting campaigns for Jaffri Creations at 4.5x ROAS (34,900+ commercial buyer clicks)',
-      'Delivered 9,452 verified customer leads for MTEI Services while reducing cost-per-lead by 35% (₹49.86 CPL)'
+      'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
+      'Scaled Google PMax, Search & Meta retargeting campaigns for Jaffri Creations at historically reported 4.5× ROAS (34,900+ commercial buyer clicks)',
+      'Delivered 9,452 reported customer acquisitions (historical record) for MTEI Services while reducing cost-per-lead by 35% (₹49.86 CPL)'
     ],
     relatedCaseStudyIds: [1, 2, 3],
     faqs: [
       {
         q: 'What monthly ad budgets do you manage across Google Ads and Meta Ads?',
-        a: 'I currently manage ₹35L+ in combined monthly ad spend across D2C, retail, and B2B client portfolios. Individual client budgets range from ₹25,000/month for focused local lead generation up to ₹6L–₹15L+/month for national e-commerce and multi-city scaling.'
+        a: 'The appropriate budget and scope depend on the goal, economics, baseline and measurement quality. I assess these together and agree a test before recommending expansion.'
       },
       {
         q: 'How quickly do leads and sales start once campaigns launch?',
-        a: 'Once tracking and ad campaigns go live (within 48–72 hours), qualified inquiries, phone calls, WhatsApp messages, and orders begin immediately, while cost-per-lead and ROAS compound weekly through creative testing.'
+        a: 'Timing depends on campaign review, budget, tracking, existing demand and conversion volume. I check delivery first, then report observed results rather than promise immediate outcomes.'
       },
       {
         q: 'Why work directly with you instead of a traditional digital marketing agency?',
-        a: 'Instead of paying heavy agency retainers to have a junior executive learn on your budget, your campaigns are personally managed by a Google & Meta Certified growth lead managing ₹35L+/mo—with direct WhatsApp access and full transparency.'
+        a: 'The appropriate budget and scope depend on the goal, economics, baseline and measurement quality. I assess these together and agree a test before recommending expansion.'
       }
     ]
   },
@@ -227,7 +230,7 @@ export const servicePagesData: ServicePageData[] = [
     metaDescription: 'Turn 20% more website visitors into leads and sales. Expert setup for Landing Page CRO, Google Analytics 4 (GA4), Google Tag Manager (GTM), and Meta Pixel/CAPI in India.',
     heroSummary: 'Stop losing 30% of your ad attribution to browser privacy updates and leaky landing pages. I implement bulletproof GA4 custom events, Google Tag Manager (GTM), Meta Pixel + Conversions API (CAPI), Looker Studio dashboards, and landing page CRO that lifts conversions by +20%.',
     keyMetricBadge: '+20% Conversion Lift • 100% Attribution',
-    targetAudience: 'Essential for D2C brands, performance marketing teams, and lead-generation businesses scaling ₹1L–₹35L+/mo ad budgets who need accurate tracking and higher landing page conversion rates.',
+    targetAudience: 'D2C stores, marketing teams and enquiry-based businesses that need dependable tracking and a clear conversion funnel.',
     deliverables: [
       'High-Converting Landing Page & Checkout CRO (+20% CVR Lift & -15% Bounce Rate)',
       'Google Analytics 4 (GA4) Custom Event Architecture (view_item, add_to_cart, purchase, generate_lead)',
@@ -239,7 +242,7 @@ export const servicePagesData: ServicePageData[] = [
     methodology: 'Meta and Google bidding algorithms are only as effective as the conversion signals you feed them. I repair every tracking signal across GTM, GA4, and Meta CAPI first, then run structured A/B tests on landing page headlines, trust proof, and lead/checkout forms.',
     proofPoints: [
       'Lifted landing page conversion rates by +20%, reduced bounce rates by 15%, and cut CPA/CPL by 35% across 9,452 acquisitions for MTEI Services',
-      'Configured GTM/GA4 custom purchase events and Meta Pixel/CAPI tracking across ₹35L+/mo combined paid media portfolios',
+      'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
       'Built automated HubSpot CRM lead segmentation and nurture workflows for HICO Tax Consultant'
     ],
     relatedCaseStudyIds: [1, 3],
@@ -267,13 +270,13 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
     breadcrumbLabel: 'Google Ads Freelancer India',
     eyebrow: 'GOOGLE ADS FREELANCER INDIA • SEARCH, PMAX & SHOPPING',
     h1: 'Google Ads Freelancer India — High-Intent Search, Performance Max & Shopping',
-    subtitle: 'Work directly with a Google-certified Google Ads freelancer in India managing ₹35L+/mo combined ad spend across Search, Shopping, and Performance Max at 4.0x–4.5x ROAS—no agency markups, no junior handoffs.',
-    badge: '4.5x PMax ROAS • 34,900+ Commercial Clicks',
+    subtitle: 'Search, Shopping and Performance Max campaigns designed around commercial intent, clean tracking and reporting that separates clicks from orders.',
+    badge: 'Search intent · Shopping · Performance Max',
     metrics: [
-      { value: '4.0x–4.5x', label: 'Google Ads ROAS' },
-      { value: '34,900+', label: 'Commercial Clicks' },
-      { value: '₹7.95L+', label: 'WooCommerce / Amazon GMV' },
-      { value: '₹0', label: 'Ad Spend Markup' }
+      { value: '18', label: 'Dated and historical case studies' },
+      { value: '101', label: 'Zerya historical reported Google conversions (22 Oct–15 Nov 2026)' },
+      { value: '162', label: 'Special Minds Google WhatsApp-button clicks (3 Aug–27 Dec 2026)' },
+      { value: '2', label: 'Google Ads case studies with dated data' }
     ],
     deliverablesTitle: '1. What You Get with My Google Ads Management in India',
     deliverables: [
@@ -287,7 +290,7 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
     workflowTitle: '2. How I Audit & Scale Indian Google Ads Accounts',
     workflowSteps: [
       {
-        title: 'Day 1–2: Wasted Spend & Tracking Audit (Free 24-Hour Review)',
+        title: 'Day 1–2: Wasted Spend & Tracking Audit (Initial Review)',
         detail: 'Before spending another rupee, I inspect search terms, broad-match bleed, PMax brand cannibalization, and GTM/GA4 Enhanced Conversions so conversion signals reach Google Smart Bidding cleanly.'
       },
       {
@@ -296,17 +299,17 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
       },
       {
         title: 'Ongoing Weekly Sprints: Landing Page CRO & Bid Scaling',
-        detail: 'Pair ad copy refinement and extension testing with +20% landing page CRO improvements so higher click volume translates into lower CPL (as proven at ₹49.86 CPL) and 4.0x–4.5x ROAS.'
+        detail: 'Test creative and landing page changes against an agreed baseline, then review actual conversion outcomes and economics before increasing budget.',
       }
     ],
     localOrScopeTitle: '3. Pan-India & International Google Ads Coverage',
     localOrScopeBody: 'Based in Kolkata, I manage Google Search, Shopping, Performance Max, and YouTube campaigns for D2C stores and lead-gen businesses across Delhi NCR, Mumbai, Bengaluru, Hyderabad, Pune, Chennai, Ahmedabad, Jaipur, and international markets (UAE, UK, US). Certified in Google GA4, AI-Powered Performance Ads & Shopping.',
     pricingTitle: 'Transparent Monthly Retainers & Zero Ad Markup',
-    pricingSummary: 'Monthly retainers for dedicated Google Ads management typically range from ₹35,000 to ₹75,000/month (or a performance-hybrid structure for qualifying D2C brands spending ₹2L+/mo). Media spend goes directly to Google from your own billing card with ₹0 markup and 100% account ownership.',
+    pricingSummary: 'Monthly retainers for dedicated Google Ads management typically range from a quoted scope-specific fee (or a performance-hybrid structure for qualifying D2C brands spending ₹2L+/mo). Media spend goes directly to Google from your own billing card with ₹0 markup and 100% account ownership.',
     proofPoints: [
-      'Managed ₹2L/mo Google PMax & Search retargeting for Jaffri Creations at 4.5x ROAS across 34,900+ commercial clicks',
-      'Co-managed ₹35L+ combined monthly paid media budgets (Meta + Google) including FFACE mandates (Decoy Luxury Perfumes & GM Modular) at 4.0x ROAS',
-      'Delivered 9,452 verified acquisitions with -35% CPA reduction and +20% landing page CVR lift for MTEI Services'
+      'Managed ₹2L/mo Google PMax & Search retargeting for Jaffri Creations at historically reported 4.5× ROAS across 34,900+ commercial clicks',
+      'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
+      'Delivered 9,452 reported acquisitions (historical record) with -35% CPA reduction and +20% landing page CVR lift for MTEI Services'
     ],
     relatedCaseStudyIds: [1, 2, 3],
     relatedServiceSlugs: ['performance-marketing-meta-google-ads', 'ga4-gtm-capi-tracking-cro'],
@@ -335,13 +338,13 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
     breadcrumbLabel: 'Meta Ads Freelancer India',
     eyebrow: 'META ADS FREELANCER INDIA • FACEBOOK & INSTAGRAM CBO/ABO',
     h1: 'Meta Ads Freelancer India — Profitable Facebook & Instagram CBO Scaling',
-    subtitle: 'Hire a Meta-certified Meta Ads freelancer in India managing ₹35L+/mo combined spend with weekly creative hook sprints, Shopify catalog scaling, server-side Meta CAPI, and sustained 4.0x–4.5x ROAS.',
-    badge: '9,452+ Leads at ₹49.86 CPL • 4.0x ROAS',
+    subtitle: 'Meta Ads creative testing, campaign architecture, catalogue work and conversion measurement. Distinguish conversation starts from qualified enquiries and attributed purchases.',
+    badge: 'Dated case studies · practical execution',
     metrics: [
-      { value: '9,452+', label: 'Verified Meta Leads' },
-      { value: '₹49.86', label: 'Average CPL (-35% CPA)' },
-      { value: '3–5 / Wk', label: 'Creative Hook Tests' },
-      { value: '4.0x+', label: 'Luxury & D2C ROAS' }
+      { value: '474', label: 'Classy Couture Meta conversations (1–21 Dec 2026)' },
+      { value: '₹7.99', label: 'Classy Couture cost per conversation (same window)' },
+      { value: '80', label: 'Sudipti Meta-attributed purchases (10 Mar–27 Dec 2026)' },
+      { value: '18', label: 'Dated and historical case studies' },
     ],
     deliverablesTitle: '1. Complete Facebook & Instagram (Meta Ads) Execution Scope',
     deliverables: [
@@ -356,7 +359,7 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
     workflowSteps: [
       {
         title: 'Signal Repair First (Pixel + Server-Side Meta CAPI)',
-        detail: 'Standard browser pixels drop 25–35% of conversion events in India on iOS/ad-block browsers. I configure deduplicated CAPI so Meta sees real purchases and quality leads before raising budgets.'
+        detail: 'Browser-only tracking may miss events because of device settings, browser restrictions and connection failures. I configure deduplicated CAPI so Meta sees real purchases and quality leads before raising budgets.'
       },
       {
         title: 'Weekly 3–5 Creative Concept Pipeline',
@@ -364,16 +367,16 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
       },
       {
         title: 'Controlled CBO + Storefront Conversion Alignment',
-        detail: 'Winning creatives graduate into consolidated CBO and Advantage+ Shopping campaigns paired with mobile-first landing pages and bundle offers for 4.0x+ sustained ROAS.'
+        detail: 'Test creative and landing page changes against an agreed baseline, then review actual conversion outcomes and economics before increasing budget.',
       }
     ],
     localOrScopeTitle: '3. D2C E-commerce & High-Volume Lead Gen Across India',
-    localOrScopeBody: 'From luxury fragrance and consumer electrical mandates at FFACE (₹6L+/mo flagship accounts inside a ₹35L+/mo combined portfolio) to 9,452 leads at ₹49.86 CPL for MTEI Services, every campaign is operated directly by Ayaz Aftab (Meta Certified Digital Marketing Associate) without junior delegation.',
+    localOrScopeBody: 'My experience includes FFACE commerce accounts and acquisition work through agency and in-house roles, with campaign and store data considered separately.',
     pricingTitle: 'Clear Retainer Pricing & 100% Business Manager Ownership',
-    pricingSummary: 'Fixed monthly retainers range from ₹35,000 to ₹75,000/month (plus performance-hybrid structures for D2C brands spending ₹2L+/mo). Campaigns run exclusively inside your own Meta Business Manager, with full ad creative and audience history remaining yours permanently.',
+    pricingSummary: 'Fixed monthly retainers range from a quoted scope-specific fee (plus performance-hybrid structures for D2C brands spending ₹2L+/mo). Campaigns run exclusively inside your own Meta Business Manager, with full ad creative and audience history remaining yours permanently.',
     proofPoints: [
-      'Generated 9,452 verified acquisitions at ₹49.86 CPL (-35% CPA reduction) and +20% landing page CVR for MTEI Services',
-      'Directing flagship FFACE Meta & Google mandates (Decoy Luxury Perfumes & GM Modular) at sustained 4.0x ROAS',
+      'Generated 9,452 reported acquisitions (historical record) at ₹49.86 CPL (-35% CPA reduction) and +20% landing page CVR for MTEI Services',
+      'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
       'Executed Shopify discovery-set offers and catalog dynamic ads driving repeat luxury orders and dealer demand'
     ],
     relatedCaseStudyIds: [1, 3, 2],
@@ -385,7 +388,7 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
       },
       {
         q: 'Why is Meta Conversions API (CAPI) necessary if we already installed the Meta Pixel?',
-        a: 'Browser-only pixels miss 25–35% of events on iOS devices and strict mobile browsers. Server-side CAPI with event deduplication raises Event Match Quality so Meta delivery finds actual buyers rather than cheap accidental clickers.'
+        a: 'Browser-only tracking can miss events; the loss varies by setup and browser. Server-side CAPI with event deduplication raises Event Match Quality to improve measurement, subject to event consent, correct deduplication and data quality.'
       },
       {
         q: 'Can you reduce junk leads on Instagram & Facebook Instant Forms?',
@@ -403,18 +406,18 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
     breadcrumbLabel: 'Digital Marketing Freelancer in Kolkata',
     eyebrow: 'KOLKATA HQ • PAN-INDIA PERFORMANCE & SEO PARTNER',
     h1: 'Digital Marketing Freelancer in Kolkata — Pan-India Performance & SEO Growth',
-    subtitle: 'Based in Kolkata, West Bengal — helping Kolkata founders and pan-India D2C brands scale daily leads, Google Search/Maps rankings, Meta & Google Ads (₹35L+/mo managed at 4.0x–4.5x ROAS), and Shopify/Amazon revenue.',
-    badge: 'Kolkata HQ • ₹35L+/Mo Managed • 1,465+ Local Actions',
+    subtitle: 'Based in Kolkata, I work with founders and marketing teams on paid media, local discovery, Shopify and conversion measurement across India and remote markets.',
+    badge: 'Dated case studies · practical execution',
     metrics: [
-      { value: '5.5+ Yrs', label: 'Kolkata & Pan-India Exp' },
+      { value: 'Since 2021', label: 'Professional marketing practice' },
       { value: '1,465+', label: 'Local GBP Buyer Actions' },
-      { value: '4.0x–4.5x', label: 'Multi-Channel ROAS' },
-      { value: '< 2 Hrs', label: 'Direct Founder Support' }
+      { value: '18', label: 'Dated and historical case studies' },
+      { value: 'Kolkata', label: 'Based in India · remote work' }
     ],
     deliverablesTitle: '1. Full-Stack Digital Marketing Services in Kolkata & Pan-India',
     deliverables: [
       'Kolkata & Eastern India Local SEO: Google Business Profile Optimization, Map Pack Visibility & Phone/Direction Actions',
-      'Google Ads (Search, PMax, Shopping) & Meta Ads (Facebook & Instagram CBO/ABO) Managed Hands-On at ₹35L+/Mo Scale',
+      'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
       'D2C E-commerce Growth: Shopify, WooCommerce & Amazon Seller Central (₹7.95L+ Verified GMV & +40% Amazon Reach)',
       'Technical & On-Page SEO (+30% Website Organic Traffic) Plus YouTube Video SEO (247,000+ Organic Views)',
       'Server-Side GA4, Google Tag Manager & Meta CAPI Setup Plus +20% Landing Page Conversion Optimization',
@@ -431,16 +434,16 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
         detail: 'Whether driving patient/client phone calls across Salt Lake, Ballygunge, Park Street, and Howrah or scaling national D2C orders across Mumbai, Delhi NCR, and Bengaluru, campaigns match unit economics.'
       },
       {
-        title: 'Transparent ₹35K–₹75K Retainer & Live Looker Studio Access',
+        title: 'Transparent Scope-based fee & Live Looker Studio Access',
         detail: 'Track every rupee spent, cost per lead, and net ROAS live. Media billing stays directly on your corporate card with ₹0 markup.'
       }
     ],
     localOrScopeTitle: '3. Serving Kolkata Commercial Hubs & Founders Across India',
     localOrScopeBody: 'Operating out of Kolkata, West Bengal (700001), I support clinics, real estate developers, coaching institutes, restaurants, B2B exporters, and D2C brands across Park Street, Salt Lake Sector V, New Town (Rajarhat), Ballygunge, Behala, and Howrah—alongside pan-India mandates (including FFACE in Kolkata, Jaffri Creations, MTEI Services, and HICO Tax Consultant) and global remote accounts in UAE, UK, and US.',
     pricingTitle: 'Flexible Retainers Built for Growing Kolkata & Pan-India Teams',
-    pricingSummary: 'Monthly retainers range from ₹35,000 to ₹75,000/month depending on channel mix (Paid Ads, Local SEO, E-commerce Ops), with transparent 14-to-30 day notice terms and jurisdiction in Kolkata, West Bengal.',
+    pricingSummary: 'Monthly retainers range from a quoted scope-specific fee depending on channel mix (Paid Ads, Local SEO, E-commerce Ops), with transparent 14-to-30 day notice terms and jurisdiction in Kolkata, West Bengal.',
     proofPoints: [
-      'Performance Marketing & E-commerce Lead based in Kolkata currently directing ₹35L+ monthly ad spend at 4.0x–4.5x ROAS (FFACE — GM Modular & Decoy Luxury Perfumes)',
+      'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
       'Generated 1,465+ verified local buyer interactions via Google Business Profile alongside +30% website organic traffic growth',
       'Scaled MTEI Services acquisition funnels to 9,452 leads at ₹49.86 CPL (-35% CPA) and built HICO Tax Consultant to +25% YoY SEO traffic'
     ],
@@ -449,7 +452,7 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
     faqs: [
       {
         q: 'Can we meet in person in Kolkata to discuss our marketing audit and strategy?',
-        a: 'Yes. Because I am based in Kolkata, West Bengal, we can schedule an initial strategy review around Park Street, Salt Lake Sector V, or New Town—or kick off immediately via WhatsApp (+91 9263588321) and Google Meet with a free 24-hour audit.'
+        a: 'Yes. Because I am based in Kolkata, West Bengal, we can schedule an initial strategy review around Park Street, Salt Lake Sector V, or New Town—or kick off immediately via WhatsApp (+91 9263588321) and Google Meet with a initial audit.'
       },
       {
         q: 'Do you only work with Kolkata businesses, or pan-India D2C brands too?',
@@ -460,8 +463,8 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
         a: 'Optimizing GBP categories, local citations, service landing pages, and review velocity drives high-intent phone calls and direction clicks—like the 1,465+ verified buyer actions delivered in past client work.'
       },
       {
-        q: 'What is included in your Free 24-Hour Growth Audit for Kolkata founders?',
-        a: 'Send your website URL and goals via WhatsApp or the audit form below. Within 24 hours, I share concrete findings across your Google Business Profile, website CRO leaks, and Meta/Google Ads structure.'
+        q: 'What is included in your Initial Growth Audit for Kolkata founders?',
+        a: 'Send your website URL and goals via WhatsApp or the audit form below. I review your brief and agree a practical scope and timing before an audit.'
       }
     ]
   }
@@ -469,56 +472,46 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
 
 export const projectsData: Project[] = [
   {
-    id: 1,
-    slug: 'fface-gm-modular-decoy-luxury-paid-media-ecommerce',
-    category: 'ppc',
-    client: 'FFACE (GM Modular & Decoy Luxury) & Multi-Brand Portfolio',
-    title: '₹35L+/Mo Combined Meta & Google Ads Scaling at 4.0x ROAS + Shopify CRO',
-    imageUrl: '/images/case-study-fface-roas.svg',
-    keyResult: '₹35L+/Mo Combined • 4.0x ROAS',
-    summary: 'Directing ₹35L+ in combined monthly paid media budgets across Meta Ads and Google Ads (including ₹6L+/mo flagship luxury & retail mandates at FFACE) at a sustained 4.0x ROAS alongside full-funnel Shopify CRO and GTM/GA4/CAPI attribution.',
-    tags: ['₹35L+/Mo Paid Media', 'Meta Ads (CBO/ABO)', 'Google Ads (PMax)', 'Shopify CRO', 'GA4 & Meta CAPI'],
-    challenge: 'Scale profitable customer acquisition, dealer demand, and repeat D2C orders across luxury fragrance (Decoy Luxury), retail electricals (GM Modular), and high-growth client portfolios while maintaining strict 4.0x+ ROAS guardrails.',
-    role: 'As Performance Marketing & E-commerce Growth Lead (Kolkata), I oversee ₹35L+ in combined monthly paid media P&L across active mandates, Shopify storefront merchandising & checkout CRO, weekly creative testing, and server-side GA4/CAPI tracking.',
-    strategy: 'Paired full-funnel Meta Ads (CBO/ABO prospect testing + dynamic catalog retargeting) and Google Search/PMax with Shopify AOV boosters (discovery sets, tiered bundle offers) and server-side Conversions API (CAPI) signal recovery.',
-    execution: 'Produced and iterated 3–5 weekly direct-response creative concepts (unboxing hooks, UGC angles, static carousels) to prevent ad fatigue. Configured GTM custom purchase events, GA4 funnel attribution, and Meta CAPI to maximize algorithmic bidding accuracy.',
-    results: [
-      'Directing ₹35L+ combined monthly ad spend across Meta & Google Ads at a sustained 4.0x–4.5x ROAS',
-      'Managing flagship ₹6L+/mo FFACE portfolio (Decoy Luxury Perfumes & GM Modular) at 4.0x ROAS',
-      'Led Decoy Luxury Shopify store ops, discovery sets & checkout CRO to lift AOV and conversion rate',
-      'Executed GM Modular dynamic product catalog ads & localized dealer/retail demand capture',
-      'Implemented GTM/GA4 custom purchase tracking and Meta Pixel + Conversions API (CAPI)'
-    ],
-    testimonial: '',
-    visuals: ['/images/case-study-fface-roas.svg'],
+    id: 1, slug: 'fface-gm-modular-decoy-luxury-paid-media-ecommerce', category: 'ppc',
+    client: 'FFACE (GM Modular & Decoy Luxury)',
+    title: 'FFACE: connecting retail and fragrance acquisition to storefront evidence',
+    imageUrl: '/images/brands/gm-arc.webp',
+    keyResult: 'GM Modular 1.39× · Decoy 0.88× Meta value / all spend',
+    summary: 'Professional FFACE engagement covering paid media, e-commerce operations, product catalogues, merchandising and attribution. Two dedicated Meta reports and separate native Shopify records reveal different business models and economics.',
+    tags: ['Meta Ads', 'Google Ads', 'Shopify', 'GA4 & GTM', 'Reporting & attribution'],
+    challenge: 'Evaluate paid acquisition and store performance across distinct electrical and fragrance businesses. Avoid implying that all store sales are generated by advertising.',
+    role: 'As a performance marketing and e-commerce specialist working through FFACE, I review paid media campaigns, catalogue advertising, creative concepts, tracking, product merchandising and checkout friction.',
+    strategy: 'Compare matching platform spend and conversion value alongside independently scoped all-channel Shopify orders and payment records. Identify which acquisition decisions require delivered-order and margin validation.',
+    execution: 'I reviewed the dedicated Meta campaign reports and store analytics. The broader project scope includes product catalogue ads, weekly creative testing, Shopify merchandising and tracking; the data below describes the full reporting accounts, not my sole incremental impact.',
+    results: ['GM Modular: Meta purchase value ₹78,23,624.35 / ₹56,41,323.08 all-objective spend = 1.39×.', 'Decoy Luxury: Meta purchase value ₹21,93,128.27 / ₹24,93,165.02 all-objective spend = 0.88×.', 'Decoy October–November exports: 1,390 paid digital orders; digital net payment value share 99.84% in full-period payment report.', 'All-channel store sales and ad-platform conversion value are distinct. Delivered profit remains unverified.'],
+    testimonial: '', visuals: ['/images/brands/gm-shopify-native.webp', '/images/brands/decoy-shopify-archive.webp'],
+    evidence: {period:'1 Nov 2025–26 Dec 2026; Decoy order extracts Oct–Nov 2026',columns:['Report metric','GM Modular','Decoy Luxury'],rows:[['Meta reported purchases','5,922','5,210'],['Meta purchase value','₹78,23,624.35','₹21,93,128.27'],['All-objective media spend','₹56,41,323.08','₹24,93,165.02'],['Reported value / all spend','1.39×','0.88×'],['All-channel Shopify total sales','₹93.85 lakh','₹23.05 lakh']],note:'Source: native dedicated FFACE campaign reports and Shopify records reviewed 27 Dec 2026. Each account and channel has its own report scope. Store totals include non-ad channels and are not incremental ad revenue. See the two dedicated cases for payment and fulfilment detail.'},
+    editorial:{category:'Agency role · FFACE',metric:'1.39× / 0.88×',label:'Meta value / all spend'},
   },
   {
     id: 2,
     slug: 'jaffri-creations-ecommerce-ppc-seo',
     category: 'ecommerce',
     client: 'Jaffri Creations Fountain Decor Pvt. Ltd.',
-    title: 'D2C WooCommerce & Amazon Growth (₹7.95L GMV at 4.5x ROAS)',
-    imageUrl: '/images/case-study-jaffri-ecommerce.svg',
-    keyResult: '₹7.95L GMV • 4.5x ROAS',
-    summary: 'Scaled D2C WooCommerce and Amazon Seller Central storefronts to ₹7.95L in direct GMV while managing Google PMax & Meta campaigns at 4.5x ROAS and +30% organic SEO growth.',
+    title: 'D2C WooCommerce & Amazon Growth (₹7.95L GMV at historically reported 4.5× ROAS)',
+    imageUrl: '/images/brands/jaffri-fountain.webp',
+    keyResult: '₹7.95L GMV • historically reported 4.5× ROAS',
+    summary: 'Scaled D2C WooCommerce and Amazon Seller Central storefronts to ₹7.95L in direct GMV while managing Google PMax & Meta campaigns at historically reported 4.5× ROAS and +30% organic SEO growth.',
     tags: ['Amazon Seller Central', 'Google PMax & Shopping', 'WooCommerce', 'Technical SEO', 'A+ Content'],
     challenge: 'Establish a profitable multi-channel e-commerce engine across D2C WooCommerce and Amazon Seller Central while capturing high-intent commercial buyers via paid and organic search.',
     role: 'As Digital Marketing Executive (Growth & Operations), I owned end-to-end e-commerce operations, Google PMax & Meta Ads management, Amazon A+ catalog optimization, and technical SEO.',
-    strategy: 'Built a three-pillar growth engine: (1) optimizing 100+ SKUs across WooCommerce and Amazon Seller Central, (2) running Google Performance Max, Search & Meta retargeting campaigns at 4.5x ROAS, and (3) scaling organic search visibility.',
+    strategy: 'Built a three-pillar growth engine: (1) optimizing 100+ SKUs across WooCommerce and Amazon Seller Central, (2) running Google Performance Max, Search & Meta retargeting campaigns at historically reported 4.5× ROAS, and (3) scaling organic search visibility.',
     execution: 'Restructured Google PMax and Search campaigns with high-intent keyword segmentation and Merchant Center feed optimization. Overhauled Amazon product detail pages with enhanced A+ content and backend search terms. Executed on-page and technical SEO across product and category templates.',
     results: [
       'Drove ₹7.95 Lakhs in direct GMV across D2C WooCommerce & Amazon storefronts',
-      'Managed ₹2L/mo in Google PMax & Meta retargeting campaigns at a 4.5x ROAS (34,900+ clicks)',
+      'Managed ₹2L/mo in Google PMax & Meta retargeting campaigns at a historically reported 4.5× ROAS (34,900+ clicks)',
       'Boosted organic website traffic by +30% and Amazon listing discoverability by +40%',
       'Generated high-ticket B2B & D2C commercial orders valued between ₹5 Lakhs and ₹13 Lakhs',
       'Drove 1,465+ verified local buyer interactions via Google Business Profile'
     ],
     testimonial: '',
-    visuals: [
-      '/images/case-study-jaffri-ecommerce.svg',
-      '/images/case-study-jaffri-ads.svg',
-      '/images/case-study-jaffri-seo.svg'
-    ],
+    visuals: [],
+    evidence:{period:'Oct 2023–Sep 2025 role; exact report dates not independently reverified',columns:['Historical career record','Reported result'],rows:[['Combined WooCommerce & Amazon GMV','₹7.95 lakh'],['Reported paid media budget','₹2 lakh/month'],['Reported commercial clicks','34,900+']],note:'Source: historical professional record. Original exports and exact metric windows unavailable in this review; do not interpret reported GMV as Amazon-only sales or incremental ad revenue.'},
   },
   {
     id: 3,
@@ -526,22 +519,23 @@ export const projectsData: Project[] = [
     category: 'ppc',
     client: 'MTEI Services Pvt. Ltd.',
     title: 'High-Velocity Acquisition Funnel (9,452 Conversions & -35% CPA)',
-    imageUrl: '/images/case-study-mtei-leads.svg',
+    imageUrl: '/images/work/agency-reporting.svg',
     keyResult: '9,452 Leads • ₹49.86 CPL',
-    summary: 'Engineered full-funnel Meta & Google acquisition campaigns generating 9,452 qualified customer leads, reducing CPA/CPL by 35% (₹49.86/lead) and lifting landing page CVR by 20%.',
+    summary: 'Engineered full-funnel Meta & Google acquisition campaigns generating 9,452 reported customer acquisitions, reducing CPA/CPL by 35% (₹49.86/lead) and lifting landing page CVR by 20%.',
     tags: ['Meta Ads', 'Google Ads', 'Landing Page CRO', 'A/B Testing', 'Lead Generation'],
     challenge: 'Generate a high daily volume of qualified customer and student acquisitions within strict cost-per-lead targets while eliminating mobile landing page drop-offs.',
     role: 'Served as Performance Marketing & CRO Specialist (Contract) responsible for Meta & Google campaign architecture, multivariate creative testing, and landing page conversion rate optimization (CRO).',
     strategy: 'Built segmented full-funnel paid campaigns combining custom lookalike audiences, high-intent search capture, and streamlined mobile-first lead capture landing pages.',
     execution: 'Conducted rapid A/B testing across ad creatives, headlines, audience segments, and bidding strategies. Redesigned landing page layouts, trust signals, and form friction points to maximize submission velocity.',
     results: [
-      'Generated 9,452 qualified customer acquisitions across paid social and search funnels',
+      'Generated 9,452 reported customer acquisitions across paid social and search funnels',
       'Reduced Cost Per Acquisition / Cost Per Lead (CPA/CPL) by 35% (averaging ₹49.86 CPL)',
       'Lifted landing page conversion rates (CVR) by +20% and reduced bounce rates by 15%',
       'Managed ₹4.7 Lakhs in campaign spend with sustained positive client ROI'
     ],
     testimonial: '',
-    visuals: ['/images/case-study-mtei-leads.svg'],
+    visuals: [],
+    evidence:{period:'Historical career record; exact acquisition window not independently reverified',columns:['Career record','Reported result'],rows:[['Customer acquisitions','9,452'],['Cost per lead','₹49.86'],['Reported acquisition cost change','−35%'],['Reported landing-page CVR change','+20%']],note:'Source: historical career record; original campaign export and exact report window not reverified here. No claim of independently qualified leads or confirmed enrollment.'},
   },
   {
     id: 4,
@@ -549,7 +543,7 @@ export const projectsData: Project[] = [
     category: 'seo',
     client: 'Jaffri Creations Fountain Decor Pvt. Ltd.',
     title: 'YouTube Video SEO & Organic Discovery Engine (247,000+ Views)',
-    imageUrl: '/images/case-study-youtube-growth.svg',
+    imageUrl: '/images/brands/jaffri-fountain.webp',
     keyResult: '247,000+ Organic Views',
     summary: 'Scaled organic video discovery from scratch to 247,000+ views and 5,200+ watch hours using YouTube Video SEO, keyword trend mapping, and high-retention content structuring.',
     tags: ['YouTube Video SEO', 'Short-Form Hooks', 'Keyword Research', 'Organic Discovery', 'Brand Authority'],
@@ -564,12 +558,15 @@ export const projectsData: Project[] = [
       'Assisted direct WooCommerce and Amazon store conversions'
     ],
     testimonial: '',
-    visuals: ['/images/case-study-youtube-growth.svg'],
+    visuals: [],
+    evidence:{period:'Oct 2023–Sep 2025 role; exact reporting window not independently reverified',columns:['Historical career record','Reported result'],rows:[['Organic YouTube views','247,000+'],['Watch hours','5,200+']],note:'Source: historical professional record. Original YouTube Studio export not available in this review. This is not a claim of current view totals or sales.'},
   },
   ...evidenceCases as Project[],
+  ...expandedCases as Project[],
 ];
 
 const experienceData: ExperienceItem[] = [
+  {id:'exp-cartlitic',role:'Founder · Independent Growth Practice',company:'Cartlitic',period:'Current practice',location:'India',bullets:['Develop research-led digital marketing and e-commerce service strategy, technical measurement reviews and an evidence-led approach to client commercial decisions.','Professional experience spans independent, agency and in-house roles. A brand listed in the directory is not necessarily a direct Cartlitic contract.']},
   {
     id: 'exp-ameyaa',
     role: 'Performance Marketing — Client Account Operations',
@@ -585,11 +582,11 @@ const experienceData: ExperienceItem[] = [
   {
     id: 'exp-fface',
     role: 'Performance Marketing & E-commerce Specialist',
-    company: 'FFACE (GM Modular & Decoy Luxury Perfumes) & Growth Consulting Mandates',
+    company: 'FFACE (GM Modular & Decoy Luxury Perfumes)',
     period: 'Nov 2025 – Present',
     location: 'Kolkata, West Bengal, India (Pan-India & Global)',
     bullets: [
-      'Managed flagship luxury and retail mandates for FFACE (GM Modular and Decoy Luxury), with ₹6L+ in monthly ad spend and historical 4.0x ROAS.',
+      'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
       'Lead end-to-end Shopify e-commerce operations for Decoy Luxury, overseeing catalog merchandising, bundle/discovery set offers, and checkout CRO to grow AOV and repeat purchases.',
       'Execute multi-channel digital campaigns and dynamic product catalog ads for GM Modular to boost brand visibility, dealer inquiries, and localized retail demand.',
       'Partner with creative teams to test 3–5 weekly ad concepts (unboxing hooks, UGC angles, static carousels), combating ad fatigue and improving thumb-stop ratios.',
@@ -604,7 +601,7 @@ const experienceData: ExperienceItem[] = [
     location: 'India',
     bullets: [
       'Scaled D2C WooCommerce and Amazon storefronts, optimizing 100+ SKUs, pricing, and inventory to generate ₹7.95L in direct GMV.',
-      'Managed ₹2L/mo in Google PMax, Search, and Meta retargeting campaigns at a 4.5x ROAS, driving 34,900+ high-intent clicks.',
+      'Managed ₹2L/mo in Google PMax, Search, and Meta retargeting campaigns at a historically reported 4.5× ROAS, driving 34,900+ high-intent clicks.',
       'Overhauled on-page SEO, technical site structure, and Amazon A+ listings, boosting website organic traffic by 30% and marketplace discoverability by 40%.',
       'Spearheaded YouTube SEO and short-form video distribution, generating 247K+ organic views to support top-of-funnel product discovery.'
     ]
@@ -613,10 +610,10 @@ const experienceData: ExperienceItem[] = [
     id: 'exp-mtei',
     role: 'Performance Marketing & CRO Specialist (Contract)',
     company: 'MTEI Services Pvt. Ltd.',
-    period: 'Jun 2023 – Oct 2023',
+    period: '2023 · historical record',
     location: 'India',
     bullets: [
-      'Engineered full-funnel Meta and Google acquisition campaigns that delivered 9,452 qualified customer acquisitions.',
+      'Engineered full-funnel Meta and Google acquisition campaigns that delivered 9,452 reported customer acquisitions.',
       'Reduced CPA/CPL by 35% through rapid A/B testing of ad creatives, audience segments, and bidding strategies.',
       'Redesigned landing page layouts and checkout/lead flows, lifting conversion rates by 20% and reducing bounce rates by 15%.'
     ]
@@ -649,12 +646,12 @@ const processStepsData = [
   {
     step: '03 / Creative & Store CRO',
     title: 'Weekly Ad Hooks & +20% Website CVR',
-    description: 'Testing 3–5 fresh video and carousel ad concepts weekly while optimizing your Shopify, WooCommerce, Amazon, or lead landing pages to convert 20% more visitors.'
+    description: 'Testing 3–5 fresh video and carousel ad concepts weekly while optimizing your Shopify, WooCommerce, Amazon, or lead landing pages to improve conversion from existing traffic.'
   },
   {
     step: '04 / Profitable Scale',
-    title: '₹35L+/Mo Disciplined Budget Pacing',
-    description: 'Scaling winning campaigns at a sustained 4.0x–4.5x ROAS and 35% lower cost-per-lead, backed by live Looker Studio reporting and automated WhatsApp/CRM follow-ups.'
+    title: 'Google & Meta campaigns that connect spend to business outcomes',
+    description: 'Hands-on acquisition, commerce and measurement work, supported by dated campaign and store evidence rather than a guaranteed outcome.',
   }
 ];
 
@@ -662,9 +659,9 @@ const servicesData = [
   {
     id: 'service-freelance',
     title: 'Hire Me as Your Growth & Ads Partner',
-    description: 'Work directly with a senior specialist currently managing ₹35L+ in combined monthly ad spend. Ideal for businesses, startups, and D2C brands seeking daily leads and 4x sales without agency markups.',
+    description: 'Hands-on acquisition, commerce and measurement work, supported by dated campaign and store evidence rather than a guaranteed outcome.',
     items: [
-      'Google Ads & Meta Ads Management (4.0x–4.5x Sustained ROAS)',
+      'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
       'Complete Website SEO, Local Google Maps SEO & YouTube Ranking',
       'Shopify, WooCommerce & Amazon Store Revenue Scaling',
       'Direct WhatsApp Access & Live Looker Studio Executive Dashboards'
@@ -677,7 +674,7 @@ const servicesData = [
   {
     id: 'service-consulting',
     title: 'Monthly Retainer & Full-Funnel CRO',
-    description: 'End-to-end performance marketing and conversion rate optimization retainer for brands looking to cut acquisition costs by 35%, strengthen Google organic visibility, and scale monthly revenue.',
+    description: 'End-to-end performance marketing and conversion rate optimization retainer for brands looking to improve acquisition economics, strengthen Google organic visibility, and scale monthly revenue.',
     items: [
       'Full-Funnel Lead Generation & E-commerce P&L Scaling',
       'Landing Page & Checkout CRO (+20% Conversion Lift)',
@@ -692,9 +689,9 @@ const servicesData = [
   {
     id: 'service-full-time',
     title: 'Executive Growth Lead / Head of Paid Media',
-    description: 'Available for Senior Performance Marketing Manager, E-commerce Growth Lead, or Head of Digital roles (5.5+ years experience managing ₹35L+/mo combined ad budgets).',
+    description: 'Hands-on acquisition, commerce and measurement work, supported by dated campaign and store evidence rather than a guaranteed outcome.',
     items: [
-      '₹35L+/Mo Combined Meta & Google Ads (PMax/Shopping) Experience',
+      'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
       'Shopify, WooCommerce & Amazon Seller Central Operations',
       'GA4, GTM, Meta CAPI & Full-Funnel Attribution Ownership',
       'High-Velocity Creative Testing & Cross-Functional Leadership'
@@ -710,7 +707,7 @@ const servicesData = [
 const indiaIndustriesData = [
   {
     title: 'D2C Brands, Shopify & Amazon Sellers',
-    badge: '4.0x–4.5x ROAS • ₹7.95L+ GMV',
+    badge: 'Dated case studies · practical execution',
     description: 'Scale daily online orders for luxury fragrances, fashion, beauty, electronics, and home decor using Meta Ads, Google Shopping/PMax, Shopify CRO, and Amazon A+ listings.'
   },
   {
@@ -725,7 +722,7 @@ const indiaIndustriesData = [
   },
   {
     title: 'EdTech, Coaching Institutes & Universities',
-    badge: '9,452+ Leads at ₹49.86 CPL',
+    badge: 'Historical MTEI acquisition record',
     description: 'Scale student admissions with proven acquisition funnels across Instagram, Facebook, YouTube, and Google Search at 35% lower cost per inquiry.'
   },
   {
@@ -773,14 +770,14 @@ const allFaqsData: FAQItem[] = [
     category: 'hiring',
     categoryLabel: 'Hiring & Retainers',
     question: 'Why hire Ayaz Aftab as a dedicated performance marketing freelancer in India instead of an agency?',
-    answer: 'When you hire a traditional digital marketing agency in India, your ad account is almost invariably handed off to junior trainees or account managers juggling 15+ clients, while you pay hefty management overheads. As an independent senior performance marketing freelancer managing ₹35L+ in combined monthly ad spend at a sustained 4.0x–4.5x ROAS, I personally architect every Google & Meta campaign, test ad angles, configure server-side GA4/CAPI attribution, and communicate directly with founders via WhatsApp (+91 9263588321). You get senior-executive execution, zero agency bloat, and total transparency.'
+    answer: 'I work directly on campaign and measurement decisions. The portfolio shows dated Meta and Shopify snapshots across individual projects; their objectives and spend are separate and no fixed ROAS or acquisition cost is promised.'
   },
   {
     id: 'faq-pricing-retainer',
     category: 'hiring',
     categoryLabel: 'Hiring & Retainers',
     question: 'How much does a freelance performance marketer in India charge for ad management & SEO?',
-    answer: 'Freelance retainers depend on your monthly ad spend, store scale, and scope of work. Monthly retainers for dedicated performance marketing typically range from ₹35,000 to ₹75,000/month, or a performance-hybrid model for qualifying D2C brands spending ₹2L+/month. Ad spend is paid directly to Google and Meta with zero percentage markups. Every engagement includes weekly strategy sprints, live Looker Studio reporting, and landing page CRO.'
+    answer: 'Freelance retainers depend on your monthly ad spend, store scale, and scope of work. Monthly retainers for dedicated performance marketing typically range from a quoted scope-specific fee, or a performance-hybrid model for qualifying D2C brands spending ₹2L+/month. Ad spend is paid directly to Google and Meta with zero percentage markups. Every engagement includes weekly strategy sprints, live Looker Studio reporting, and landing page CRO.'
   },
   {
     id: 'faq-zero-ad-markup',
@@ -801,14 +798,14 @@ const allFaqsData: FAQItem[] = [
     category: 'meta-google',
     categoryLabel: 'Meta & Google Ads',
     question: 'What scale of monthly ad budgets and ROAS results does Ayaz Aftab manage?',
-    answer: 'I currently manage ₹35L+ in combined monthly paid media budgets across D2C e-commerce, retail, and high-velocity lead-generation portfolios in India (including FFACE — GM Modular & Decoy Luxury Perfumes) at a sustained 4.0x–4.5x ROAS. My verified track record includes 9,452+ customer leads at ₹49.86 CPL (-35% lower CPA), +20% store conversion lift, ₹7.95L+ direct WooCommerce/Amazon GMV, and 247,000+ organic YouTube views.'
+    answer: 'I work directly on campaign and measurement decisions. The portfolio shows dated Meta and Shopify snapshots across individual projects; their objectives and spend are separate and no fixed ROAS or acquisition cost is promised.'
   },
   {
     id: 'faq-creative-fatigue',
     category: 'meta-google',
     categoryLabel: 'Meta & Google Ads',
     question: 'How do you combat ad fatigue and rising CPAs on Meta and Google Ads?',
-    answer: 'Ad fatigue occurs when target audiences repeatedly see identical creatives, dropping click-through rates (CTR) and driving up CPMs. I run weekly 3–5 creative testing sprints pairing high-contrast visual hooks, unboxing reels, founder direct-to-camera angles, customer review carousels, and problem-solution product comparisons. By constantly injecting validated hook concepts into CBO scaling campaigns, we sustain sub-₹50 CPLs and high 4.0x+ ROAS.'
+    answer: 'I work directly on campaign and measurement decisions. The portfolio shows dated Meta and Shopify snapshots across individual projects; their objectives and spend are separate and no fixed ROAS or acquisition cost is promised.'
   },
   {
     id: 'faq-pmax-search',
@@ -877,8 +874,8 @@ const allFaqsData: FAQItem[] = [
     id: 'faq-how-to-start',
     category: 'process',
     categoryLabel: 'Process & Onboarding',
-    question: 'How can I hire you as our digital marketing freelancer or request a free growth audit in India?',
-    answer: 'Getting started is straightforward: click "Chat on WhatsApp" (+91 9263588321) or submit your website and goals in the audit form below. I will personally review your existing Google Ads, Meta Ads accounts, or SEO rankings and provide an actionable growth roadmap within 24 hours.'
+    question: 'How can I hire you as our digital marketing freelancer or request a growth review in India?',
+    answer: 'Getting started is straightforward: click "Chat on WhatsApp" (+91 9263588321) or submit your website and goals in the audit form below. I will personally review your existing Google Ads, Meta Ads accounts, or SEO rankings and agree the next review step.'
   },
   {
     id: 'faq-onboarding-timeline',
@@ -907,7 +904,7 @@ function registerWebMCPTools() {
   try {
     mc.registerTool({
       name: 'get_specialist_summary',
-      description: 'Retrieve structured profile, digital marketing services in India, verified ₹35L+/mo combined ad spend and ROAS metrics, work history, skills, certifications, and contact information for Ayaz Aftab.',
+      description: 'Hands-on acquisition, commerce and measurement work, supported by dated campaign and store evidence rather than a guaranteed outcome.',
       inputSchema: {
         type: 'object',
         properties: {},
@@ -916,7 +913,7 @@ function registerWebMCPTools() {
         return JSON.stringify({
           name: 'Ayaz Aftab',
           role: 'Performance Marketing & E-commerce Growth Lead | Digital Marketing Freelancer & Services India',
-          experienceYears: '5.5+',
+          experienceYears: '5+',
           location: 'Kolkata, West Bengal, India (Serving All Over India & Global Remote)',
           phone: '+91 9263588321',
           whatsapp: 'https://wa.me/919263588321',
@@ -924,9 +921,9 @@ function registerWebMCPTools() {
           linkedin: 'https://www.linkedin.com/in/ayazaftab',
           resumeUrl: 'https://ayaz-aftab-portfolio.vercel.app/resume.pdf',
           metrics: {
-            combinedMonthlyAdSpendManaged: 'INR 35,00,000+ (₹35L+/mo combined across portfolios)',
-            sustainedROAS: '4.0x - 4.5x ROAS',
-            qualifiedAcquisitions: '9,452+ Leads (-35% CPA/CPL at ₹49.86/lead)',
+            reportingScope: 'Native Meta reports and separate Shopify analytics; see dated case studies',
+            reportedValueRatios: 'GM Modular 1.39× and Decoy Luxury 0.88×; 1 Nov 2025–26 Dec 2026; Meta value / all-objective spend',
+            reportedHistoricalAcquisitions: '9,452 reported acquisitions; historical career record, original conversion window not independently verified',
             conversionRateLift: '+20% Landing Page & Store CVR',
             ecommerceGMV: 'INR 7.95 Lakhs+ (WooCommerce & Amazon)',
             youtubeViews: '247,000+ Organic Views'
@@ -1047,12 +1044,10 @@ const Icon = ({ name, size = 20 }: { name: string; size?: number }) => {
 };
 
 const Logo = () => (
-  <div className="logo-icon" aria-hidden="true">
-    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
-      <path fillRule="evenodd" clipRule="evenodd" d="M50 4 L0 100 H19 L50 40 L81 100 H100 L50 4 Z M50 67 L25 100 H75 L50 67 Z" />
-      <path d="M50 33 L44 43 L50 53 L56 43 Z" />
-    </svg>
-  </div>
+  <span className="identity-monogram" aria-hidden="true">
+    <img className="identity-logo-plum" src="/images/identity/Ayaz-Aftab-Monogram-Plum.svg" width="47" height="28" alt="" />
+    <img className="identity-logo-ivory" src="/images/identity/Ayaz-Aftab-Monogram-Ivory.svg" width="47" height="28" alt="" />
+  </span>
 );
 
 const AnimatedSection = ({ children, className = '' }: { children: React.ReactNode; className?: string }) => (
@@ -1065,99 +1060,44 @@ const AnimatedSection = ({ children, className = '' }: { children: React.ReactNo
 
 type NavSectionKey = 'home' | 'about' | 'services' | 'projects' | 'contact';
 
-const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
 
 const Header = ({
   onMenuClick,
   theme,
   onToggleTheme,
   currentPath = '/',
-  activeNavKey = 'home'
+  activeNavKey = 'home', isMenuOpen = false
 }: {
   onMenuClick: () => void;
   theme: 'light' | 'dark';
   onToggleTheme: () => void;
   currentPath?: string;
   activeNavKey?: NavSectionKey;
+  isMenuOpen?: boolean;
 }) => {
-  const navRowRef = useRef<HTMLDivElement>(null);
-  const linkRefs = useRef<Partial<Record<NavSectionKey, HTMLAnchorElement | null>>>({});
-  const [indicator, setIndicator] = useState<{ left: number; width: number; ready: boolean }>({
-    left: 0,
-    width: 0,
-    ready: false
-  });
-
-  const measureIndicator = () => {
-    const targetEl = linkRefs.current[activeNavKey];
-    const rowEl = navRowRef.current;
-    if (targetEl && rowEl) {
-      setIndicator({
-        left: targetEl.offsetLeft,
-        width: targetEl.offsetWidth,
-        ready: true
-      });
-    }
-  };
-
-  useIsomorphicLayoutEffect(() => {
-    measureIndicator();
-  }, [activeNavKey, currentPath]);
-
-  useEffect(() => {
-    const onResize = () => measureIndicator();
-    window.addEventListener('resize', onResize);
-    let cancelled = false;
-    if (document.fonts?.ready) {
-      document.fonts.ready.then(() => {
-        if (!cancelled) measureIndicator();
-      });
-    }
-    return () => {
-      cancelled = true;
-      window.removeEventListener('resize', onResize);
-    };
-  }, [activeNavKey]);
-
   return (
     <header className="header">
       <a href="#main-content" className="skip-link">Skip to main content</a>
       <div className="container header-container">
-        <a href="/" id="nav-logo-link" className="logo-container">
-          <Logo />
-          <div className="logo-text-group">
-            <span className="logo-text">Ayaz Aftab</span>
-            <span className="logo-subtext">Independent growth partner</span>
-          </div>
+        <a href="/" id="nav-logo-link" className="logo-container" aria-label="Ayaz Aftab – home">
+          <span className="identity-signature" aria-hidden="true">
+            <img className="identity-logo-plum" src="/images/identity/Ayaz-Aftab-Signature-Plum.svg" width="196" height="24" alt="" />
+            <img className="identity-logo-ivory" src="/images/identity/Ayaz-Aftab-Signature-Ivory.svg" width="196" height="24" alt="" />
+          </span>
+          <span className="sr-only">Ayaz Aftab – home</span>
         </a>
 
-        <nav className={`nav ${indicator.ready ? 'has-indicator' : ''}`} aria-label="Primary Navigation">
-          <div className="nav-links-row" ref={navRowRef}>
-            {indicator.ready && (
-              <span
-                className="nav-glass-indicator"
-                aria-hidden="true"
-                style={{
-                  width: `${indicator.width}px`,
-                  transform: `translate3d(${indicator.left}px, 0, 0)`
-                }}
-              />
-            )}
+        <nav className="nav" aria-label="Primary Navigation">
+          <div className="nav-links-row">
             <a
-              ref={(el) => {
-                linkRefs.current.home = el;
-              }}
               href="/"
               id="nav-link-home"
               className={`pill-nav-link ${activeNavKey === 'home' ? 'active' : ''}`}
-              aria-current={currentPath === '/' ? 'page' : undefined}
+              aria-current={activeNavKey === 'home' && currentPath === '/' ? 'page' : undefined}
             >
               Home
             </a>
             <a
-              ref={(el) => {
-                linkRefs.current.about = el;
-              }}
               href="/#experience"
               id="nav-link-about"
               className={`pill-nav-link ${activeNavKey === 'about' ? 'active' : ''}`}
@@ -1165,9 +1105,6 @@ const Header = ({
               About
             </a>
             <a
-              ref={(el) => {
-                linkRefs.current.services = el;
-              }}
               href="/#services"
               id="nav-link-services"
               className={`pill-nav-link ${activeNavKey === 'services' ? 'active' : ''}`}
@@ -1175,9 +1112,6 @@ const Header = ({
               Services
             </a>
             <a
-              ref={(el) => {
-                linkRefs.current.projects = el;
-              }}
               href="/#client-results"
               id="nav-link-projects"
               className={`pill-nav-link ${activeNavKey === 'projects' ? 'active' : ''}`}
@@ -1185,9 +1119,6 @@ const Header = ({
               Case Studies
             </a>
             <a
-              ref={(el) => {
-                linkRefs.current.contact = el;
-              }}
               href="/#contact"
               id="nav-link-contact"
               className={`pill-nav-link ${activeNavKey === 'contact' ? 'active' : ''}`}
@@ -1203,7 +1134,7 @@ const Header = ({
             type="button"
             onClick={onToggleTheme}
             className="theme-toggle-btn"
-            aria-label={theme === 'dark' ? 'Switch to Pearl Light Glass theme' : 'Switch to Obsidian Dark Glass theme'}
+            aria-label={theme === 'dark' ? 'Switch to Ivory theme' : 'Switch to Plum theme'}
           >
             <Icon name={theme === 'dark' ? 'sun' : 'moon'} size={14} />
             <span>{theme === 'dark' ? 'Light' : 'Dark'}</span>
@@ -1212,7 +1143,7 @@ const Header = ({
             id="open-mobile-menu-btn"
             onClick={onMenuClick}
             className="menu-icon"
-            aria-label="Open navigation menu"
+            aria-label="Open navigation menu" aria-expanded={isMenuOpen} aria-controls="mobile-navigation"
           >
             <Icon name="menu" size={20} />
           </button>
@@ -1234,13 +1165,21 @@ const OffCanvasMenu = ({
   activeNavKey?: NavSectionKey;
 }) => {
   useEffect(() => {
+    if(!isOpen) return;
+    const dialog = document.getElementById('mobile-navigation');
+    const trigger = document.getElementById('open-mobile-menu-btn');
+    document.getElementById('close-mobile-menu-btn')?.focus({preventScroll:true});
     const handleKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && isOpen) onClose();
+      if (e.key === 'Escape') { e.preventDefault(); onClose(); }
+      if (e.key === 'Tab' && dialog) {
+        const items = Array.from(dialog.querySelectorAll<HTMLElement>('button:not([disabled]), a[href], input, select, textarea')).filter(el=>el.tabIndex>=0 && el.offsetParent!==null);
+        if (e.shiftKey && document.activeElement===items[0]) { e.preventDefault();items.at(-1)?.focus(); }
+        else if(!e.shiftKey && document.activeElement===items.at(-1)){e.preventDefault();items[0]?.focus();}
+      }
     };
-    window.addEventListener('keydown', handleKey);
-    return () => window.removeEventListener('keydown', handleKey);
-  }, [isOpen, onClose]);
-
+    document.addEventListener('keydown', handleKey);
+    return () => {document.removeEventListener('keydown', handleKey);trigger?.focus({preventScroll:true});};
+  }, [isOpen]);
   return (
     <div
       className={`off-canvas-menu-overlay ${isOpen ? 'open' : ''}`}
@@ -1250,7 +1189,7 @@ const OffCanvasMenu = ({
     >
       <div
         className={`off-canvas-menu ${isOpen ? 'open' : ''}`}
-        role="dialog"
+        id="mobile-navigation" role="dialog"
         aria-modal="true"
         aria-label="Mobile Navigation"
         onClick={(e) => e.stopPropagation()}
@@ -1277,27 +1216,30 @@ const OffCanvasMenu = ({
             id="mobile-nav-link-home"
             onClick={onClose}
             className={`menu-link ${activeNavKey === 'home' ? 'active' : ''}`}
-            aria-current={currentPath === '/' ? 'page' : undefined}
+            aria-current={activeNavKey === 'home' && currentPath === '/' ? 'page' : undefined}
             tabIndex={isOpen ? 0 : -1}
           >
             <Icon name="home" size={18} /> Home
           </a>
-          <a href="/#impact" onClick={onClose} className="menu-link" tabIndex={isOpen ? 0 : -1}><Icon name="bar-chart-2" size={18} /> Selected career results</a>
           <a href="/#services" onClick={onClose} className={`menu-link ${activeNavKey === 'services' && currentPath === '/' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="settings" size={18} /> Digital Marketing Services</a>
-          <a href="/google-ads-freelancer-india" onClick={onClose} className={`menu-link ${currentPath === '/google-ads-freelancer-india' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="arrow-right" size={18} /> Google Ads Freelancer India</a>
-          <a href="/meta-ads-freelancer-india" onClick={onClose} className={`menu-link ${currentPath === '/meta-ads-freelancer-india' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="arrow-right" size={18} /> Meta Ads Freelancer India</a>
-          <a href="/digital-marketing-freelancer-in-kolkata" onClick={onClose} className={`menu-link ${currentPath === '/digital-marketing-freelancer-in-kolkata' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="arrow-right" size={18} /> Digital Marketing Kolkata</a>
+          <a href="/#brand-directory" onClick={onClose} className="menu-link" tabIndex={isOpen ? 0 : -1}><Icon name="briefcase" size={18} /> Brand experience directory</a>
           <a href="/#client-results" onClick={onClose} className={`menu-link ${activeNavKey === 'projects' && currentPath === '/' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="star" size={18} /> Case Studies</a>
-          <a href="/#india-freelancer" onClick={onClose} className="menu-link" tabIndex={isOpen ? 0 : -1}><Icon name="check-circle" size={18} /> Pan-India Industries</a>
-          <a href="/#process" onClick={onClose} className="menu-link" tabIndex={isOpen ? 0 : -1}><Icon name="tool" size={18} /> 4-Step Growth System</a>
-          <a href="/#experience" onClick={onClose} className={`menu-link ${activeNavKey === 'about' && currentPath === '/' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="briefcase" size={18} /> About &amp; 5.5+ Years Experience</a>
-          <a href="/#skills" onClick={onClose} className="menu-link" tabIndex={isOpen ? 0 : -1}><Icon name="award" size={18} /> Skills &amp; Certifications</a>
+          <a href="/#experience" onClick={onClose} className={`menu-link ${activeNavKey === 'about' && currentPath === '/' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="briefcase" size={18} /> About &amp; 5+ Years Experience</a>
           <a href="/resume" onClick={onClose} className={`menu-link ${currentPath === '/resume' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="download" size={18} /> Online Master Resume</a>
-          <a href="/faq" onClick={onClose} className={`menu-link ${currentPath === '/faq' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="help-circle" size={18} /> FAQ Directory (18+ Answers)</a>
-          <a href="/terms" onClick={onClose} className={`menu-link ${currentPath === '/terms' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="file-text" size={18} /> Terms &amp; Conditions</a>
-          <a href="/privacy" onClick={onClose} className={`menu-link ${currentPath === '/privacy' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="shield" size={18} /> Privacy Policy</a>
           <a href="/#contact" onClick={onClose} className={`menu-link ${activeNavKey === 'contact' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="mail" size={18} /> Book a Consultation</a>
-        </nav>
+        
+          <details className="identity-menu-more"><summary>More resources <span aria-hidden="true">+</span></summary>
+<a href="/#impact" onClick={onClose} className="menu-link" tabIndex={isOpen ? 0 : -1}><Icon name="bar-chart-2" size={18} /> Selected career results</a>
+<a href="/google-ads-freelancer-india" onClick={onClose} className={`menu-link ${currentPath === '/google-ads-freelancer-india' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="arrow-right" size={18} /> Google Ads Freelancer India</a>
+<a href="/meta-ads-freelancer-india" onClick={onClose} className={`menu-link ${currentPath === '/meta-ads-freelancer-india' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="arrow-right" size={18} /> Meta Ads Freelancer India</a>
+<a href="/digital-marketing-freelancer-in-kolkata" onClick={onClose} className={`menu-link ${currentPath === '/digital-marketing-freelancer-in-kolkata' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="arrow-right" size={18} /> Digital Marketing Kolkata</a>
+<a href="/#india-freelancer" onClick={onClose} className="menu-link" tabIndex={isOpen ? 0 : -1}><Icon name="check-circle" size={18} /> Pan-India Industries</a>
+<a href="/#process" onClick={onClose} className="menu-link" tabIndex={isOpen ? 0 : -1}><Icon name="tool" size={18} /> 4-Step Growth System</a>
+<a href="/#skills" onClick={onClose} className="menu-link" tabIndex={isOpen ? 0 : -1}><Icon name="award" size={18} /> Skills &amp; Certifications</a>
+<a href="/faq" onClick={onClose} className={`menu-link ${currentPath === '/faq' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="help-circle" size={18} /> FAQ Directory (18+ Answers)</a>
+<a href="/terms" onClick={onClose} className={`menu-link ${currentPath === '/terms' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="file-text" size={18} /> Terms &amp; Conditions</a>
+<a href="/privacy" onClick={onClose} className={`menu-link ${currentPath === '/privacy' ? 'active' : ''}`} tabIndex={isOpen ? 0 : -1}><Icon name="shield" size={18} /> Privacy Policy</a>
+</details></nav>
         <a
           href={WHATSAPP_URL}
           id="mobile-whatsapp-btn"
@@ -1356,91 +1298,16 @@ const OffCanvasMenu = ({
   );
 };
 
-const Hero = () => (
-  <section id="top" className="studio-hero">
-    <div className="container studio-container">
-      <div className="studio-hero-kicker"><span>Performance marketing &amp; e-commerce freelancer</span><span>Based in Kolkata, India · Working globally</span></div>
-      <div className="studio-hero-title">
-        <h1>Ayaz Aftab<span>.</span></h1>
-        <span className="studio-index">EST.<br/>2021</span>
-      </div>
-      <div className="studio-hero-grid">
-        <div className="studio-intro">
-          <h2>I help brands<br/>sell more.</h2>
-          <p>I manage Google and Meta Ads, e-commerce growth and conversion tracking. I connect the ad account, the creative, the website and the business outcome.</p>
-          <div className="studio-actions"><a href="#contact" className="btn btn-primary">Start a project <Icon name="arrow-right" size={16}/></a><a href="#client-results" className="studio-underlined">Explore my work ↓</a></div>
-          <div className="studio-availability"><span/> Available for projects &amp; growth roles</div>
-        </div>
-        <figure className="studio-project-board">
-          <div className="studio-board-art">
-            <div className="studio-board-caption"><span>DECOY / FFACE</span><span>COMMERCE DESIGN</span></div>
-            <img className="studio-board-collection" src="/images/work/decoy-collection.webp" width="593" height="593" alt="Decoy Luxury Attar Trio collection design"/>
-            <img className="studio-board-mobile" src="/images/work/decoy-mobile.webp" width="390" height="1071" alt="Mobile product detail page design preview"/>
-          </div>
-          <figcaption>01 / Decoy Luxury — e-commerce product page concept, not a live result.</figcaption>
-        </figure>
-      </div>
-      <div className="studio-proof-strip" id="impact">
-        <div><strong>5.5+ yrs</strong><span>Hands-on experience</span></div>
-        <div><strong>4.0–4.5×</strong><span>Historical ROAS, selected accounts</span></div>
-        <div><strong>9,452</strong><span>Reported customer acquisitions</span></div>
-        <div><strong>₹6L+</strong><span>Flagship monthly ad spend</span></div>
-      </div>
-      <div className="studio-brandline"><span>SELECTED MANDATES</span><ul><li>GM Modular</li><li>Decoy Luxury</li><li>Nolte Küchen</li><li>Whispering Weaves</li><li>Bhawani Fitness</li></ul></div>
-    </div>
-  </section>
-);
-
 const ProvenImpact = () => (
-  <section id="impact" className="section-alt" aria-labelledby="impact-heading">
-    <AnimatedSection className="container">
-      <div className="section-header">
-        <span className="section-eyebrow">Audited Portfolio Metrics</span>
-        <h2 id="impact-heading" className="section-title">Executive Performance &amp; Revenue Impact</h2>
-        <p className="section-subtitle">
-          Verified results delivered across D2C e-commerce brands, retail leaders, and high-velocity lead generation funnels across India.
-        </p>
-      </div>
-      <div className="impact-grid">
-        <div className="info-card">
-          <div>
-            <p className="impact-metric">₹35L+/Mo</p>
-            <p className="impact-label">Combined Ad Spend Managed</p>
-          </div>
-          <p className="impact-context">
-            Directing high-velocity Meta Ads (CBO/ABO) &amp; Google PMax/Search budgets across active brand &amp; consulting portfolios.
-          </p>
-        </div>
-        <div className="info-card">
-          <div>
-            <p className="impact-metric">4.0x–4.5x</p>
-            <p className="impact-label">Sustained Return on Ad Spend</p>
-          </div>
-          <p className="impact-context">
-            Consistent multi-channel ROAS backed by ₹7.95L+ direct WooCommerce/Amazon GMV and weekly creative hook testing.
-          </p>
-        </div>
-        <div className="info-card">
-          <div>
-            <p className="impact-metric">9,452+</p>
-            <p className="impact-label">Qualified Leads Generated</p>
-          </div>
-          <p className="impact-context">
-            Compressed CPA/CPL by 35% (averaging ₹49.86/lead) across high-intent Google Search and Meta acquisition funnels.
-          </p>
-        </div>
-        <div className="info-card">
-          <div>
-            <p className="impact-metric">+20%</p>
-            <p className="impact-label">Store &amp; Landing Page CVR Lift</p>
-          </div>
-          <p className="impact-context">
-            Paired Shopify/WooCommerce CRO &amp; server-side GA4/CAPI tracking with 247,000+ free organic YouTube views.
-          </p>
-        </div>
-      </div>
-    </AnimatedSection>
-  </section>
+  <section id="impact" className="section-alt" aria-labelledby="impact-heading"><AnimatedSection className="container">
+   <div className="section-header"><span className="section-eyebrow">PROFESSIONAL EVIDENCE</span><h2 id="impact-heading" className="section-title">Selected reporting snapshots.</h2><p className="section-subtitle">Separate reports and business results, not a blended performance claim.</p></div>
+   <div className="impact-grid">{[
+     ['₹93.85 lakh','GM Modular · total Shopify sales','All-channel, 1 Nov 2025–26 Dec 2026; not ad revenue.'],
+     ['1,390','Decoy Luxury · paid digital orders','Two October–November 2026 order extracts; not delivered profit.'],
+     ['474','Classy Couture · Meta conversations','1–21 Dec 2026, ₹7.99 per conversation; not qualified leads.'],
+     ['162','Special Minds · WhatsApp-button clicks','Google Ads, 3 Aug–27 Dec 2026; not sent messages or qualified enquiries.']
+   ].map(([amount,label,context])=><article className="info-card" key={label}><div><p className="impact-metric">{amount}</p><p className="impact-label">{label}</p></div><p className="impact-context">{context}</p></article>)}</div>
+  </AnimatedSection></section>
 );
 
 const serviceEditorial = [
@@ -1482,7 +1349,7 @@ const IndiaFreelancerSection = () => (
           Digital Marketing Freelancer in Kolkata &amp; Pan-India Growth Hubs
         </h2>
         <p className="section-subtitle">
-          Skip agency overhead and work directly with a performance marketing freelancer India &amp; digital marketing freelancer in Kolkata managing ₹35L+/mo across Kolkata, Delhi NCR, Mumbai, Bengaluru, Hyderabad, Pune, Chennai, and Jaipur.
+          Skip agency overhead and work directly with a performance marketing freelancer India &amp; digital marketing freelancer in Kolkata managing client-specific media budgets across Kolkata, Delhi NCR, Mumbai, Bengaluru, Hyderabad, Pune, Chennai, and Jaipur.
         </p>
       </div>
 
@@ -1546,7 +1413,7 @@ const IndiaFreelancerSection = () => (
 );
 
 const caseEditorial = [
-  { id: 1, category: 'Paid media & commerce', metric: '4.0×', title: 'Scaling retail and D2C with disciplined media buying.', desc: 'Meta and Google acquisition, Shopify merchandising, funnel tracking and weekly creative tests.', tone: 'case-forest' },
+  { id: 1, category: 'Paid media & commerce', metric: '1.39× / 0.88×', title: 'FFACE: separate paid acquisition from store performance.', desc: 'Native Meta reports, Shopify records and attribution caveats for two separate business models.' },
   { id: 2, category: 'E-commerce growth', metric: '₹7.95L', title: 'Building a multi-channel commerce engine.', desc: 'WooCommerce, Amazon listings, paid search and organic product discovery.', tone: 'case-sand' },
   { id: 3, category: 'Lead generation & CRO', metric: '−35%', title: 'Reducing acquisition costs with focused experimentation.', desc: 'Creative tests, mobile-first landing pages and conversion-rate improvements.', tone: 'case-charcoal' },
   { id: 4, category: 'Organic search & video', metric: '247K+', title: 'Turning useful product content into organic discovery.', desc: 'YouTube search intent, product demonstrations and content optimisation.', tone: 'case-cream' },
@@ -1569,7 +1436,7 @@ const FeaturedProjects = ({ onProjectClick }: { onProjectClick: (project: Projec
             return <article id={`case-study-${project.id}`} key={project.id} className="studio-archive-row">
               <span className="studio-row-index">0{project.id}</span>
               <div><p className="studio-overline">{project.client} / {c.category}</p><h3><a href={`/case-studies/${project.slug}`}>{c.title}</a></h3><p>{c.desc}</p></div>
-              <div className="studio-archive-result"><strong>{c.metric}</strong><span>{project.editorial?.label || (project.id===1?'Historical ROAS':project.id===2?'Direct store GMV':project.id===3?'Acquisition cost': 'Organic YouTube views')}</span></div>
+              <div className="studio-archive-result"><strong>{c.metric}</strong><span>{project.editorial?.label || (project.id===1?'Meta value / all spend':project.id===2?'Direct store GMV':project.id===3?'Acquisition cost': 'Organic YouTube views')}</span></div>
               <a className="studio-row-arrow" href={`/case-studies/${project.slug}`} aria-label={`Read ${project.client} case study`}>↗</a>
             </article>;
           })}
@@ -1763,7 +1630,7 @@ const Achievements = () => (
         <p className="section-subtitle">Selected historical results from my professional experience, not promises of future performance.</p>
       </div>
       <div className="achievements-grid">
-        {[['5.5+ years','Hands-on digital marketing, e-commerce and acquisition.'],['₹6L+/mo','Flagship paid media portfolio managed at FFACE.'],['₹7.95L','Direct WooCommerce and Amazon GMV at Jaffri Creations.'],['−35%','Acquisition cost improvement in MTEI Services work.'],['+20%','Landing-page conversion lift through CRO at MTEI Services.'],['247K+','Organic YouTube views through product-led video content.']].map(([value, label]) => (
+        {[['5+ years','Hands-on digital marketing, e-commerce and acquisition.'],['1,390','Paid digital orders, Decoy Luxury October–November 2026 extracts.'],['₹7.95L','Direct WooCommerce and Amazon GMV at Jaffri Creations.'],['−35%','Acquisition cost improvement in MTEI Services work.'],['+20%','Landing-page conversion lift through CRO at MTEI Services.'],['247K+','Organic YouTube views through product-led video content.']].map(([value, label]) => (
           <article className="achievement-entry" key={value}><strong>{value}</strong><p>{label}</p></article>
         ))}
       </div>
@@ -1775,7 +1642,6 @@ const HomeAdditionalDetails = () => (
   <div className="studio-extra">
     <div className="container studio-container studio-extra-links"><a href="/resume">Full résumé &amp; certifications <span>↗</span></a><a href="/faq">Common questions <span>↗</span></a><a href="/digital-marketing-freelancer-in-kolkata">Service areas <span>↗</span></a></div>
     <div id="process" className="studio-process-short container studio-container"><h2>How I work</h2><p>Audit first. Fix tracking and delivery. Test distinct creatives. Measure revenue and qualified enquiries, then scale with discipline.</p></div>
-    <div id="skills" className="studio-process-short container studio-container"><h2>Tools I work with</h2><p><a href="/meta-ads-freelancer-india">Meta Ads</a> · <a href="/google-ads-freelancer-india">Google Ads</a> · <a href="/services/ga4-gtm-capi-tracking-cro">GA4 &amp; GTM</a> · <a href="/services/ecommerce-growth-shopify-woocommerce-amazon">Shopify, WooCommerce &amp; Amazon</a> · CRM · Looker Studio</p></div>
     <div id="india-freelancer" className="studio-process-short container studio-container"><h2>India &amp; international</h2><p>Kolkata, pan-India and remote client projects. <a href="/digital-marketing-freelancer-in-kolkata">Explore service areas ↗</a></p></div>
     <div id="testimonials" className="studio-process-short container studio-container"><h2>Client references</h2><p>Ask for a reference relevant to your project. The portfolio features documented work rather than unverified endorsements.</p></div>
   </div>
@@ -1819,7 +1685,7 @@ const Skills = () => (
               'Google Ads (Search & PMax)',
               'Google Shopping & Merchant Center',
               'LinkedIn Ads (B2B Demand Gen)',
-              '₹35L+/Mo Budget Pacing & ROAS',
+              'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
               'Shopify Store Administration',
               'WooCommerce Operations',
               'Amazon Seller Central & A+ Content',
@@ -1861,20 +1727,20 @@ const Skills = () => (
         <div className="skill-card certifications-card">
           <div className="skills-header">
             <Icon name="award" size={19} />
-            <h3 className="skills-title">Official Certifications</h3>
+            <h3 className="skills-title">Recorded Training &amp; Credentials</h3>
           </div>
           <div className="certifications-list">
             <p className="certification-group">
-              <strong>Google:</strong> GA4, AI-Powered Performance Ads &amp; Shopping Ads Certified.
+              <strong>Google:</strong> GA4, AI-Powered Performance Ads &amp; Shopping Ads.
             </p>
             <p className="certification-group">
-              <strong>Meta:</strong> Certified Digital Marketing Associate.
+              <strong>Meta:</strong> Digital Marketing Associate (recorded credential).
             </p>
             <p className="certification-group">
-              <strong>HubSpot:</strong> Inbound Marketing &amp; CRM Automation Certified.
+              <strong>HubSpot:</strong> Inbound Marketing &amp; CRM Automation.
             </p>
             <p className="certification-group">
-              <strong>Amazon &amp; Semrush:</strong> Sponsored Ads &amp; SEO Toolkit Certified.
+              <strong>Amazon &amp; Semrush:</strong> Sponsored Ads &amp; SEO Toolkit.
             </p>
           </div>
         </div>
@@ -1886,7 +1752,7 @@ const Skills = () => (
             <h3 className="education-degree">Bachelor of Business Administration (BBA)</h3>
             <p className="education-university">Manipal University Jaipur</p>
           </div>
-          <span className="education-date">Business Administration &amp; Marketing</span>
+          <span className="education-date">In progress · Business Administration &amp; Marketing</span>
         </div>
         <div className="education-card">
           <div>
@@ -1997,14 +1863,7 @@ const Footer = () => {
       window.location.href = mailtoLink;
     }
 
-    setStatusMessage('Opening your email client—or click WhatsApp for an instant response.');
-    setFormData({
-      name: '',
-      phone: '',
-      email: '',
-      inquiryType: 'Google Ads & Meta Ads Scaling (Leads & Sales)',
-      message: ''
-    });
+    setStatusMessage('Email draft prepared. Review and send it in your email app, or continue via WhatsApp.');
     setTimeout(() => setStatusMessage(''), 4000);
   };
 
@@ -2016,7 +1875,7 @@ const Footer = () => {
             <span className="section-eyebrow">CONTACT / LET’S TALK</span>
             <h2 className="footer-title">Let’s work on what matters next.</h2>
             <p className="footer-subtitle">
-              Tell me what you're building, what's working and what isn't. Let's find the next practical step.
+              Share your website, monthly spend range and one decision you need to make. For recruiters, share the role, market and scope.
             </p>
 
             <div className="contact-direct-bar">
@@ -2056,7 +1915,7 @@ const Footer = () => {
               id="contact-form"
               className="contact-form"
               toolname="send_marketing_inquiry"
-              tooldescription="Request a digital marketing consultation, free Google/Meta Ads & SEO audit, Shopify/Amazon growth proposal, or full-time growth lead inquiry from Ayaz Aftab"
+              tooldescription="Prepare a consultation, audit, growth proposal or full-time role enquiry for review in the visitor’s email or WhatsApp client"
               onSubmit={handleSubmit}
             >
               <div className="form-row">
@@ -2134,8 +1993,8 @@ const Footer = () => {
                   name="message"
                   title="Detailed message describing your business, website URL, monthly ad budget, or growth goals"
                   className="form-textarea"
-                  placeholder="Share your website URL, current monthly ad spend, target ROAS/CPL, or role details..."
-                  toolparamdescription="Business details, website URL for free audit, monthly ad budget, or role details"
+                  placeholder="Share your store or website URL, monthly spend range, and the one decision you need to make..."
+                  toolparamdescription="Website URL, monthly spend range, business objective or role details"
                   rows={4}
                   value={formData.message}
                   onChange={handleInputChange}
@@ -2145,7 +2004,7 @@ const Footer = () => {
 
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '0.75rem' }}>
                 <button id="contact-submit-btn" type="submit" className="btn btn-primary form-submit-btn">
-                  <span>Request Growth Audit</span>
+                  <span>Prepare enquiry via email</span>
                   <Icon name="arrow-right" size={15} />
                 </button>
                 <button
@@ -2177,7 +2036,7 @@ const Footer = () => {
             </ul>
           </div>
           <div>
-            <p className="footer-seo-title">Verified Case Studies</p>
+            <p className="footer-seo-title">Case Studies &amp; Evidence</p>
             <ul className="footer-seo-list">
               {projectsData.map((proj) => (
                 <li key={proj.id}>
@@ -2191,7 +2050,7 @@ const Footer = () => {
           <div>
             <p className="footer-seo-title">Credentials &amp; Resume</p>
             <ul className="footer-seo-list">
-              <li><a href="/" className="footer-seo-link">Portfolio Overview (₹35L+/Mo Managed)</a></li>
+              <li><a href="/" className="footer-seo-link">Portfolio Overview</a></li>
               <li><a href="/resume" className="footer-seo-link">Online Master Resume</a></li>
               <li><a href="/faq" className="footer-seo-link">FAQ Directory (18+ Answers)</a></li>
               <li><a href="/terms" className="footer-seo-link">Terms &amp; Conditions</a></li>
@@ -2206,8 +2065,8 @@ const Footer = () => {
               <li><a href="/google-ads-freelancer-india" className="footer-seo-link">Google Ads Freelancer India</a></li>
               <li><a href="/meta-ads-freelancer-india" className="footer-seo-link">Meta Ads Freelancer India</a></li>
               <li><a href="/digital-marketing-freelancer-in-kolkata" className="footer-seo-link">Digital Marketing Freelancer in Kolkata</a></li>
-              <li><a href="/#india-freelancer" className="footer-seo-link">Performance Marketer in Delhi NCR &amp; Mumbai</a></li>
-              <li><a href="/#india-freelancer" className="footer-seo-link">Performance Marketer Bengaluru &amp; Hyderabad</a></li>
+              <li><a href="/#india-freelancer" className="footer-seo-link">Remote service areas</a></li>
+              <li><a href="/#india-freelancer" className="footer-seo-link">India &amp; international projects</a></li>
               <li><a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="footer-seo-link">WhatsApp Consultation: +91 9263588321</a></li>
             </ul>
           </div>
@@ -2305,7 +2164,7 @@ const ProjectModal = ({ project, onClose }: { project: Project | null; onClose: 
 
               {project.testimonial && (
                 <div className="modal-section">
-                  <h3 className="modal-section-title">Client Endorsement</h3>
+                  <h3 className="modal-section-title">Client reference</h3>
                   <blockquote className="testimonial-quote" style={{ marginBottom: 0 }}>
                     &ldquo;{project.testimonial}&rdquo;
                   </blockquote>
@@ -2315,7 +2174,7 @@ const ProjectModal = ({ project, onClose }: { project: Project | null; onClose: 
 
             <div className="modal-sidebar">
               <div className="modal-sidebar-box">
-                <h3 className="modal-section-title">Verified Key Results</h3>
+                <h3 className="modal-section-title">Reported Key Results</h3>
                 <ul className="modal-results-list">
                   {project.results.map((result, index) => (
                     <li key={index} className="modal-result-item">
@@ -2409,16 +2268,17 @@ const CaseStudyPage = ({ project }: { project: Project }) => {
             </ol>
           </nav>
 
-          <span className="hero-role-kicker">{project.client} • Verified Performance Case Study</span>
+          <span className="hero-role-kicker">{project.client} • Professional case study</span>
           <h1 id="case-study-page-title" className="section-title" style={{ marginBottom: '0.85rem' }}>
             {project.title}
           </h1>
           <p className="section-subtitle" style={{ marginBottom: '1.35rem', maxWidth: '760px' }}>
             {project.summary}
           </p>
+          {(project.id>=10 || project.id===1 || project.id===2 || project.id===4) && <figure className="identity-case-cover"><img src={project.imageUrl} width="1200" height="750" alt={project.client+' brand-published product or editorial artwork'} loading="eager" decoding="async"/><figcaption>© {project.client} · brand-published imagery</figcaption></figure>}
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', alignItems: 'center' }}>
             <span className="project-badge" style={{ fontSize: '0.84rem', padding: '0.35rem 0.9rem' }}>
-              Verified Impact: {project.keyResult}
+              Reported result: {project.keyResult}
             </span>
             {project.tags.map((tag) => (
               <span key={tag} className="project-tag">{tag}</span>
@@ -2453,7 +2313,7 @@ const CaseStudyPage = ({ project }: { project: Project }) => {
 
               {project.testimonial && (
                 <div className="modal-section">
-                  <h2 className="modal-section-title">5. Client Endorsement</h2>
+                  <h2 className="modal-section-title">5. Client reference</h2>
                   <blockquote className="testimonial-quote" style={{ marginBottom: 0 }}>
                     &ldquo;{project.testimonial}&rdquo;
                   </blockquote>
@@ -2476,7 +2336,7 @@ const CaseStudyPage = ({ project }: { project: Project }) => {
                     <img
                       key={vis}
                       src={vis}
-                      alt={`${project.title} — Performance Breakdown ${idx + 1}`}
+                      alt={`${project.client} — published visual or dated reporting excerpt ${idx + 1}`}
                       className="carousel-image"
                       width="800"
                       height="450"
@@ -2487,9 +2347,9 @@ const CaseStudyPage = ({ project }: { project: Project }) => {
               </div>}
             </div>
 
-            <aside className="modal-sidebar" aria-label="Verified Key Results">
+            <aside className="modal-sidebar" aria-label="Reported Key Results">
               <div className="modal-sidebar-box">
-                <h2 className="modal-section-title">Verified Key Results</h2>
+                <h2 className="modal-section-title">Reported Key Results</h2>
                 <ul className="modal-results-list">
                   {project.results.map((result, index) => (
                     <li key={index} className="modal-result-item">
@@ -2505,7 +2365,7 @@ const CaseStudyPage = ({ project }: { project: Project }) => {
                     <span>Book a Consultation</span>
                   </a>
                   <a href="#contact" className="btn btn-primary" style={{ width: '100%' }}>
-                    <span>Request Growth Audit</span>
+                    <span>Prepare enquiry via email</span>
                     <Icon name="arrow-right" size={15} />
                   </a>
                   <a href="/resume.pdf" download target="_blank" rel="noopener noreferrer" className="btn btn-secondary" style={{ width: '100%' }}>
@@ -2575,12 +2435,12 @@ const ResumePage = () => (
           </ol>
         </nav>
 
-        <span className="hero-role-kicker">Kolkata, India • ₹35L+/Mo Combined Ad Spend • +91 9263588321</span>
+        <span className="hero-role-kicker">Kolkata, India • Marketing practice since July 2021 • +91 9263588321</span>
         <h1 id="resume-page-title" className="section-title" style={{ marginBottom: '0.65rem' }}>
           Ayaz Aftab — Performance Marketing &amp; E-commerce Growth Lead
         </h1>
         <p className="section-subtitle" style={{ maxWidth: '820px', marginBottom: '1.5rem' }}>
-          Performance Marketing &amp; E-commerce Specialist with 5.5+ years of experience scaling D2C, B2B, and marketplace brands across India. Proven track record of directing ₹35L+ in combined monthly paid ad spend across Meta and Google at a sustained 4.0x–4.5x ROAS, driving 9,452+ qualified acquisitions, and lifting store conversions by 20%. Deep proficiency in Shopify/WooCommerce operations, Google Merchant Center feeds, GA4 custom event tracking, and direct-response creative testing.
+          Performance Marketing &amp; E-commerce Specialist practicing since July 2021, with experience in D2C, B2B and marketplace brands. I work across Google Ads, Meta Ads, Shopify, GA4, GTM, CRO and campaign reporting. The case studies distinguish platform attribution, store orders and enquiry quality.
         </p>
 
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
@@ -2648,7 +2508,7 @@ const FAQPage = () => {
             Frequently Asked Questions: Hiring a Performance Marketing &amp; Digital Marketing Freelancer in India
           </h1>
           <p className="section-subtitle" style={{ maxWidth: '820px', marginBottom: '1.5rem' }}>
-            Direct, candid answers regarding monthly retainers, ad budget scale (₹35L+/mo managed), sustained 4.0x–4.5x ROAS realities, 100% ad account ownership, tracking signal recovery (Meta CAPI / GA4), and pan-India remote collaboration.
+            Direct answers about engagement scopes, media budgets, measurement, client responsibilities and realistic expectations.
           </p>
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', alignItems: 'center' }}>
@@ -2658,7 +2518,7 @@ const FAQPage = () => {
             </a>
             <a href="/#contact" className="btn btn-primary">
               <Icon name="mail" size={15} />
-              <span>Request Free 24h Growth Audit</span>
+              <span>Request Initial Growth Audit</span>
             </a>
             <a href="/" className="btn btn-ghost">
               <span>Back to Home</span>
@@ -2850,7 +2710,7 @@ const TermsPage = () => {
               <span className="legal-clause-num">06</span>
               <h2 className="legal-clause-title">Performance Realities, ROAS &amp; Advertising Disclaimers</h2>
               <p className="legal-clause-text">
-                While Ayaz Aftab applies proven, data-backed frameworks managing ₹35L+ monthly spend at historical 4.0x–4.5x ROAS and -35% CPA reductions, digital advertising is inherently subject to external market dynamics, competitor bidding fluctuations, consumer demand cycles, website uptime, inventory availability, and third-party platform algorithm updates (Google, Meta, Amazon). Consequently, specific return on ad spend (ROAS), cost per lead (CPL), or search ranking guarantees cannot be legally warranted. Optimization is conducted with highest industry care, real-time testing, and data-driven discipline.
+                Advertising outcomes are subject to market conditions, competition, demand, website uptime, inventory and platform changes. No specific ROAS, CPL or search ranking is guaranteed. Any optimisation decision should be assessed against its agreed reporting definition and baseline.
               </p>
             </article>
 
@@ -2997,7 +2857,7 @@ const PrivacyPolicyPage = () => {
                 We process your personal information strictly for legitimate commercial and professional purposes based on your explicit consent and pre-contractual requests:
               </p>
               <ul className="legal-bullet-list">
-                <li>Evaluating your business goals and delivering a bespoke 24-hour growth audit.</li>
+                <li>Evaluating your business goals and preparing a scoped growth review.</li>
                 <li>Communicating strategy roadmaps, campaign proposals, and retainer terms.</li>
                 <li>Executing agreed freelance marketing services (ad management, SEO, CRO).</li>
                 <li>Complying with statutory accounting, GST invoicing, and tax obligations under Indian law.</li>
@@ -3129,7 +2989,7 @@ const ServiceLandingPage = ({ service }: { service: ServicePageData }) => {
               Proven Track Record: {service.keyMetricBadge}
             </span>
             <a href="#contact" className="btn btn-primary">
-              <span>Request a Free Audit</span>
+              <span>Request a project review</span>
               <Icon name="arrow-right" size={15} />
             </a>
             <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp">
@@ -3316,7 +3176,7 @@ const DedicatedLandingPage = ({ page }: { page: LandingPageData }) => {
               Verified Benchmark: {page.badge}
             </span>
             <a href="#contact" id={`landing-${page.slug}-audit-cta`} className="btn btn-primary">
-              <span>Free 24-Hour Growth Audit</span>
+              <span>Initial Growth Audit</span>
               <Icon name="arrow-right" size={15} />
             </a>
             <a
@@ -3435,7 +3295,7 @@ const DedicatedLandingPage = ({ page }: { page: LandingPageData }) => {
                     <span>WhatsApp: +91 9263588321</span>
                   </a>
                   <a href="#contact" className="btn btn-primary" style={{ width: '100%' }}>
-                    <span>Request Free 24h Audit</span>
+                    <span>Request Initial Audit</span>
                     <Icon name="arrow-right" size={15} />
                   </a>
                   <a href="/resume" className="btn btn-secondary" style={{ width: '100%' }}>
@@ -3539,7 +3399,7 @@ const getNavKeyForLocation = (path: string, hash = ''): NavSectionKey => {
   if (path === '/') {
     if (hash === '#experience' || hash === '#skills' || hash === '#faq' || hash === '#education') return 'about';
     if (hash === '#services' || hash === '#india-freelancer' || hash === '#process') return 'services';
-    if (hash === '#client-results' || hash === '#projects') return 'projects';
+    if (hash === '#client-results' || hash === '#projects' || hash === '#brand-directory' || hash === '#work-evidence') return 'projects';
     if (hash === '#contact') return 'contact';
     return 'home';
   }
@@ -3564,16 +3424,7 @@ export const App = ({ initialPath }: { initialPath?: string } = {}) => {
     )
   );
   const [routeTransitionId, setRouteTransitionId] = useState(0);
-  const [isPageTransitioning, setIsPageTransitioning] = useState(false);
-  const [isSectionTransitioning, setIsSectionTransitioning] = useState(false);
-
   const pendingHashRef = useRef<string>('');
-  const scrollLockUntilRef = useRef<number>(0);
-  const scrollRafRef = useRef<number | null>(null);
-  const pageTimerRef = useRef<number | null>(null);
-  const sectionTimerRef = useRef<number | null>(null);
-  const spotlightTimerRef = useRef<number | null>(null);
-
   const [theme, setTheme] = useState<'light' | 'dark'>(() => {
     if (typeof document !== 'undefined') {
       try {
@@ -3598,95 +3449,11 @@ export const App = ({ initialPath }: { initialPath?: string } = {}) => {
     return 'light';
   });
 
-  // Measure layout offset independently of any active CSS scale/translate animations
-  const getDocumentOffsetTop = (el: HTMLElement): number => {
-    let top = 0;
-    let node: HTMLElement | null = el;
-    while (node) {
-      top += node.offsetTop;
-      node = node.offsetParent as HTMLElement | null;
-    }
-    return Math.max(0, top - 88);
-  };
-
-  const triggerSpotlight = (targetEl: HTMLElement | null) => {
-    if (typeof window === 'undefined' || !targetEl) return;
-    if (spotlightTimerRef.current !== null) {
-      window.clearTimeout(spotlightTimerRef.current);
-    }
-    document.querySelectorAll('.section-glass-spotlight').forEach((n) => n.classList.remove('section-glass-spotlight'));
-    void targetEl.offsetWidth;
-    targetEl.classList.add('section-glass-spotlight');
-    spotlightTimerRef.current = window.setTimeout(() => {
-      targetEl.classList.remove('section-glass-spotlight');
-      spotlightTimerRef.current = null;
-    }, 800);
-  };
-
-  const fluidScrollToY = (targetY: number, durationMs = 580) => {
-    if (typeof window === 'undefined') return;
-    if (scrollRafRef.current !== null) {
-      window.cancelAnimationFrame(scrollRafRef.current);
-      scrollRafRef.current = null;
-    }
-    const clampedTarget = Math.max(0, targetY);
-    const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
-    if (reduced || Math.abs(clampedTarget - window.scrollY) < 4) {
-      window.scrollTo({ top: clampedTarget, behavior: 'instant' as ScrollBehavior });
-      return;
-    }
-
-    const startY = window.scrollY;
-    const delta = clampedTarget - startY;
-    const startTime = performance.now();
-
-    const step = (now: number) => {
-      const elapsed = now - startTime;
-      const progress = Math.min(1, elapsed / durationMs);
-      // Fluid easeInOutCubic curve for silk-smooth transitions
-      const eased =
-        progress < 0.5
-          ? 4 * progress * progress * progress
-          : 1 - Math.pow(-2 * progress + 2, 3) / 2;
-      window.scrollTo({
-        top: Math.round(startY + delta * eased),
-        behavior: 'instant' as ScrollBehavior
-      });
-      if (progress < 1) {
-        scrollRafRef.current = window.requestAnimationFrame(step);
-      } else {
-        scrollRafRef.current = null;
-      }
-    };
-
-    scrollRafRef.current = window.requestAnimationFrame(step);
-  };
-
-  const triggerPageGlassTransition = () => {
-    if (typeof window === 'undefined') return;
-    if (pageTimerRef.current !== null) {
-      window.clearTimeout(pageTimerRef.current);
-    }
-    setIsPageTransitioning(true);
-    pageTimerRef.current = window.setTimeout(() => {
-      setIsPageTransitioning(false);
-      pageTimerRef.current = null;
-    }, 480);
-  };
-
-  const triggerSectionGlassPulse = () => {
-    if (typeof window === 'undefined') return;
-    if (sectionTimerRef.current !== null) {
-      window.clearTimeout(sectionTimerRef.current);
-    }
-    setIsSectionTransitioning(false);
-    window.requestAnimationFrame(() => {
-      setIsSectionTransitioning(true);
-      sectionTimerRef.current = window.setTimeout(() => {
-        setIsSectionTransitioning(false);
-        sectionTimerRef.current = null;
-      }, 440);
-    });
+  const scrollToHash = (hash: string, behavior: ScrollBehavior = 'auto') => {
+    let id=hash.slice(1);try{id=decodeURIComponent(id)}catch{}
+    const el = hash && hash !== '#top' ? document.getElementById(id) : null;
+    if(el) el.scrollIntoView({behavior,block:'start'});
+    else window.scrollTo({top:0,behavior});
   };
 
   useEffect(() => {
@@ -3700,12 +3467,7 @@ export const App = ({ initialPath }: { initialPath?: string } = {}) => {
     } catch {
       // ignore storage restrictions
     }
-    return () => {
-      if (scrollRafRef.current !== null) window.cancelAnimationFrame(scrollRafRef.current);
-      if (pageTimerRef.current !== null) window.clearTimeout(pageTimerRef.current);
-      if (sectionTimerRef.current !== null) window.clearTimeout(sectionTimerRef.current);
-      if (spotlightTimerRef.current !== null) window.clearTimeout(spotlightTimerRef.current);
-    };
+    return installMotionTier();
   }, []);
 
   // Delegated same-origin click interceptor & popstate handler for fluid SPA route/section switching
@@ -3734,6 +3496,7 @@ export const App = ({ initialPath }: { initialPath?: string } = {}) => {
         return;
       }
       if (parsedUrl.origin !== window.location.origin || parsedUrl.pathname.endsWith('.pdf')) return;
+      if (parsedUrl.pathname.includes('.') || (parsedUrl.pathname !== '/' && getPageSEO(parsedUrl.pathname).canonical.endsWith('/') && parsedUrl.pathname !== '/')) return;
 
       e.preventDefault();
       const nextPath = normalizeRoutePath(parsedUrl.pathname);
@@ -3745,7 +3508,6 @@ export const App = ({ initialPath }: { initialPath?: string } = {}) => {
 
       const navKey = getNavKeyForLocation(nextPath, nextHash);
       setActiveNavKey(navKey);
-      scrollLockUntilRef.current = Date.now() + 860;
 
       if (window.location.pathname + window.location.search + window.location.hash !== nextFullUrl) {
         window.history.pushState({ path: nextPath, hash: nextHash }, '', nextFullUrl);
@@ -3753,21 +3515,10 @@ export const App = ({ initialPath }: { initialPath?: string } = {}) => {
 
       if (nextPath !== currentPath) {
         pendingHashRef.current = nextHash;
-        triggerPageGlassTransition();
         setCurrentPath(nextPath);
-        setRouteTransitionId((n) => n + 1);
-      } else if (!nextHash || nextHash === '#top') {
-        triggerSectionGlassPulse();
-        triggerSpotlight(document.getElementById('top'));
-        fluidScrollToY(0, 560);
+        setRouteTransitionId(n => n+1);
       } else {
-        const targetId = nextHash.slice(1);
-        const targetEl = document.getElementById(targetId);
-        if (targetEl) {
-          triggerSectionGlassPulse();
-          triggerSpotlight(targetEl);
-          fluidScrollToY(getDocumentOffsetTop(targetEl), 600);
-        }
+        scrollToHash(nextHash, motionBehavior());
       }
     };
 
@@ -3777,13 +3528,7 @@ export const App = ({ initialPath }: { initialPath?: string } = {}) => {
       setIsMenuOpen(false);
       setSelectedProject(null);
       setActiveNavKey(getNavKeyForLocation(nextPath, nextHash));
-      scrollLockUntilRef.current = Date.now() + 860;
       pendingHashRef.current = nextHash;
-      if (nextPath !== currentPath) {
-        triggerPageGlassTransition();
-      } else {
-        triggerSectionGlassPulse();
-      }
       setCurrentPath(nextPath);
       setRouteTransitionId((n) => n + 1);
     };
@@ -3796,63 +3541,13 @@ export const App = ({ initialPath }: { initialPath?: string } = {}) => {
     };
   }, [currentPath]);
 
-  // Execute hash / top scroll cleanly after a route change commits to DOM
+  // Route changes commit immediately; native scroll handles the anchor and its CSS scroll margin.
   useEffect(() => {
-    if (routeTransitionId === 0) return;
-    const hash = pendingHashRef.current;
-    pendingHashRef.current = '';
-
-    if (hash) {
-      window.requestAnimationFrame(() => {
-        const el = document.getElementById(hash.slice(1));
-        if (el) {
-          triggerSpotlight(el);
-          fluidScrollToY(getDocumentOffsetTop(el), 560);
-        } else {
-          window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
-        }
-      });
-    } else {
-      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
-    }
+    if(routeTransitionId===0) return;
+    const hash=pendingHashRef.current;pendingHashRef.current='';
+    scrollToHash(hash,'auto');
+    if(!hash) document.getElementById('main-content')?.focus({preventScroll:true});
   }, [currentPath, routeTransitionId]);
-
-  // Live scroll spy on Home route (/) so floating pill capsule glides along while scrolling
-  useEffect(() => {
-    if (currentPath !== '/' || typeof window === 'undefined') return;
-
-    const handleScrollSpy = () => {
-      if (Date.now() < scrollLockUntilRef.current) return;
-
-      const scrollBottom = window.scrollY + window.innerHeight;
-      const docHeight = document.documentElement.scrollHeight;
-      if (scrollBottom >= docHeight - 120) {
-        setActiveNavKey('contact');
-        return;
-      }
-
-      const probeY = window.scrollY + 180;
-      const experienceEl = document.getElementById('experience');
-      const servicesEl = document.getElementById('services');
-      const projectsEl = document.getElementById('projects');
-      const contactEl = document.getElementById('contact');
-
-      if (contactEl && probeY >= contactEl.offsetTop - 80) {
-        setActiveNavKey('contact');
-      } else if (experienceEl && probeY >= experienceEl.offsetTop - 80) {
-        setActiveNavKey('about');
-      } else if (servicesEl && probeY >= servicesEl.offsetTop - 80) {
-        setActiveNavKey('services');
-      } else if (projectsEl && probeY >= projectsEl.offsetTop - 80) {
-        setActiveNavKey('projects');
-      } else {
-        setActiveNavKey('home');
-      }
-    };
-
-    window.addEventListener('scroll', handleScrollSpy, { passive: true });
-    return () => window.removeEventListener('scroll', handleScrollSpy);
-  }, [currentPath]);
 
   const handleToggleTheme = () => {
     const next = theme === 'light' ? 'dark' : 'light';
@@ -3908,13 +3603,6 @@ export const App = ({ initialPath }: { initialPath?: string } = {}) => {
     if (schema) schema.textContent = JSON.stringify(getSchema(currentPath));
   }, [currentPath, routeTransitionId, matchedCaseStudy, matchedService, matchedLandingPage]);
 
-  const mainStageClass = [
-    isPageTransitioning ? 'page-glass-transition' : '',
-    isSectionTransitioning ? 'section-glass-transition' : ''
-  ]
-    .filter(Boolean)
-    .join(' ');
-
   return (
     <>
       <Header
@@ -3923,6 +3611,7 @@ export const App = ({ initialPath }: { initialPath?: string } = {}) => {
         onToggleTheme={handleToggleTheme}
         currentPath={currentPath}
         activeNavKey={activeNavKey}
+        isMenuOpen={isMenuOpen}
       />
       <OffCanvasMenu
         isOpen={isMenuOpen}
@@ -3930,8 +3619,8 @@ export const App = ({ initialPath }: { initialPath?: string } = {}) => {
         currentPath={currentPath}
         activeNavKey={activeNavKey}
       />
-      <main id="main-content">
-        <div key={currentPath} className={mainStageClass || undefined}>
+      <main id="main-content" tabIndex={-1}>
+        <div key={currentPath} className={routeTransitionId > 0 ? "identity-route-arrival" : undefined}>
           {currentPath === '/resume' ? (
             <ResumePage />
           ) : currentPath === '/faq' ? (
@@ -3948,13 +3637,17 @@ export const App = ({ initialPath }: { initialPath?: string } = {}) => {
             <DedicatedLandingPage page={matchedLandingPage} />
           ) : (
             <>
-              <Hero />
+              <EditorialHero />
+              <AudienceLens />
               <RecentClientPortfolio />
+              <BrandDirectory />
               <FeaturedProjects onProjectClick={handleProjectClick} />
               <WorkEvidence />
               <Achievements />
               <Services />
               <ExperienceSection />
+              <Skills />
+              <PersonalInsights />
               <HomeAdditionalDetails />
             </>
           )}

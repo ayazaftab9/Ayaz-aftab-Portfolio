@@ -4,7 +4,7 @@ import { fileURLToPath } from 'url';
 import { createServer } from 'vite';
 import React from 'react';
 import ReactDOMServer from 'react-dom/server';
-import { getPageSEO, getSchema, siteName, ogImage, pages } from '../seo.mjs';
+import { getPageSEO, getSchema, siteName, ogImage, pages, siteOrigin, updatedOn } from '../seo.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -56,11 +56,11 @@ async function prerender() {
   try {
     const { App } = await vite.ssrLoadModule('/index.tsx');
 
+    const sitemapEntries = [];
     for (const route of routes) {
       const filePath = path.join(rootDir, route.file);
       if (!fs.existsSync(filePath)) {
-        console.warn(`File not found: ${filePath}`);
-        continue;
+        throw new Error(`Required route template not found: ${filePath}`);
       }
 
       console.log(`Rendering route: ${route.path} -> ${route.file}`);
@@ -72,15 +72,22 @@ async function prerender() {
       const rootRegex = /<div id="root">[\s\S]*?<\/div>(\s*<script type="module" src="\/index\.tsx"><\/script>)/;
 
       if (!rootRegex.test(htmlContent)) {
-        console.error(`Could not find <div id="root"> in ${route.file}`);
-        continue;
+        throw new Error(`Required root not found: ${route.file}`);
       }
 
       const updatedHtml = htmlContent.replace(rootRegex, `<div id="root">${renderedHtml}</div>$1`);
-      fs.writeFileSync(filePath, applySEO(updatedHtml, route.path), 'utf-8');
+      const final = applySEO(updatedHtml, route.path);
+      const expected = getPageSEO(route.path).canonical;
+      if ((renderedHtml.match(/<h1(?:\s|>)/g)||[]).length !== 1) throw new Error('Expected one H1 on '+route.path);
+      if (!final.includes('<link rel="canonical" href="'+expected+'"')) throw new Error('Canonical mismatch '+route.path);
+      if (/₹35L\+\/Mo|₹35L\+|4\.0x ROAS|★★★★★/.test(renderedHtml)) throw new Error('Legacy unqualified claim on '+route.path);
+      const imgs = [...new Set([...renderedHtml.matchAll(/<img[^>]*src="(\/images\/[^"]+)"/g)].map(m=>m[1]))].filter(src=>!src.includes('/identity/')&&!src.includes('logo')).slice(0,24);
+      sitemapEntries.push('  <url>\n    <loc>'+escapeAttr(expected)+'</loc>\n    <lastmod>'+updatedOn+'</lastmod>'+imgs.map(src=>'\n    <image:image><image:loc>'+escapeAttr(siteOrigin+src)+'</image:loc></image:image>').join('')+'\n  </url>');
+      fs.writeFileSync(filePath, final, 'utf-8');
       console.log(`✓ Successfully injected SSR content (${renderedHtml.length} chars) into ${route.file}`);
     }
 
+    fs.writeFileSync(path.join(rootDir,'public','sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+sitemapEntries.join('\n')+'\n</urlset>\n','utf-8');
     console.log(`🎉 All ${routes.length} routes pre-rendered successfully!`);
   } finally {
     await vite.close();
