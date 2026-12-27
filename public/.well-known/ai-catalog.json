@@ -4,327 +4,307 @@
   "host": {
     "displayName": "Ayaz Aftab — Performance Marketing & E-commerce Growth Lead",
     "documentationUrl": "https://ayaz-aftab-portfolio.vercel.app/llms.txt",
-    "logoUrl": "https://ayaz-aftab-portfolio.vercel.app/images/og-preview.png"
+    "logoUrl": "https://ayaz-aftab-portfolio.vercel.app/images/og-preview-2027.png"
   },
   "entries": [
     {
       "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:home",
-      "displayName": "Ayaz Aftab — Digital Marketing Freelancer & Performance Marketing Freelancer India",
+      "displayName": "Ayaz Aftab | Performance Marketing & E-commerce Freelancer",
       "type": "text/html",
       "url": "https://ayaz-aftab-portfolio.vercel.app/",
-      "description": "Interactive portfolio of Ayaz Aftab (Kolkata HQ, Pan-India), directing ₹35L+ combined monthly ad spend across Google & Meta Ads at 4.0x–4.5x ROAS, 9,452+ leads, and +30% Google organic SEO growth.",
+      "description": "Ayaz Aftab helps brands grow with Meta Ads, Google Ads, Shopify, conversion tracking and e-commerce strategy. Explore real client results and case studies.",
       "tags": [
-        "performance-marketing",
-        "digital-marketing-freelancer",
-        "india",
-        "kolkata",
-        "meta-ads",
-        "google-ads"
-      ],
-      "capabilities": [
-        "GoogleAdsManagement",
-        "MetaAdsManagement",
-        "ECommerceCRO",
-        "ServerSideTracking"
-      ],
-      "representativeQueries": [
-        "digital marketing freelancer india",
-        "performance marketing freelancer india",
-        "google ads freelancer india",
-        "meta ads freelancer india",
-        "digital marketing freelancer in kolkata"
-      ]
-    },
-    {
-      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:hub:google-ads-india",
-      "displayName": "Google Ads Freelancer India — Search, Performance Max & Shopping",
-      "type": "text/html",
-      "url": "https://ayaz-aftab-portfolio.vercel.app/google-ads-freelancer-india",
-      "description": "Dedicated pan-India landing page for hiring Ayaz Aftab as a Google Ads freelancer managing Search, Performance Max, Shopping, and Enhanced Conversions at 4.0x–4.5x ROAS.",
-      "tags": [
-        "google-ads",
-        "performance-max",
-        "google-shopping",
-        "india",
-        "ppc"
-      ],
-      "capabilities": [
-        "GoogleSearchAds",
-        "PerformanceMax",
-        "GoogleShoppingFeeds",
-        "EnhancedConversions"
-      ],
-      "representativeQueries": [
-        "google ads freelancer india",
-        "hire google ads expert india",
-        "performance max specialist india"
-      ]
-    },
-    {
-      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:hub:meta-ads-india",
-      "displayName": "Meta Ads Freelancer India — Facebook & Instagram CBO Scaling",
-      "type": "text/html",
-      "url": "https://ayaz-aftab-portfolio.vercel.app/meta-ads-freelancer-india",
-      "description": "Dedicated pan-India landing page for hiring Ayaz Aftab as a Meta Ads freelancer executing CBO/ABO scaling, 3–5 weekly creative hook tests, and server-side Meta CAPI.",
-      "tags": [
-        "meta-ads",
-        "facebook-ads",
-        "instagram-ads",
-        "india",
-        "capi"
-      ],
-      "capabilities": [
-        "MetaAdsCBO",
-        "WeeklyCreativeSprints",
-        "MetaConversionsAPI",
-        "D2CLeadAndSaleFunnels"
-      ],
-      "representativeQueries": [
-        "meta ads freelancer india",
-        "facebook ads freelancer india",
-        "instagram ads expert india"
-      ]
-    },
-    {
-      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:hub:kolkata",
-      "displayName": "Digital Marketing Freelancer in Kolkata — Pan-India Performance & SEO Growth",
-      "type": "text/html",
-      "url": "https://ayaz-aftab-portfolio.vercel.app/digital-marketing-freelancer-in-kolkata",
-      "description": "Kolkata HQ commercial landing page offering local Kolkata Google Business Profile SEO (1,465+ buyer actions), Meta & Google Ads, and pan-India D2C e-commerce growth.",
-      "tags": [
-        "kolkata",
-        "local-seo",
-        "digital-marketing-freelancer",
-        "west-bengal",
-        "india"
-      ],
-      "capabilities": [
-        "KolkataLocalSEO",
-        "GoogleBusinessProfile",
-        "PaidMediaScaling",
-        "DirectFounderConsultation"
-      ],
-      "representativeQueries": [
-        "digital marketing freelancer in kolkata",
-        "performance marketing freelancer kolkata",
-        "local seo expert kolkata"
-      ]
-    },
-    {
-      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:service:paid-media",
-      "displayName": "Google Ads & Meta Ads Management Services in India",
-      "type": "text/html",
-      "url": "https://ayaz-aftab-portfolio.vercel.app/services/performance-marketing-meta-google-ads",
-      "description": "Commercial service page for hiring Ayaz Aftab for Google Ads (Search, Shopping, Performance Max) and Meta Ads (Facebook & Instagram CBO/ABO) management at 4.0x–4.5x ROAS.",
-      "tags": [
-        "service",
-        "meta-ads",
-        "google-ads",
-        "ppc",
-        "lead-generation"
-      ],
-      "capabilities": [
-        "GoogleSearchAds",
-        "PerformanceMax",
-        "MetaAdsManager",
-        "ROASScaling"
-      ],
-      "representativeQueries": [
-        "hire google ads freelancer india",
-        "facebook and instagram ads expert india",
-        "performance marketing consultant for ecommerce",
-        "scale meta ads roas"
-      ]
-    },
-    {
-      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:service:ecommerce-growth",
-      "displayName": "Shopify, WooCommerce & Amazon Growth Services in India",
-      "type": "text/html",
-      "url": "https://ayaz-aftab-portfolio.vercel.app/services/ecommerce-growth-shopify-woocommerce-amazon",
-      "description": "Commercial service page for Shopify and WooCommerce store administration, checkout CRO (+20% lift), and Amazon Seller Central A+ cataloging.",
-      "tags": [
-        "service",
-        "shopify",
-        "woocommerce",
-        "amazon-seller-central",
-        "ecommerce"
-      ],
-      "capabilities": [
-        "ShopifyStoreOptimization",
-        "WooCommerceOps",
-        "AmazonSellerCentral",
-        "CatalogCRO"
-      ],
-      "representativeQueries": [
-        "shopify marketing freelancer india",
-        "woocommerce sales growth consultant",
-        "amazon seller central specialist india",
-        "ecommerce conversion rate optimization"
-      ]
-    },
-    {
-      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:service:seo-youtube",
-      "displayName": "Technical SEO, Local Google Maps & YouTube Ranking Services",
-      "type": "text/html",
-      "url": "https://ayaz-aftab-portfolio.vercel.app/services/seo-local-seo-youtube-growth",
-      "description": "Commercial service page for Technical SEO audits, Google Business Profile local SEO ranking, and YouTube Video SEO.",
-      "tags": [
-        "service",
-        "technical-seo",
-        "local-seo",
-        "youtube-seo"
-      ],
-      "capabilities": [
-        "TechnicalSEOAudit",
-        "LocalSEOGoogleMaps",
-        "YouTubeVideoSEO",
-        "KeywordMapping"
-      ],
-      "representativeQueries": [
-        "seo freelancer in india",
-        "local seo expert for google maps ranking",
-        "youtube video seo specialist india",
-        "technical seo audit consultant"
-      ]
-    },
-    {
-      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:service:tracking-cro",
-      "displayName": "Website CRO, GA4 Custom Events, GTM & Meta CAPI Setup",
-      "type": "text/html",
-      "url": "https://ayaz-aftab-portfolio.vercel.app/services/ga4-gtm-capi-tracking-cro",
-      "description": "Commercial service page for GA4 custom e-commerce tracking, Google Tag Manager, Server-Side Meta Conversions API (CAPI), and Landing Page CRO.",
-      "tags": [
-        "service",
-        "ga4",
-        "gtm",
-        "meta-capi",
-        "cro"
-      ],
-      "capabilities": [
-        "GA4CustomEvents",
-        "GoogleTagManager",
-        "MetaConversionsAPI",
-        "AttributionModeling"
-      ],
-      "representativeQueries": [
-        "setup meta conversions api capi",
-        "google tag manager tracking expert",
-        "ga4 ecommerce event setup freelancer",
-        "landing page cro audit"
+        "profile"
       ]
     },
     {
       "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:resume",
-      "displayName": "Ayaz Aftab Online Master Resume",
+      "displayName": "Ayaz Aftab Resume | Performance Marketing & E-commerce",
       "type": "text/html",
       "url": "https://ayaz-aftab-portfolio.vercel.app/resume",
-      "description": "HTML Master Resume page detailing Ayaz Aftab's 5.5+ years of performance marketing, verified credentials, and client track records.",
+      "description": "Explore Ayaz Aftab’s experience in paid media, e-commerce, SEO, GA4, CRM and conversion optimisation, including projects, education and skills.",
       "tags": [
-        "resume",
-        "cv",
-        "work-experience",
-        "certifications"
-      ],
-      "capabilities": [
-        "WorkExperience",
-        "OfficialCertifications",
-        "Leadership"
-      ],
-      "representativeQueries": [
-        "ayaz aftab resume",
-        "performance marketing manager resume",
-        "ecommerce growth lead cv india"
+        "profile"
       ]
     },
     {
-      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:case-study:fface",
-      "displayName": "Case Study: FFACE & Decoy Luxury Perfumes (₹35L+/Mo Spend at 4.0x ROAS)",
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:google-ads-freelancer-india",
+      "displayName": "Google Ads Freelancer in India | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/google-ads-freelancer-india",
+      "description": "Google Ads management for Indian businesses: Search, Shopping, Performance Max, conversion tracking, budget pacing and regular performance reviews.",
+      "tags": [
+        "service"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:meta-ads-freelancer-india",
+      "displayName": "Meta Ads Freelancer in India | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/meta-ads-freelancer-india",
+      "description": "Facebook and Instagram ad management for lead generation, WhatsApp enquiries and online sales, with creative testing and measurement.",
+      "tags": [
+        "service"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:digital-marketing-freelancer-in-kolkata",
+      "displayName": "Digital Marketing Freelancer in Kolkata | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/digital-marketing-freelancer-in-kolkata",
+      "description": "Work with a Kolkata-based digital marketer for Google Ads, Meta Ads, local SEO, e-commerce support and measurable client growth across India.",
+      "tags": [
+        "service"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:services-performance-marketing-meta-google-ads",
+      "displayName": "Performance Marketing Services | Google & Meta Ads",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/services/performance-marketing-meta-google-ads",
+      "description": "Paid media management with campaign audits, conversion measurement, creative testing, budget control and optimisation for sales and leads.",
+      "tags": [
+        "service"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:services-ecommerce-growth-shopify-woocommerce-amazon",
+      "displayName": "Shopify, WooCommerce & Amazon Growth | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/services/ecommerce-growth-shopify-woocommerce-amazon",
+      "description": "E-commerce growth support for Shopify, WooCommerce and Amazon: product listings, store merchandising, paid acquisition and checkout optimisation.",
+      "tags": [
+        "service"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:services-ga4-gtm-capi-tracking-cro",
+      "displayName": "GA4, GTM, Meta CAPI & CRO Services | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/services/ga4-gtm-capi-tracking-cro",
+      "description": "Audit your GA4, Google Tag Manager, Meta Conversions API and checkout funnel. Improve conversion measurement and identify practical website fixes.",
+      "tags": [
+        "service"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:services-seo-local-seo-youtube-growth",
+      "displayName": "SEO, Local Search & YouTube Growth | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/services/seo-local-seo-youtube-growth",
+      "description": "Technical and on-page SEO, local search optimisation and YouTube discovery support for businesses seeking qualified organic traffic.",
+      "tags": [
+        "service"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-fface-gm-modular-decoy-luxury-paid-media-ecommerce",
+      "displayName": "GM Modular & Decoy Luxury Paid Media Case Study",
       "type": "text/html",
       "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/fface-gm-modular-decoy-luxury-paid-media-ecommerce",
-      "description": "Full case study on scaling ₹35L+ combined monthly Meta & Google Ads budgets at 4.0x ROAS alongside Shopify CRO and GTM/GA4/CAPI attribution.",
+      "description": "Explore Ayaz’s FFACE work across GM Modular and Decoy Luxury, including Meta and Google Ads, Shopify merchandising and conversion tracking.",
       "tags": [
-        "case-study",
-        "meta-ads",
-        "google-ads",
-        "shopify",
-        "cro"
-      ],
-      "capabilities": [
-        "LuxuryBrandScaling",
-        "DiscoverySetsCRO",
-        "PMaxAttribution"
-      ],
-      "representativeQueries": [
-        "perfume brand paid media case study",
-        "luxury ecommerce meta ads roas",
-        "gm modular retail ads case study"
+        "article"
       ]
     },
     {
-      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:case-study:jaffri",
-      "displayName": "Case Study: Jaffri Creations (₹7.95L GMV at 4.5x ROAS across WooCommerce & Amazon)",
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-jaffri-creations-ecommerce-ppc-seo",
+      "displayName": "Jaffri Creations E-commerce Growth Case Study",
       "type": "text/html",
       "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/jaffri-creations-ecommerce-ppc-seo",
-      "description": "Full case study on scaling D2C WooCommerce and Amazon Seller Central storefronts to ₹7.95L GMV with ₹2L/mo Google PMax & Meta Ads at 4.5x ROAS.",
+      "description": "A commerce growth case study covering WooCommerce, Amazon listings, paid acquisition and organic discovery for Jaffri Creations.",
       "tags": [
-        "case-study",
-        "amazon",
-        "woocommerce",
-        "google-pmax",
-        "seo"
-      ],
-      "capabilities": [
-        "WooCommercePPC",
-        "AmazonAContent",
-        "PMaxScaling"
-      ],
-      "representativeQueries": [
-        "woocommerce amazon ppc case study",
-        "d2c home decor paid search case study"
+        "article"
       ]
     },
     {
-      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:case-study:mtei",
-      "displayName": "Case Study: MTEI Services (9,452 Qualified Acquisitions & -35% CPA)",
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-mtei-services-meta-ads-lead-generation",
+      "displayName": "MTEI Services Lead Generation & CRO Case Study",
       "type": "text/html",
       "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/mtei-services-meta-ads-lead-generation",
-      "description": "Full case study on engineering Meta & Google acquisition funnels delivering 9,452 conversions, -35% CPA/CPL (₹49.86/lead), and +20% landing page CVR.",
+      "description": "How acquisition campaigns, creative testing and landing page improvements supported 9,452 reported customer acquisitions at MTEI Services.",
       "tags": [
-        "case-study",
-        "lead-generation",
-        "meta-ads",
-        "cro"
-      ],
-      "capabilities": [
-        "HighVolumeLeadGen",
-        "CPLReduction",
-        "LandingPageCVR"
-      ],
-      "representativeQueries": [
-        "lead generation funnel meta ads case study",
-        "reduce cost per lead cpa case study"
+        "article"
       ]
     },
     {
-      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:case-study:jaffri-youtube",
-      "displayName": "Case Study: Jaffri Creations YouTube SEO (247,000+ Organic Views)",
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-jaffri-creations-youtube-seo-organic-growth",
+      "displayName": "Jaffri Creations YouTube SEO Case Study | Ayaz Aftab",
       "type": "text/html",
       "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/jaffri-creations-youtube-seo-organic-growth",
-      "description": "Full case study on scaling YouTube Video SEO from scratch to 247,000+ organic views and 5,200+ hours of watch time.",
+      "description": "A YouTube and organic discovery case study: product demonstrations, searchable video content and 247K+ reported organic views.",
       "tags": [
-        "case-study",
-        "youtube-seo",
-        "video-marketing",
-        "organic-growth"
-      ],
-      "capabilities": [
-        "YouTubeVideoSEO",
-        "VideoRetentionHooks",
-        "OrganicDiscovery"
-      ],
-      "representativeQueries": [
-        "youtube video seo case study",
-        "organic video discovery ecommerce"
+        "article"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-classy-couture-meta-ads-case-study",
+      "displayName": "Classy Couture Meta Ads Case Study | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/classy-couture-meta-ads-case-study",
+      "description": "A like-for-like Meta messaging comparison for 1–21 November and December 2026: 474 conversations versus 409, with lower media spend.",
+      "tags": [
+        "article"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-whispering-weaves-ecommerce-funnel-audit",
+      "displayName": "Whispering Weaves E-commerce Funnel Audit | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/whispering-weaves-ecommerce-funnel-audit",
+      "description": "A paid-media and Instagram funnel audit, measuring what happened from website traffic to cart, checkout and purchase events.",
+      "tags": [
+        "article"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-nolte-kuchen-multi-city-lead-generation",
+      "displayName": "Nolte Küchen Multi-city Lead Generation | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/nolte-kuchen-multi-city-lead-generation",
+      "description": "A coordinated Meta lead generation workflow for premium kitchens: city-level reporting, local creative rollout and delivery QA.",
+      "tags": [
+        "article"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-international-wellness-meta-campaign-audit",
+      "displayName": "International Wellness Meta Campaign Audit | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/international-wellness-meta-campaign-audit",
+      "description": "Reviewed historical Meta campaign benchmarks, objective alignment and creative performance for separate messaging and form campaigns.",
+      "tags": [
+        "article"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-multi-client-meta-ads-reporting-case-study",
+      "displayName": "Multi-client Meta Ads Reporting Case Study | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/multi-client-meta-ads-reporting-case-study",
+      "description": "Consistent reporting across 21 client rows, distinguishing enquiry, sales, engagement, profile visits and form objectives.",
+      "tags": [
+        "article"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:faq",
+      "displayName": "Digital Marketing & E-commerce FAQs | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/faq",
+      "description": "Answers to common questions about working with Ayaz Aftab: Google and Meta advertising, fees, tracking, SEO and e-commerce support.",
+      "tags": [
+        "webpage"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:privacy",
+      "displayName": "Privacy Policy | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/privacy",
+      "description": "Read how Ayaz Aftab handles personal information, website analytics, business enquiries and client information.",
+      "tags": [
+        "webpage"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:terms",
+      "displayName": "Terms & Conditions | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/terms",
+      "description": "Terms for digital marketing and e-commerce consulting, client responsibilities, engagement scope and use of this portfolio.",
+      "tags": [
+        "webpage"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-gm-modular-commerce-case-study",
+      "displayName": "GM Modular | Commerce · attribution | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/gm-modular-commerce-case-study",
+      "description": "A professional FFACE engagement across digital marketing, product catalogue and ecommerce reporting. Storewide performance and Meta attribution are reported separately.",
+      "tags": [
+        "article"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-decoy-luxury-digital-orders-case-study",
+      "displayName": "Decoy Luxury | Commerce · attribution | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/decoy-luxury-digital-orders-case-study",
+      "description": "Payment and commerce evidence from the FFACE professional engagement, alongside product page and merchandising work.",
+      "tags": [
+        "article"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-zerya-google-ads-case-study",
+      "displayName": "Zerya | Commerce · attribution | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/zerya-google-ads-case-study",
+      "description": "An international apparel commerce reporting comparison using historical working figures, not current account performance.",
+      "tags": [
+        "article"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-sudipti-sarees-meta-ads-case-study",
+      "displayName": "Sudipti Sarees | Commerce · attribution | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/sudipti-sarees-meta-ads-case-study",
+      "description": "A disciplined look at spend and reported value without cherry-picking the result.",
+      "tags": [
+        "article"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-fabriq-india-ecommerce-case-study",
+      "displayName": "Fabriq India | Commerce · attribution | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/fabriq-india-ecommerce-case-study",
+      "description": "A case study about identifying a measurement and economics problem instead of declaring an unsupported win.",
+      "tags": [
+        "article"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-special-minds-google-meta-case-study",
+      "displayName": "Special Minds | Campaigns · enquiry measurement | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/special-minds-google-meta-case-study",
+      "description": "Native reporting separates Google’s conversion actions from Meta form and conversation results rather than claiming 164 leads.",
+      "tags": [
+        "article"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-mayabini-meta-ads-case-study",
+      "displayName": "Mayabini | Campaigns · enquiry measurement | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/mayabini-meta-ads-case-study",
+      "description": "A reported jump in conversation volume accompanied by higher cost per start.",
+      "tags": [
+        "article"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-sahasra-meta-ads-case-study",
+      "displayName": "Sahasra | Campaigns · enquiry measurement | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/sahasra-meta-ads-case-study",
+      "description": "Lower reported cost per conversation, with a smaller number of starts and an explicit need for quality checks.",
+      "tags": [
+        "article"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:case-studies-poppy-petals-meta-ads-case-study",
+      "displayName": "Poppy Petals | Campaigns · enquiry measurement | Ayaz Aftab",
+      "type": "text/html",
+      "url": "https://ayaz-aftab-portfolio.vercel.app/case-studies/poppy-petals-meta-ads-case-study",
+      "description": "More conversation volume with a modest unit-cost increase.",
+      "tags": [
+        "article"
       ]
     },
     {
@@ -367,70 +347,6 @@
       "representativeQueries": [
         "ayaz aftab agent card",
         "webmcp marketing consultant agent"
-      ]
-    },
-    {
-      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:faq",
-      "displayName": "Ayaz Aftab — Frequently Asked Questions Directory",
-      "type": "text/html",
-      "url": "https://ayaz-aftab-portfolio.vercel.app/faq",
-      "description": "Comprehensive FAQ directory on hiring Ayaz Aftab as a freelance performance marketer in India: retainer pricing, ad account ownership, ROAS, and process.",
-      "tags": [
-        "faq",
-        "freelance-marketing-pricing",
-        "retainers",
-        "due-diligence"
-      ],
-      "capabilities": [
-        "ReadFAQ",
-        "PricingTransparency",
-        "HiringInformation"
-      ],
-      "representativeQueries": [
-        "how much does a performance marketing freelancer charge in india",
-        "freelance performance marketer faq retainers"
-      ]
-    },
-    {
-      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:terms",
-      "displayName": "Ayaz Aftab — Terms & Conditions (Client Agreement)",
-      "type": "text/html",
-      "url": "https://ayaz-aftab-portfolio.vercel.app/terms",
-      "description": "Terms and conditions governing freelance digital marketing, paid ads management, intellectual property transfer, zero ad markups, and consulting services.",
-      "tags": [
-        "terms",
-        "client-agreement",
-        "legal",
-        "msa"
-      ],
-      "capabilities": [
-        "ReadTerms",
-        "ContractualStandards"
-      ],
-      "representativeQueries": [
-        "ayaz aftab terms and conditions",
-        "freelance performance marketing client agreement terms"
-      ]
-    },
-    {
-      "identifier": "urn:air:ayaz-aftab-portfolio.vercel.app:web:privacy",
-      "displayName": "Ayaz Aftab — Privacy Policy (DPDP Act 2023 & GDPR)",
-      "type": "text/html",
-      "url": "https://ayaz-aftab-portfolio.vercel.app/privacy",
-      "description": "Privacy policy compliant with India's DPDP Act 2023 and GDPR detailing cookieless analytics, server-side tracking boundaries, and user rights.",
-      "tags": [
-        "privacy-policy",
-        "data-protection",
-        "dpdp-act",
-        "gdpr"
-      ],
-      "capabilities": [
-        "ReadPrivacyPolicy",
-        "DataRights"
-      ],
-      "representativeQueries": [
-        "ayaz aftab privacy policy",
-        "digital personal data protection policy performance marketing"
       ]
     }
   ]

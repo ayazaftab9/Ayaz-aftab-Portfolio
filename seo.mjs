@@ -1,11 +1,12 @@
+import {expandedCases} from './portfolio-2027-evidence.mjs';
 /**
  * Shared metadata for server-side prerendering and client-side navigation.
  * One canonical URL and one intent per public HTML page.
  */
 export const siteOrigin = 'https://ayaz-aftab-portfolio.vercel.app';
 export const siteName = 'Ayaz Aftab';
-export const updatedOn = '2026-12-25';
-export const ogImage = siteOrigin + '/images/og-preview.png';
+export const updatedOn = '2026-12-28';
+export const ogImage = siteOrigin + '/images/og-preview-2027.png';
 
 export const pages = {
   '/': {
@@ -95,6 +96,8 @@ export const pages = {
   },
 };
 
+for(const project of expandedCases) pages['/case-studies/'+project.slug] = {title:project.client+' | '+project.editorial.category+' | Ayaz Aftab', description:project.summary,label:project.client+' Case Study',type:'article'};
+
 export function getPageSEO(pathname) {
   const path = pathname === '/' ? '/' : pathname.replace(/\/+$/, '');
   const page = pages[path] || pages['/'];
@@ -154,7 +157,8 @@ export function getSchema(pathname) {
       '@type': 'BreadcrumbList', '@id': meta.canonical + '#breadcrumbs',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: siteOrigin + '/' },
-        { '@type': 'ListItem', position: 2, name: meta.label, item: meta.canonical }
+        ...(meta.type==='article'?[{ '@type':'ListItem',position:2,name:'Case Studies',item:siteOrigin+'/#projects'}]:pathname.startsWith('/services/')?[{'@type':'ListItem',position:2,name:'Digital Marketing Services India',item:siteOrigin+'/#services'}]:meta.type==='service'?[{'@type':'ListItem',position:2,name:'Pan-India Hubs',item:siteOrigin+'/#india-freelancer'}]:[]),
+        { '@type': 'ListItem', position: meta.type==='article'||meta.type==='service'?3:2, name: meta.label, item: meta.canonical }
       ]
     };
     webpage.breadcrumb = { '@id': breadcrumbs['@id'] };

@@ -1,6 +1,6 @@
 {
   "name": "Ayaz Aftab Portfolio Agent",
-  "description": "Official A2A Agent Card for Ayaz Aftab — Performance Marketing & E-commerce Growth Lead (5.5+ years experience, ₹35L+ combined monthly ad spend at 4.0x–4.5x ROAS, 9,452+ customer acquisitions, ₹7.95L+ GMV).",
+  "description": "Informational portfolio for Ayaz Aftab, a digital marketing and e-commerce professional practicing since 2021. Independent, agency and in-house experience; dated case studies and attribution caveats.",
   "url": "https://ayaz-aftab-portfolio.vercel.app/",
   "documentationUrl": "https://ayaz-aftab-portfolio.vercel.app/llms.txt",
   "version": "1.2.0",
@@ -16,17 +16,17 @@
     {
       "id": "get_specialist_summary",
       "name": "Get Performance Marketing & E-commerce Specialist Summary",
-      "description": "Retrieve Ayaz Aftab's verified performance metrics (₹35L+ combined monthly ad spend, 4.0x–4.5x ROAS, 9,452 acquisitions, ₹7.95L GMV), experience at FFACE, Jaffri Creations, MTEI Services, and HICO Tax Consultant, and contact information."
+      "description": "Read professional experience and links to dated case studies. Historical career records are labelled and not current guarantees."
     },
     {
       "id": "list_case_studies",
       "name": "List Performance Marketing & E-commerce Case Studies",
-      "description": "Retrieve detailed case studies covering FFACE (GM Modular & Decoy Luxury Perfumes), Jaffri Creations Fountain Decor, MTEI Services, and HICO Tax Consultant."
+      "description": "List the public project case studies and their evidence, scope and reporting periods."
     },
     {
       "id": "send_marketing_inquiry",
-      "name": "Send Hiring or Growth Consulting Inquiry",
-      "description": "Submit a direct hiring, freelance, or consulting inquiry via the declarative WebMCP contact form on the portfolio."
+      "name": "Prepare a hiring or consulting enquiry",
+      "description": "Prepare enquiry content in the browser form; the visitor reviews and sends it in their email or WhatsApp app."
     }
   ]
 }
