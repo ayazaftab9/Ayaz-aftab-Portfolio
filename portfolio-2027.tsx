@@ -65,15 +65,18 @@ export function BrandDirectory(){
     <div className="identity-section-header"><div><p className="identity-overline">02 / BRAND EXPERIENCE</p><h2 id="brand-directory-title">Real brands. <em>Different decisions.</em></h2></div><p>Agency, in-house and independent professional experience. Dated figures from individual source reports; not all are direct consulting clients. Product and brand artwork is credited to its owner.</p></div>
     <div className="identity-directory-controls"><div className="identity-filters" role="group" aria-label="Filter brand experience">{filters.map(f=><button type="button" key={f} onClick={()=>setFilter(f)} aria-pressed={filter===f}>{f}</button>)}</div><label className="identity-search"><span>Find a brand or sector</span><input type="search" placeholder="e.g. Special Minds" value={query} onChange={e=>setQuery(e.target.value)}/></label></div>
     <p className="identity-match-count" aria-live="polite">{shown.length} of {brandDirectory.length} recorded brand experiences</p>
-    <div className="identity-brand-grid">
-     {shown.map(r=><article key={r.name} className="identity-brand-entry">
+    {[{kind:"visual",heading:"Brand imagery & evidence",entries:shown.filter(r=>Boolean(r.image))},{kind:"logos",heading:"Brand marks & reporting",entries:shown.filter(r=>!r.image&&Boolean(r.logo))},{kind:"records",heading:"Reporting & scope records",entries:shown.filter(r=>!r.image&&!r.logo)}].filter(group=>group.entries.length>0).map(group=><div className="identity-brand-group" key={group.kind}>
+     <p className="identity-brand-group-heading">{group.heading}</p>
+     <div className={'identity-brand-grid identity-brand-grid--'+(group.kind==='visual'?'visual':'records')}>
+     {group.entries.map(r=><article key={r.name} className="identity-brand-entry">
       {r.image&&<figure className="identity-brand-photo motion-static-media"><img src={imagePath(r.image)} width="800" height="500" alt={r.name+' brand-published project or product image'} loading="lazy" decoding="async"/><figcaption>© {r.name} · brand imagery</figcaption></figure>}
       <div className="identity-brand-header">{r.logo&&<div className="identity-brand-logo"><img src={imagePath(r.logo)} width="132" height="50" alt={r.name+' brand mark'} loading="lazy" decoding="async"/></div>}<span>{r.sector}</span></div>
       <h3>{r.name}</h3>{r.metric&&<strong className="identity-brand-metric">{r.metric}</strong>}
       <p>{r.label}</p><time>{r.period}</time>
       {royzEvidence.some(x=>x.name===r.name)?<details className="royz-report-detail" id={'royz-'+royzEvidence.find(x=>x.name===r.name)!.id}><summary>Open dated campaign breakdown</summary>{royzEvidence.filter(x=>x.name===r.name).map(x=><div key={x.id}><dl>{x.metrics.map(([value,label,detail])=><div key={label}><dt>{label}</dt><dd><b>{value}</b><small>{detail}</small></dd></div>)}</dl><p>{x.scope}</p><p>{x.note}</p><p className="identity-scope-label">FFACE / Royz agency reporting, not a direct client contract.</p></div>)}</details>:r.slug ? <a href={'/case-studies/'+r.slug}>Read the case study ↗</a> : <span className="identity-scope-label">{r.metric?'Reporting snapshot':'Scope record only'}</span>}
      </article>)}
-    </div>
+     </div>
+    </div>)}
     {shown.length===0&&<div className="identity-empty">No matching brands. <button type="button" onClick={()=>{setQuery('');setFilter('All')}}>Clear filters</button></div>}
     <p className="identity-directory-note">A metric is only shown where a dated report or identified career record exists. Platform conversations, clicks, form submissions and purchases are different event types. The imagery is brand-owned, not newly created. No customer-level records or unverified testimonials.</p>
   </div>
