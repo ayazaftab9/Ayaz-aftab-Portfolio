@@ -14,22 +14,29 @@ export function EditorialHero(){
        <div className="identity-actions"><a href="#client-results" className="btn btn-primary identity-cta"><span>Explore case studies</span><span aria-hidden="true">↗</span></a><a href="#contact" className="identity-inline">Discuss a project <span aria-hidden="true">→</span></a></div>
        <p className="identity-recruiter">Hiring for a growth role? <a href="/resume">Explore my experience and résumé ↗</a></p>
       </div>
-      <figure className="identity-hero-proof">
-       <div className="identity-proof-header"><span>FIELD NOTE / 01</span><span>DEC 2026</span></div>
-       <div className="identity-proof-image"><img src={imagePath('classy-fashion.webp')} width="800" height="500" alt="The Classy Couture by Mousumi public collection cover" loading="eager" decoding="async"/></div>
-       <div className="identity-proof-content"><p>CLASSY COUTURE / META ADS</p><strong>35.9<span>%</span></strong><h2>Lower cost per conversation</h2>
-        <div className="identity-proof-bars"><div><span>NOV</span><i style={{width:'100%'}}/><b>₹12.46</b></div><div><span>DEC</span><i style={{width:'64.1%'}}/><b>₹7.99</b></div></div>
-        <p className="identity-proof-note">409 → 474 conversation starts · 1–21 Nov vs Dec 2026. Not qualified sales.</p>
-        <a href="/case-studies/classy-couture-meta-ads-case-study">Read the evidence ↗</a>
+      <figure className="identity-hero-proof identity-hero-proof-gm">
+       <div className="identity-proof-header"><span>FEATURED CASE / 01</span><span>DEC 2026</span></div>
+       <div className="identity-gm-art">
+        <div><img className="identity-gm-mark" src={imagePath('gm-logo.svg')} width="132" height="50" alt="GM Modular brand mark" decoding="async"/><span>CONSUMER ELECTRONICS<br/>E-COMMERCE</span></div>
+        <img className="identity-gm-product" src={imagePath('gm-arc.webp')} width="1200" height="1200" alt="GM Modular ARC charging accessory, brand-published product image" loading="eager" fetchPriority="high" decoding="async"/>
        </div>
-       <figcaption>Brand-published image © The Classy Couture by Mousumi. Chart from dated Meta reporting.</figcaption>
+       <div className="identity-proof-content"><p>GM MODULAR / FFACE PROFESSIONAL ENGAGEMENT</p><strong>₹93.85 <span>lakh</span></strong><h2>All-channel Shopify sales</h2>
+        <div className="identity-hero-submetrics"><div><b>6,300</b><span>Shopify orders</span></div><div><b>5,922</b><span>Meta-attributed purchases</span></div></div>
+        <p className="identity-proof-note">1 Nov 2025–26 Dec 2026. Storewide sales, not ad-attributed revenue or profit.</p>
+        <a href="/case-studies/gm-modular-commerce-case-study">Read the evidence ↗</a>
+       </div>
+       <figcaption>Brand-published product imagery © GM Modular. Figures from native Shopify and Meta reports.</figcaption>
       </figure>
     </div>
-    <div id="impact" className="identity-proof-strip">
-     <div><strong>31</strong><span>Recorded brand experiences</span></div>
-     <div><strong>18</strong><span>Individual case studies</span></div>
-     <div><strong>5+</strong><span>Years in marketing &amp; commerce</span></div>
-     <div><strong>3</strong><span>Decision-making perspectives</span></div>
+    <div id="impact" className="identity-hero-client-proof" aria-label="Selected professional brand results">
+      <p className="identity-overline">SELECTED BRAND EXPERIENCE / DATED RESULTS</p>
+      <div className="identity-proof-strip identity-featured-clients">
+        {brandDirectory.filter(r=>['Decoy Luxury','Sudipti Sarees','Nolte Küchen'].includes(r.name)).map(r=><div key={r.name} className="identity-featured-client">
+          <a className="identity-featured-brand" href={'/case-studies/'+r.slug}><img src={imagePath(r.logo)} width="110" height="40" alt={r.name+' brand mark'} decoding="async"/><span>{r.name} ↗</span></a>
+          <strong>{r.metric}</strong><span>{r.label}</span><time>{r.period}</time>
+        </div>)}
+        <div className="identity-featured-client identity-proof-archive"><a className="identity-featured-brand" href="#brand-directory"><span>Explore the full portfolio ↗</span></a><strong>31</strong><span>Brand experiences · 18 case studies</span><time>Agency, in-house and independent work</time></div>
+      </div>
     </div>
    </div>
  </section>
