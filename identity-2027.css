@@ -278,3 +278,8 @@ html[data-motion-tier="full"] .identity-route-arrival .subpage-hero h1{animation
 .royz-report-detail dt,.royz-report-detail small {font-size:.75rem;opacity:.85}
 .royz-report-detail dd {margin:0;display:flex;flex-direction:column;gap:.15rem;}
 .royz-report-detail p {font-size:.85rem;line-height:1.6;}
+
+/* Keep campaign breakdowns comfortably readable at narrow widths and after filtering. */
+.identity-brand-grid:has(> .identity-brand-entry:only-child) {grid-template-columns:minmax(0,1fr);}
+.identity-brand-grid > .identity-brand-entry:only-child {max-width:760px;width:100%;}
+@media (max-width:600px) {.identity-brand-grid > .identity-brand-entry:has(.royz-report-detail) {grid-column:1 / -1;min-width:0;}}
