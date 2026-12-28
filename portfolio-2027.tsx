@@ -1,5 +1,7 @@
 import React, {useState} from 'react';
-import {brandDirectory} from './brand-directory.mjs';
+import {brandDirectory as existingBrands} from './brand-directory.mjs';
+import royzEvidence from './royz-evidence.json';
+const brandDirectory = [...existingBrands, ...royzEvidence.map(r=>({name:r.name,category:'Campaigns',sector:r.sector,logo:'',image:'',metric:r.metrics[0][0],label:r.metrics[0][1],period:'1 Nov 2025–28 Dec 2026',slug:''}))];
 const imagePath=(file:string)=>'/images/brands/'+file;
 
 export function EditorialHero(){
@@ -35,7 +37,7 @@ export function EditorialHero(){
           <a className="identity-featured-brand" href={'/case-studies/'+r.slug}><img src={imagePath(r.logo)} width="110" height="40" alt={r.name+' brand mark'} decoding="async"/><span>{r.name} ↗</span></a>
           <strong>{r.metric}</strong><span>{r.label}</span><time>{r.period}</time>
         </div>)}
-        <div className="identity-featured-client identity-proof-archive"><a className="identity-featured-brand" href="#brand-directory"><span>Explore the full portfolio ↗</span></a><strong>31</strong><span>Brand experiences · 18 case studies</span><time>Agency, in-house and independent work</time></div>
+        <div className="identity-featured-client identity-proof-archive"><a className="identity-featured-brand" href="#brand-directory"><span>Explore the full portfolio ↗</span></a><strong>{brandDirectory.length}</strong><span>Brand experiences · 18 case studies</span><time>Agency, in-house and independent work</time></div>
       </div>
     </div>
    </div>
@@ -69,7 +71,7 @@ export function BrandDirectory(){
       <div className="identity-brand-header">{r.logo&&<div className="identity-brand-logo"><img src={imagePath(r.logo)} width="132" height="50" alt={r.name+' brand mark'} loading="lazy" decoding="async"/></div>}<span>{r.sector}</span></div>
       <h3>{r.name}</h3>{r.metric&&<strong className="identity-brand-metric">{r.metric}</strong>}
       <p>{r.label}</p><time>{r.period}</time>
-      {r.slug ? <a href={'/case-studies/'+r.slug}>Read the case study ↗</a> : <span className="identity-scope-label">{r.metric?'Reporting snapshot':'Scope record only'}</span>}
+      {royzEvidence.some(x=>x.name===r.name)?<details className="royz-report-detail" id={'royz-'+royzEvidence.find(x=>x.name===r.name)!.id}><summary>Open dated campaign breakdown</summary>{royzEvidence.filter(x=>x.name===r.name).map(x=><div key={x.id}><dl>{x.metrics.map(([value,label,detail])=><div key={label}><dt>{label}</dt><dd><b>{value}</b><small>{detail}</small></dd></div>)}</dl><p>{x.scope}</p><p>{x.note}</p><p className="identity-scope-label">FFACE / Royz agency reporting, not a direct client contract.</p></div>)}</details>:r.slug ? <a href={'/case-studies/'+r.slug}>Read the case study ↗</a> : <span className="identity-scope-label">{r.metric?'Reporting snapshot':'Scope record only'}</span>}
      </article>)}
     </div>
     {shown.length===0&&<div className="identity-empty">No matching brands. <button type="button" onClick={()=>{setQuery('');setFilter('All')}}>Clear filters</button></div>}

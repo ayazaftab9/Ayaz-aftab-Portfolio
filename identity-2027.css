@@ -269,3 +269,12 @@ html[data-motion-tier="full"] .identity-route-arrival .subpage-hero h1{animation
  .identity-hero h1{max-width:15ch}
  .identity-gm-art{aspect-ratio:2.6}
 }
+
+/* Expandable native evidence: keyboard-accessible, no animation or artificial brand images. */
+.royz-report-detail {margin-top:1rem;border-top:1px solid currentColor;padding-top:.8rem;scroll-margin-top:6rem}
+.royz-report-detail summary {cursor:pointer;min-height:44px;display:list-item;line-height:1.5;font-weight:600;}
+.royz-report-detail dl {display:grid;gap:.75rem;margin:1rem 0;}
+.royz-report-detail dl div {display:grid;gap:.25rem;}
+.royz-report-detail dt,.royz-report-detail small {font-size:.75rem;opacity:.85}
+.royz-report-detail dd {margin:0;display:flex;flex-direction:column;gap:.15rem;}
+.royz-report-detail p {font-size:.85rem;line-height:1.6;}
