@@ -10,8 +10,8 @@ export const ogImage = siteOrigin + '/images/og-preview-2027.png';
 
 export const pages = {
   '/': {
-    title: 'Ayaz Aftab | Performance Marketing & E-commerce Freelancer',
-    description: 'Ayaz Aftab helps brands grow with Meta Ads, Google Ads, Shopify, conversion tracking and e-commerce strategy. Explore real client results and case studies.',
+    title: 'Ayaz Aftab | Performance Marketing & E-commerce Specialist',
+    description: 'Performance marketing and e-commerce specialist with 5+ years of experience in Google Ads, Meta Ads, Shopify and measurement. Explore dated case studies and my résumé.',
     label: 'Portfolio', type: 'profile'
   },
   '/resume': {
@@ -101,7 +101,8 @@ for(const project of expandedCases) pages['/case-studies/'+project.slug] = {titl
 export function getPageSEO(pathname) {
   const path = pathname === '/' ? '/' : pathname.replace(/\/+$/, '');
   const page = pages[path] || pages['/'];
-  return { ...page, canonical: siteOrigin + (pages[path] ? path : '/') };
+  const contentUpdatedOn = path === '/' || path === '/faq' || page.type === 'service' ? '2026-12-30' : updatedOn;
+  return { ...page, updatedOn: contentUpdatedOn, canonical: siteOrigin + (pages[path] ? path : '/') };
 }
 
 export function getSchema(pathname) {
@@ -112,7 +113,8 @@ export function getSchema(pathname) {
     name: siteName,
     url: siteOrigin + '/',
     jobTitle: 'Performance Marketing & E-commerce Specialist',
-    description: 'Independent performance marketer and e-commerce specialist based in Kolkata, India.',
+    description: 'Performance marketing and e-commerce specialist with professional experience since 2021, based in Kolkata, India; founder of Cartlitic.',
+    affiliation: { '@type': 'Organization', name: 'Cartlitic', url: 'https://cartlitic.com/' },
     sameAs: [
       'https://www.linkedin.com/in/ayazaftab',
       'https://github.com/ayazaftab9'
@@ -129,7 +131,7 @@ export function getSchema(pathname) {
     '@type': pageType, '@id': meta.canonical + '#webpage',
     url: meta.canonical, name: meta.title, description: meta.description,
     isPartOf: { '@id': website['@id'] }, inLanguage: 'en-IN',
-    dateModified: updatedOn
+    dateModified: meta.updatedOn
   };
   if (meta.type === 'profile') webpage.mainEntity = { '@id': person['@id'] };
   const graph = [person, website, webpage];
@@ -144,7 +146,7 @@ export function getSchema(pathname) {
   } else if (meta.type === 'article') {
     const article = {
       '@type': 'Article', '@id': meta.canonical + '#article',
-      headline: meta.title, description: meta.description, dateModified: updatedOn,
+      headline: meta.title, description: meta.description, dateModified: meta.updatedOn,
       mainEntityOfPage: { '@id': webpage['@id'] },
       author: { '@id': person['@id'] },
       publisher: { '@id': person['@id'] }

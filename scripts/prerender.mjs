@@ -82,7 +82,7 @@ async function prerender() {
       if (!final.includes('<link rel="canonical" href="'+expected+'"')) throw new Error('Canonical mismatch '+route.path);
       if (/₹35L\+\/Mo|₹35L\+|4\.0x ROAS|★★★★★/.test(renderedHtml)) throw new Error('Legacy unqualified claim on '+route.path);
       const imgs = [...new Set([...renderedHtml.matchAll(/<img[^>]*src="(\/images\/[^"]+)"/g)].map(m=>m[1]))].filter(src=>!src.includes('/identity/')&&!src.includes('logo')).slice(0,24);
-      sitemapEntries.push('  <url>\n    <loc>'+escapeAttr(expected)+'</loc>\n    <lastmod>'+updatedOn+'</lastmod>'+imgs.map(src=>'\n    <image:image><image:loc>'+escapeAttr(siteOrigin+src)+'</image:loc></image:image>').join('')+'\n  </url>');
+      sitemapEntries.push('  <url>\n    <loc>'+escapeAttr(expected)+'</loc>\n    <lastmod>'+getPageSEO(route.path).updatedOn+'</lastmod>'+imgs.map(src=>'\n    <image:image><image:loc>'+escapeAttr(siteOrigin+src)+'</image:loc></image:image>').join('')+'\n  </url>');
       fs.writeFileSync(filePath, final, 'utf-8');
       console.log(`✓ Successfully injected SSR content (${renderedHtml.length} chars) into ${route.file}`);
     }
