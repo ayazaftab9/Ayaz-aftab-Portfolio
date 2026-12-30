@@ -10,11 +10,12 @@ export function EditorialHero(){
     <div className="identity-kicker"><span>KOLKATA, INDIA / INDEPENDENT GROWTH PRACTICE</span><span>EST. 2021 · 5+ YEARS</span></div>
     <div className="identity-hero-grid">
       <div className="identity-hero-copy">
-       <p className="identity-name">Ayaz Aftab <span> / PERFORMANCE MARKETING &amp; E-COMMERCE</span></p>
-       <h1 id="hero-heading">Which sales were <em>worth paying for?</em></h1>
-       <p className="identity-lead">I manage Google and Meta ads and trace what happens from the first click to orders, returns and qualified enquiries. The next advertising rupee should have a reason.</p>
-       <div className="identity-actions"><a href="#client-results" className="btn btn-primary identity-cta"><span>Explore case studies</span><span aria-hidden="true">↗</span></a><a href="#contact" className="identity-inline">Discuss a project <span aria-hidden="true">→</span></a></div>
+       <h1 id="hero-heading">Ayaz Aftab <span className="identity-hero-role">Performance Marketing &amp; E-commerce Specialist</span></h1>
+       <p className="identity-editorial-hook">Which sales were <em>worth paying for?</em></p>
+       <p className="identity-lead">Since 2021, I have worked across Google Ads, Meta Ads and e-commerce, tracing what happens from clicks to orders, returns and qualified enquiries. The next advertising rupee should have a reason.</p>
+       <div className="identity-actions"><a href="#contact" className="btn btn-primary identity-cta"><span>Discuss a consulting project</span><span aria-hidden="true">↗</span></a><a href="#client-results" className="identity-inline">Explore case studies <span aria-hidden="true">→</span></a></div>
        <p className="identity-recruiter">Hiring for a growth role? <a href="/resume">Explore my experience and résumé ↗</a></p>
+       <p className="identity-agency">I also founded <a href="https://cartlitic.com/">Cartlitic</a>. For an agency retainer or a team-led growth project, <a href="https://cartlitic.com/contact?utm_source=ayaz_portfolio&amp;utm_medium=referral&amp;utm_campaign=organic_consulting&amp;utm_content=hero_agency#website-enquiry">request a Cartlitic review ↗</a>.</p>
       </div>
       <figure className="identity-hero-proof identity-hero-proof-gm">
        <div className="identity-proof-header"><span>FEATURED CASE / 01</span><span>DEC 2026</span></div>

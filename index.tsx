@@ -110,7 +110,7 @@ export const servicePagesData: ServicePageData[] = [
     metaDescription: 'Google Ads, Meta Ads, creative testing, conversion measurement and budget pacing for ecommerce and enquiries.',
     heroSummary: 'I review campaign delivery, conversion signals and landing pages before recommending a budget change. Then I test creative and intent with clear reporting.',
     keyMetricBadge: 'Paid media · tracking · reporting',
-    targetAudience: 'Built for D2C brands, e-commerce stores, real estate developers, healthcare clinics, coaching institutes, and B2B enterprises across India (Kolkata, Mumbai, Delhi NCR, Bengaluru, Hyderabad, Pune, Chennai) and global markets seeking predictable paid growth.',
+    targetAudience: 'Built for D2C brands, e-commerce stores, real estate developers, healthcare clinics, coaching institutes, and B2B enterprises across India (Kolkata, Mumbai, Delhi NCR, Bengaluru, Hyderabad, Pune, Chennai) and global markets seeking measured paid growth.',
     deliverables: [
       'Meta Ads Manager Architecture (Facebook & Instagram CBO/ABO, Lookalikes, Dynamic Product Catalog Ads & Retargeting)',
       'Google Ads Full-Funnel Management (High-Intent Search, Performance Max Asset Groups, Shopping & YouTube)',
@@ -147,8 +147,8 @@ export const servicePagesData: ServicePageData[] = [
     eyebrow: 'D2C Storefront & Marketplace Scaling Services India',
     title: 'Shopify, WooCommerce & Amazon Growth Specialist in India: Scale Your Online Store Revenue',
     metaTitle: 'Shopify, WooCommerce & Amazon Marketing Expert India | E-commerce Growth — Ayaz Aftab',
-    metaDescription: 'Scale your D2C Shopify, WooCommerce, and Amazon Seller Central sales. Proven e-commerce specialist delivering ₹7.95L+ direct store GMV, +40% Amazon visibility, and +20% checkout CVR.',
-    heroSummary: 'Turn your online store and marketplace listings into a high-margin sales engine. I help D2C founders and manufacturers across India optimize and scale their Shopify, WooCommerce, and Amazon Seller Central stores—lifting checkout conversions by +20% and growing repeat orders.',
+    metaDescription: 'Shopify, WooCommerce and Amazon growth support: catalogue quality, merchandising, paid acquisition and checkout funnel diagnosis.',
+    heroSummary: 'I help D2C founders and manufacturers review Shopify, WooCommerce and Amazon Seller Central merchandising, product content and checkout friction. We agree a baseline and test improvements before expanding.',
     keyMetricBadge: '₹7.95L+ Direct GMV • +40% Amazon Reach',
     targetAudience: 'Ideal for D2C brands, luxury perfume & beauty labels, fashion & apparel stores, home decor manufacturers, and omnichannel sellers across Shopify, WooCommerce, and Amazon India/Global.',
     deliverables: [
@@ -156,10 +156,10 @@ export const servicePagesData: ServicePageData[] = [
       'Average Order Value (AOV) Boosters: Discovery Sets, Tiered Bundles & Cross-Sell Flows',
       'Amazon Seller Central Management (100+ SKU Indexing, Backend Keywords, Pricing & Inventory)',
       'High-Converting Amazon A+ Content, Brand Storefront Design & Sponsored Ads (PPC)',
-      'Product Page & Mobile Checkout CRO to Lift Conversion Rates by +20%',
+      'Product page and mobile checkout CRO, tested against an agreed baseline',
       'Automated WhatsApp & Email Cart Recovery to Win Back Abandoned Checkouts'
     ],
-    methodology: 'Paid ads only scale profitably when your store converts mobile visitors cleanly. I pair fast, trust-rich Shopify and WooCommerce product pages, discovery set bundles, and streamlined checkouts with keyword-indexed Amazon A+ content.',
+    methodology: 'Paid ads and storefront conversion should be reviewed together before deciding whether to scale. I pair fast, trust-rich Shopify and WooCommerce product pages, discovery set bundles, and streamlined checkouts with keyword-indexed Amazon A+ content.',
     proofPoints: [
       'Leading end-to-end Shopify e-commerce operations, discovery sets, and checkout CRO for Decoy Luxury Perfumes (FFACE)',
       'Generated ₹7.95 Lakhs in direct GMV across WooCommerce and Amazon Seller Central for Jaffri Creations across 100+ SKUs',
@@ -169,11 +169,11 @@ export const servicePagesData: ServicePageData[] = [
     faqs: [
       {
         q: 'Can you manage both our D2C website (Shopify/WooCommerce) and our Amazon Seller Central account?',
-        a: 'Yes. I manage your D2C Shopify or WooCommerce storefront alongside your Amazon Seller Central catalog, A+ content, and Sponsored Ads so both channels grow profitably together.'
+        a: 'Yes. I manage your D2C Shopify or WooCommerce storefront alongside your Amazon Seller Central catalog, A+ content, and Sponsored Ads while reviewing order economics separately on each channel.'
       },
       {
         q: 'How do you increase store sales without increasing ad spend?',
-        a: 'By introducing discovery sets, tiered product bundles, clear trust signals, faster mobile product pages, simplified checkout steps, and automated WhatsApp cart recovery—lifting conversion rates by up to 20%.'
+        a: 'By introducing discovery sets, tiered product bundles, clear trust signals, faster mobile product pages, simplified checkout steps, and automated WhatsApp cart recovery. I validate any change against comparable conversion and order data.'
       },
       {
         q: 'Do you handle large catalogs with 100+ products?',
@@ -185,14 +185,14 @@ export const servicePagesData: ServicePageData[] = [
     slug: 'seo-local-seo-youtube-growth',
     shortName: 'SEO, Google Maps & YouTube Ranking',
     eyebrow: 'Organic Search, Local Maps & Video Discovery Services',
-    title: 'SEO Services in India: Page-1 Google Search, Local Maps (GBP) & YouTube Growth',
+    title: 'SEO Services in India: Google Search, Local Maps & YouTube Discovery',
     metaTitle: 'SEO Freelancer & Services in India | Google Search, Local Maps & YouTube — Ayaz Aftab',
     metaDescription: 'Grow organic leads from Google Search, Google Maps, and YouTube. SEO specialist in India delivering +30% organic traffic, 247,000+ YouTube views, and 1,465+ local buyer actions.',
-    heroSummary: 'Capture high-intent customers 24/7 without paying for every click. I execute clean, compounding Technical SEO, On-Page SEO, Google Business Profile (Local Maps) optimization, and YouTube Video SEO so your business wins top-page visibility when buyers across India search for your services.',
+    heroSummary: 'Build discoverable, useful pages for people already searching for your business. I review crawlability, search intent, Google Business Profile and video discovery, then measure relevant impressions, visits and genuine enquiries.',
     keyMetricBadge: '+30% Organic Traffic • 247K+ YouTube Views',
     targetAudience: 'Designed for service businesses, D2C e-commerce brands, doctors & clinics, real estate firms, CA/financial practices, and multi-location businesses across India seeking compounding Google organic traffic.',
     deliverables: [
-      'Complete Technical SEO Audit & 100/100 Core Web Vitals Speed Optimization',
+      'Technical SEO audit and real-world Core Web Vitals improvements',
       'Commercial Buyer Keyword Research & Competitor Gap Analysis via Semrush',
       'On-Page SEO for Service Landing Pages, City Pages & E-commerce Collections',
       'Google Business Profile (Local Maps SEO) Optimization for Direct Customer Calls',
@@ -209,11 +209,11 @@ export const servicePagesData: ServicePageData[] = [
     faqs: [
       {
         q: 'How soon can we see ranking and traffic improvements from SEO?',
-        a: 'Technical SEO fixes, indexing, Google Business Profile (Local SEO), and YouTube Video SEO typically generate measurable impression and call lifts within 3–6 weeks, while competitive national keywords compound over 3–6 months.'
+        a: 'There is no fixed timeframe or ranking guarantee. I measure index coverage, impressions and qualified actions from the baseline, prioritise pages already gaining relevant visibility, and review progress regularly.'
       },
       {
         q: 'Do you optimize websites for AI search engines (ChatGPT, Perplexity, Google AI Overviews)?',
-        a: 'Yes. Every website I optimize includes Schema.org JSON-LD graphs, pre-rendered semantic HTML, llms.txt, and Agentic Resource Discovery (ard.json) so both Google and AI search engines understand your business.'
+        a: 'I prioritise useful first-hand content, accessible HTML, clear internal links and accurate structured data where applicable. AI search inclusion and rankings cannot be guaranteed.'
       },
       {
         q: 'Can Local SEO help my business get more phone calls in my city?',
@@ -227,21 +227,21 @@ export const servicePagesData: ServicePageData[] = [
     eyebrow: 'Conversion Rate Optimization & Full-Funnel Attribution',
     title: 'Website Conversion Optimization (CRO) & Server-Side Tracking (GA4, GTM, Meta CAPI)',
     metaTitle: 'Website CRO, GA4, Google Tag Manager & Meta CAPI Expert India | Ayaz Aftab',
-    metaDescription: 'Turn 20% more website visitors into leads and sales. Expert setup for Landing Page CRO, Google Analytics 4 (GA4), Google Tag Manager (GTM), and Meta Pixel/CAPI in India.',
-    heroSummary: 'Stop losing 30% of your ad attribution to browser privacy updates and leaky landing pages. I implement bulletproof GA4 custom events, Google Tag Manager (GTM), Meta Pixel + Conversions API (CAPI), Looker Studio dashboards, and landing page CRO that lifts conversions by +20%.',
-    keyMetricBadge: '+20% Conversion Lift • 100% Attribution',
+    metaDescription: 'GA4, Google Tag Manager, Meta CAPI and landing-page CRO: diagnose weak conversion signals and test practical website improvements.',
+    heroSummary: 'Which customer actions are being missed or counted twice? I audit GA4, Google Tag Manager, Meta Pixel and Conversions API alongside the landing page, then reconcile measured events against business records and test conversion improvements.',
+    keyMetricBadge: 'Event validation · Deduplication · CRO',
     targetAudience: 'D2C stores, marketing teams and enquiry-based businesses that need dependable tracking and a clear conversion funnel.',
     deliverables: [
-      'High-Converting Landing Page & Checkout CRO (+20% CVR Lift & -15% Bounce Rate)',
+      'Landing page and checkout CRO with measurable test hypotheses',
       'Google Analytics 4 (GA4) Custom Event Architecture (view_item, add_to_cart, purchase, generate_lead)',
       'Google Tag Manager (GTM) Web & Server-Side Trigger Configuration',
-      'Meta Pixel & Conversions API (CAPI) Deduplicated Tracking for Maximum Event Match Quality',
+      'Meta Pixel and Conversions API event deduplication and match-quality review',
       'Real-Time Looker Studio Executive Dashboards (Spend, ROAS, CPL & Organic Growth)',
       'HubSpot CRM, WhatsApp & Automated Email Lead Nurture Workflows'
     ],
-    methodology: 'Meta and Google bidding algorithms are only as effective as the conversion signals you feed them. I repair every tracking signal across GTM, GA4, and Meta CAPI first, then run structured A/B tests on landing page headlines, trust proof, and lead/checkout forms.',
+    methodology: 'Meta and Google bidding algorithms are only as effective as the conversion signals you feed them. I validate important tracking signals across GTM, GA4 and Meta CAPI first, then run structured A/B tests on landing page headlines, trust proof, and lead/checkout forms.',
     proofPoints: [
-      'Lifted landing page conversion rates by +20%, reduced bounce rates by 15%, and cut CPA/CPL by 35% across 9,452 acquisitions for MTEI Services',
+      'MTEI Services historical career record: reported +20% landing-page CVR, −15% bounce rate and −35% acquisition cost; original window was not independently reverified.',
       'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
       'Built automated HubSpot CRM lead segmentation and nurture workflows for HICO Tax Consultant'
     ],
@@ -249,11 +249,11 @@ export const servicePagesData: ServicePageData[] = [
     faqs: [
       {
         q: 'Why is Meta Conversions API (CAPI) and GA4 custom tracking essential before scaling ad spend?',
-        a: 'Ad blockers and iOS privacy restrictions hide 25–35% of standard browser pixel conversions. Implementing Meta CAPI alongside GTM and GA4 restores lost purchase and lead signals so ad algorithms optimize for real buyers.'
+        a: 'Browser-only tracking may miss events, with the extent varying by browser, consent and setup. I validate browser and server events, consent, deduplication and actual submitted leads or purchases before changing optimisation decisions.'
       },
       {
         q: 'What does a Landing Page & Checkout CRO audit cover?',
-        a: 'I diagnose visitor drop-off points in GA4, refine above-the-fold messaging, speed up mobile load times to 100/100 Core Web Vitals, and streamline WhatsApp, lead, and checkout flows.'
+        a: 'I diagnose visitor drop-off points in GA4, test messaging, improve real-user mobile performance and review contact and checkout flows. No speed score or conversion lift is guaranteed.'
       },
       {
         q: 'Do you build live Looker Studio reporting dashboards?',
@@ -281,7 +281,7 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
     deliverablesTitle: '1. What You Get with My Google Ads Management in India',
     deliverables: [
       'Exact & Phrase Match Search Campaigns Built Around Buyer Intent + Negative Keyword Hygiene',
-      'Performance Max (PMax) Asset Group Segmentation with Brand Exclusion Rules So PMax Hunts Net-New Buyers',
+      'Performance Max asset groups, brand exclusions and acquisition settings where appropriate',
       'Google Merchant Center Feed Indexing, Custom Margin Labels & Shopping Bid Controls for Shopify / WooCommerce',
       'GA4 Custom Events, Google Tag Manager (GTM) & Enhanced Conversions Signal Setup Before Scaling Spend',
       'Call-Focused Local Search & Google Maps Ad Extensions for Clinics, Real Estate, Legal & Regional Retailers',
@@ -320,7 +320,7 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
       },
       {
         q: 'What is the ideal starting Google Ads budget in India?',
-        a: 'For focused B2B or local city lead generation in India, ₹50,000/month is a clean floor for reliable conversion data. For competitive national D2C e-commerce (Search + Shopping + PMax), ₹1,00,000–₹1,50,000/month lets Smart Bidding exit the learning phase faster.'
+        a: 'The starting budget depends on search demand, conversion value, location and current conversion volume. I agree a test budget and measurement plan before recommending expansion.'
       },
       {
         q: 'Do you set up Google Tag Manager and GA4 Enhanced Conversions?',
@@ -337,7 +337,7 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
     navLabel: 'Meta Ads Freelancer India',
     breadcrumbLabel: 'Meta Ads Freelancer India',
     eyebrow: 'META ADS FREELANCER INDIA • FACEBOOK & INSTAGRAM CBO/ABO',
-    h1: 'Meta Ads Freelancer India — Profitable Facebook & Instagram CBO Scaling',
+    h1: 'Meta Ads Freelancer India — Facebook & Instagram Campaign Management',
     subtitle: 'Meta Ads creative testing, campaign architecture, catalogue work and conversion measurement. Distinguish conversation starts from qualified enquiries and attributed purchases.',
     badge: 'Dated case studies · practical execution',
     metrics: [
@@ -350,9 +350,9 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
     deliverables: [
       'Structured CBO Scaling & ABO Testing Architecture Across Prospecting, Lookalikes & Dynamic Product Catalogs',
       'Weekly Creative Sprints: 3–5 Ad Concepts Every Week (UGC Reels, Unboxing Hooks, Comparison Static Carousels)',
-      'Server-Side Meta Conversions API (CAPI) + Browser Pixel Deduplication to Recover Lost iOS 14.5+ Signals',
+      'Server-side Meta CAPI and browser Pixel event validation and deduplication',
       'Advantage+ Shopping & WhatsApp / Lead-Form Funnels Connected Directly to CRM Workflows',
-      'Decoy / Bundle / Discovery-Set Merchandising Feedback for Shopify & WooCommerce AOV Lift (+20% CVR)',
+      'Bundle and discovery-set merchandising experiments for Shopify and WooCommerce',
       'Frequency Cap Monitoring & Thumb-Stop Ratio Optimization Before CPA Spikes'
     ],
     workflowTitle: '2. How I Scale Meta Ads Without Burning Creative Fatigue',
@@ -363,7 +363,7 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
       },
       {
         title: 'Weekly 3–5 Creative Concept Pipeline',
-        detail: 'Creative is the primary targeting lever on Meta today. I script unboxing hooks, founder explainers, problem-solution carousels, and social-proof variations—rotating losers out before frequency inflates CPM.'
+        detail: 'Creative is one important input alongside auction, audience, optimisation objective and measured conversion signals. I script unboxing hooks, founder explainers, problem-solution carousels, and social-proof variations—rotating losers out before frequency inflates CPM.'
       },
       {
         title: 'Controlled CBO + Storefront Conversion Alignment',
@@ -384,7 +384,7 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
     faqs: [
       {
         q: 'Do you help script ad creatives or only click buttons in Meta Ads Manager?',
-        a: 'Ad creative drives most of Meta Ads performance. I provide weekly creative direction—covering 3–5 hook scripts, UGC unboxing shot lists, static comparison layouts, and copy angles tailored to Indian buyers.'
+        a: 'Creative is one of several important performance levers, alongside offer, delivery, measurement and campaign settings. I provide weekly creative direction—covering 3–5 hook scripts, UGC unboxing shot lists, static comparison layouts, and copy angles tailored to Indian buyers.'
       },
       {
         q: 'Why is Meta Conversions API (CAPI) necessary if we already installed the Meta Pixel?',
@@ -392,11 +392,11 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
       },
       {
         q: 'Can you reduce junk leads on Instagram & Facebook Instant Forms?',
-        a: 'Yes. Using higher-intent conditional questions, OTP/custom greeting flows on WhatsApp clicks, or fast mobile landing pages with server-side CAPI Lead feedback cuts low-intent inquiries—as seen across 9,452 leads at ₹49.86 CPL.'
+        a: 'I test higher-intent questions, verification where supported and clearer landing-page context, then inspect genuine human-qualified outcomes. An inexpensive form submission is not evidence of a qualified lead.'
       },
       {
         q: 'Do you own or touch our Meta Business Manager billing?',
-        a: 'Never. You add my agency/partner seat inside your Business Manager and pay Meta directly with your corporate card—zero ad markup and total security.'
+        a: 'Never. You add my agency/partner seat inside your Business Manager and pay Meta directly with your corporate card—zero ad markup and access limited to agreed responsibilities.'
       }
     ]
   },
@@ -418,9 +418,9 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
     deliverables: [
       'Kolkata & Eastern India Local SEO: Google Business Profile Optimization, Map Pack Visibility & Phone/Direction Actions',
       'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
-      'D2C E-commerce Growth: Shopify, WooCommerce & Amazon Seller Central (₹7.95L+ Verified GMV & +40% Amazon Reach)',
-      'Technical & On-Page SEO (+30% Website Organic Traffic) Plus YouTube Video SEO (247,000+ Organic Views)',
-      'Server-Side GA4, Google Tag Manager & Meta CAPI Setup Plus +20% Landing Page Conversion Optimization',
+      'D2C e-commerce: Shopify, WooCommerce and Amazon Seller Central merchandising and measurement',
+      'Technical and on-page SEO, local search and YouTube video discovery',
+      'GA4, GTM, Meta CAPI event validation and landing-page conversion experiments',
       'In-Person Strategy Reviews in Kolkata (Salt Lake Sector V, Park Street, New Town) or Daily WhatsApp/Google Meet Remote'
     ],
     workflowTitle: '2. Why Kolkata Brands Choose a Senior Freelancer Over City Agencies',
@@ -439,13 +439,13 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
       }
     ],
     localOrScopeTitle: '3. Serving Kolkata Commercial Hubs & Founders Across India',
-    localOrScopeBody: 'Operating out of Kolkata, West Bengal (700001), I support clinics, real estate developers, coaching institutes, restaurants, B2B exporters, and D2C brands across Park Street, Salt Lake Sector V, New Town (Rajarhat), Ballygunge, Behala, and Howrah—alongside pan-India mandates (including FFACE in Kolkata, Jaffri Creations, MTEI Services, and HICO Tax Consultant) and global remote accounts in UAE, UK, and US.',
+    localOrScopeBody: 'Working in Kolkata, West Bengal, I support clinics, real estate developers, coaching institutes, restaurants, B2B exporters, and D2C brands across Park Street, Salt Lake Sector V, New Town (Rajarhat), Ballygunge, Behala, and Howrah—alongside pan-India mandates (including FFACE in Kolkata, Jaffri Creations, MTEI Services, and HICO Tax Consultant) and global remote accounts in UAE, UK, and US.',
     pricingTitle: 'Flexible Retainers Built for Growing Kolkata & Pan-India Teams',
     pricingSummary: 'Monthly retainers range from a quoted scope-specific fee depending on channel mix (Paid Ads, Local SEO, E-commerce Ops), with transparent 14-to-30 day notice terms and jurisdiction in Kolkata, West Bengal.',
     proofPoints: [
       'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
-      'Generated 1,465+ verified local buyer interactions via Google Business Profile alongside +30% website organic traffic growth',
-      'Scaled MTEI Services acquisition funnels to 9,452 leads at ₹49.86 CPL (-35% CPA) and built HICO Tax Consultant to +25% YoY SEO traffic'
+      'Historical career reporting includes 1,465+ GBP customer interactions at HICO and +30% organic traffic at Jaffri. These are separate metrics and engagements.',
+      'MTEI Services historical career record: 9,452 reported acquisitions at ₹49.86 CPL (−35% acquisition cost); HICO historical record: +25% year-on-year organic traffic.'
     ],
     relatedCaseStudyIds: [1, 2, 3, 4],
     relatedServiceSlugs: ['seo-local-seo-youtube-growth', 'performance-marketing-meta-google-ads'],
@@ -460,7 +460,7 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
       },
       {
         q: 'How does Local SEO & Google Business Profile help Kolkata service businesses?',
-        a: 'Optimizing GBP categories, local citations, service landing pages, and review velocity drives high-intent phone calls and direction clicks—like the 1,465+ verified buyer actions delivered in past client work.'
+        a: 'Optimizing GBP categories, local citations, service landing pages, and review velocity drives high-intent phone calls and direction clicks—the historical HICO record reports 1,465+ GBP customer interactions, not 1,465 qualified leads.'
       },
       {
         q: 'What is included in your Initial Growth Audit for Kolkata founders?',
@@ -645,7 +645,7 @@ const processStepsData = [
   },
   {
     step: '03 / Creative & Store CRO',
-    title: 'Weekly Ad Hooks & +20% Website CVR',
+    title: 'Creative testing & measurable website CRO',
     description: 'Testing 3–5 fresh video and carousel ad concepts weekly while optimizing your Shopify, WooCommerce, Amazon, or lead landing pages to improve conversion from existing traffic.'
   },
   {
@@ -662,7 +662,7 @@ const servicesData = [
     description: 'Hands-on acquisition, commerce and measurement work, supported by dated campaign and store evidence rather than a guaranteed outcome.',
     items: [
       'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
-      'Complete Website SEO, Local Google Maps SEO & YouTube Ranking',
+      'Technical SEO, local Google Maps visibility and YouTube discovery',
       'Shopify, WooCommerce & Amazon Store Revenue Scaling',
       'Direct WhatsApp Access & Live Looker Studio Executive Dashboards'
     ],
@@ -673,16 +673,16 @@ const servicesData = [
   },
   {
     id: 'service-consulting',
-    title: 'Monthly Retainer & Full-Funnel CRO',
-    description: 'End-to-end performance marketing and conversion rate optimization retainer for brands looking to improve acquisition economics, strengthen Google organic visibility, and scale monthly revenue.',
+    title: 'Agency Growth Retainer & Full-Funnel CRO',
+    description: 'For businesses that need an agency engagement, Cartlitic offers a scoped review of acquisition, SEO, measurement and conversion improvements.',
     items: [
       'Full-Funnel Lead Generation & E-commerce P&L Scaling',
-      'Landing Page & Checkout CRO (+20% Conversion Lift)',
+      'Landing page & checkout CRO with baseline validation',
       'GA4 Custom Events, GTM & Server-Side Meta CAPI Setup',
       'WhatsApp, Email & HubSpot CRM Automated Lead Workflows'
     ],
-    cta: 'Request a Custom Growth Plan',
-    href: '#contact',
+    cta: 'Discuss a Cartlitic agency engagement',
+    href: 'https://cartlitic.com/contact?utm_source=ayaz_portfolio&utm_medium=referral&utm_campaign=organic_consulting&utm_content=service_agency#website-enquiry',
     icon: 'arrow-right',
     isWhatsapp: false
   },
@@ -777,21 +777,21 @@ const allFaqsData: FAQItem[] = [
     category: 'hiring',
     categoryLabel: 'Hiring & Retainers',
     question: 'How much does a freelance performance marketer in India charge for ad management & SEO?',
-    answer: 'Freelance retainers depend on your monthly ad spend, store scale, and scope of work. Monthly retainers for dedicated performance marketing typically range from a quoted scope-specific fee, or a performance-hybrid model for qualifying D2C brands spending ₹2L+/month. Ad spend is paid directly to Google and Meta with zero percentage markups. Every engagement includes weekly strategy sprints, live Looker Studio reporting, and landing page CRO.'
+    answer: 'Freelance retainers depend on your monthly ad spend, store scale, and scope of work. Monthly retainers for dedicated performance marketing typically range from a quoted scope-specific fee, or a performance-hybrid model for qualifying D2C brands spending ₹2L+/month. Ad spend is paid directly to Google and Meta with zero percentage markups. Reporting cadence, dashboard access and CRO scope are agreed before an engagement.'
   },
   {
     id: 'faq-zero-ad-markup',
     category: 'hiring',
     categoryLabel: 'Hiring & Retainers',
     question: 'Do you charge a percentage of ad spend or markup media fees?',
-    answer: 'No. I maintain a strict Zero Media Markup Guarantee. All ad budgets on Google Ads, Meta Ads Manager, and Amazon Advertising are billed directly to your corporate payment card with zero intermediary fees. You pay a predictable, transparent monthly retainer for strategy and hands-on execution. This eliminates the conflict of interest where agencies push you to spend more just to inflate their cut.'
+    answer: 'Media spend is paid directly to your advertising platforms. My scope and management fee are agreed separately before work starts, with no percentage markup on the media bill.'
   },
   {
     id: 'faq-minimum-budget',
     category: 'hiring',
     categoryLabel: 'Hiring & Retainers',
     question: 'What is the minimum monthly ad budget required to work together?',
-    answer: 'To achieve statistical significance for ad algorithm learning phases (Meta Advantage+ and Google Smart Bidding), I recommend a minimum monthly media budget of ₹50,000/month for high-intent B2B or local lead generation, and ₹1,00,000 to ₹1,50,000/month for D2C e-commerce brands. For brands currently spending ₹3L to ₹15L+/month, I implement advanced multi-campaign CBO/PMax architectures to maintain high ROAS while scaling volume.'
+    answer: 'Budget depends on auction costs, actual conversion rate, unit economics and test duration. I assess whether the spend is enough to make a decision, agree a test and guard against scaling from a small or unqualified sample.'
   },
   {
     id: 'faq-budget-roas',
@@ -819,14 +819,14 @@ const allFaqsData: FAQItem[] = [
     category: 'seo-organic',
     categoryLabel: 'SEO & Organic Growth',
     question: 'What digital marketing and SEO services do you provide across India?',
-    answer: 'I deliver full-stack, execution-first freelance growth services across all of India: (1) Google Ads & Meta Ads (Facebook/Instagram) management for daily leads and sales, (2) Technical SEO, Local SEO (Google Maps), and YouTube Video SEO for page-one Google visibility, (3) Shopify, WooCommerce, and Amazon Seller Central store scaling with catalog CRO, and (4) Website Conversion Rate Optimization (CRO) with server-side GA4, GTM, and Meta CAPI tracking.'
+    answer: 'I deliver full-stack, execution-first freelance growth services across all of India: (1) Google Ads & Meta Ads (Facebook/Instagram) management for daily leads and sales, (2) Technical SEO, Local SEO (Google Maps), and YouTube Video SEO to improve relevant organic discovery, (3) Shopify, WooCommerce, and Amazon Seller Central store scaling with catalog CRO, and (4) Website Conversion Rate Optimization (CRO) with server-side GA4, GTM, and Meta CAPI tracking.'
   },
   {
     id: 'faq-seo-timeline',
     category: 'seo-organic',
     categoryLabel: 'SEO & Organic Growth',
     question: 'How long does it take to rank on the first page of Google with SEO in India?',
-    answer: 'SEO is a compounding organic investment. Initial technical fixes, Schema markup, and Google Search Console indexation take 2 to 4 weeks. Low-to-medium competition commercial keywords typically achieve page-one positions within 60 to 90 days. Competitive high-volume head terms (such as pan-India performance marketing or competitive e-commerce categories) require 4 to 6 months of authoritative content clustering, internal linking, and technical speed optimization.'
+    answer: 'There is no fixed ranking or indexing timeline. First I validate crawlability, relevance, site links and actual Search Console coverage, then measure impressions, clicks and qualified enquiries. We prioritise content that answers real buyer questions, not duplicate city pages.'
   },
   {
     id: 'faq-youtube-seo',
@@ -840,28 +840,28 @@ const allFaqsData: FAQItem[] = [
     category: 'ecommerce',
     categoryLabel: 'E-commerce & Amazon',
     question: 'How do you lift conversion rates on Shopify and WooCommerce stores?',
-    answer: 'Paid traffic can only perform if the destination converts. I audit and optimize every friction point: implementing sticky mobile Add-to-Cart buttons, single-page checkouts, trust badges near CTA buttons, bundle/discovery set pricing that lifts Average Order Value (AOV), and sub-2-second mobile load times. This methodology generated a documented +20% store conversion lift for client brands.'
+    answer: 'Paid traffic can only perform if the destination converts. I audit and optimize every friction point: implementing sticky mobile Add-to-Cart buttons, single-page checkouts, trust badges near CTA buttons, bundle/discovery set pricing that lifts Average Order Value (AOV), and mobile load times. Each change is tested against a baseline; the MTEI historical landing-page CVR record is not a forecast for other stores.'
   },
   {
     id: 'faq-amazon-growth',
     category: 'ecommerce',
     categoryLabel: 'E-commerce & Amazon',
     question: 'How do you optimize Amazon Seller Central listings and Sponsored Ads?',
-    answer: 'Amazon scaling requires combining catalog search visibility with profitable PPC. I optimize backend search terms (250 bytes), write benefit-led bullet points, design visual A+ Content modules, and structure Sponsored Products/Brands campaigns segmented by exact brand, competitor conquesting, and category keywords while maintaining a Total Advertising Cost of Sale (TACoS) below 15%.'
+    answer: 'Amazon scaling requires combining catalog search visibility with profitable PPC. I optimize backend search terms (250 bytes), write benefit-led bullet points, design visual A+ Content modules, and structure Sponsored Products/Brands campaigns segmented by exact brand, competitor conquesting, and category keywords and assess Total Advertising Cost of Sale (TACoS) against the actual product economics, not a universal target.'
   },
   {
     id: 'faq-signal-loss-capi',
     category: 'analytics',
     categoryLabel: 'Tracking & Analytics',
     question: 'How do you resolve iOS 14.5+ privacy updates, ad blockers, and lost conversion tracking?',
-    answer: 'Standard browser-based pixels lose 25% to 35% of conversion events due to Safari ITP, Firefox tracking protection, and ad blockers. I deploy server-side Meta Conversions API (CAPI) alongside Google Tag Manager (GTM) server containers and GA4 custom events. Sending hashed first-party customer signals directly from the server bypasses browser blockers, restores attribution accuracy, and trains ad algorithms with verified purchasers.'
+    answer: 'Browser restrictions, consent choices and connection issues affect measurement differently by website. I verify lawful consent, browser and server events, matching and deduplication, then reconcile measured events with store and CRM records. CAPI does not override consent or guarantee complete attribution.'
   },
   {
     id: 'faq-client-reporting',
     category: 'analytics',
     categoryLabel: 'Tracking & Analytics',
     question: 'What reporting dashboards and performance visibility do you provide?',
-    answer: 'No monthly PDF surprises. Every client receives access to a live 24/7 Looker Studio executive dashboard syncing Google Ads, Meta Ads, and GA4 revenue data in real time. We track blended Marketing Efficiency Ratio (MER), platform ROAS, Customer Acquisition Cost (CAC), and daily spend pacing. Additionally, I send weekly WhatsApp audio/text summaries detailing what was tested, what won, and what is planned for the next sprint.'
+    answer: 'Reporting cadence and dashboards are agreed in the scope. Where data is available, Looker Studio can combine Google Ads, Meta Ads and GA4 reporting. We track blended Marketing Efficiency Ratio (MER), platform ROAS, Customer Acquisition Cost (CAC), and daily spend pacing. Additionally, I send weekly WhatsApp audio/text summaries detailing what was tested, what won, and what is planned for the next sprint.'
   },
   {
     id: 'faq-cities-india',
@@ -875,7 +875,7 @@ const allFaqsData: FAQItem[] = [
     category: 'process',
     categoryLabel: 'Process & Onboarding',
     question: 'How can I hire you as our digital marketing freelancer or request a growth review in India?',
-    answer: 'Getting started is straightforward: click "Chat on WhatsApp" (+91 9263588321) or submit your website and goals in the audit form below. I will personally review your existing Google Ads, Meta Ads accounts, or SEO rankings and agree the next review step.'
+    answer: 'For a direct consulting project, prepare an email draft with your website and goals and send it from your email client, or open a WhatsApp message. For agency retainers use the Cartlitic review form; for recruitment, see my résumé. Account reviews and any work are agreed first.'
   },
   {
     id: 'faq-onboarding-timeline',
@@ -924,7 +924,7 @@ function registerWebMCPTools() {
             reportingScope: 'Native Meta reports and separate Shopify analytics; see dated case studies',
             reportedValueRatios: 'GM Modular 1.39× and Decoy Luxury 0.88×; 1 Nov 2025–26 Dec 2026; Meta value / all-objective spend',
             reportedHistoricalAcquisitions: '9,452 reported acquisitions; historical career record, original conversion window not independently verified',
-            conversionRateLift: '+20% Landing Page & Store CVR',
+            conversionRateLift: '+20% historical MTEI landing-page CVR; original conversion window not independently reverified',
             ecommerceGMV: 'INR 7.95 Lakhs+ (WooCommerce & Amazon)',
             youtubeViews: '247,000+ Organic Views'
           },
@@ -1630,7 +1630,7 @@ const Achievements = () => (
         <p className="section-subtitle">Selected historical results from my professional experience, not promises of future performance.</p>
       </div>
       <div className="achievements-grid">
-        {[['5+ years','Hands-on digital marketing, e-commerce and acquisition.'],['1,390','Paid digital orders, Decoy Luxury October–November 2026 extracts.'],['₹7.95L','Direct WooCommerce and Amazon GMV at Jaffri Creations.'],['−35%','Acquisition cost improvement in MTEI Services work.'],['+20%','Landing-page conversion lift through CRO at MTEI Services.'],['247K+','Organic YouTube views through product-led video content.']].map(([value, label]) => (
+        {[['5+ years','Hands-on digital marketing, e-commerce and acquisition.'],['1,390','Paid digital orders, Decoy Luxury October–November 2026 extracts.'],['₹7.95L','Direct WooCommerce and Amazon GMV at Jaffri Creations.'],['−35%','Historical reported MTEI acquisition-cost change.'],['+20%','Historical reported MTEI landing-page CVR increase; not a predicted outcome.'],['247K+','Organic YouTube views through product-led video content.']].map(([value, label]) => (
           <article className="achievement-entry" key={value}><strong>{value}</strong><p>{label}</p></article>
         ))}
       </div>
@@ -1807,9 +1807,14 @@ const Footer = () => {
     phone: '',
     email: '',
     inquiryType: 'Google Ads & Meta Ads Scaling (Leads & Sales)',
+    website: '',
+    monthlyBudget: '',
+    timeline: '',
     message: ''
   });
   const [statusMessage, setStatusMessage] = useState('');
+  const isRecruiter = formData.inquiryType === 'Executive Growth Lead / Full-Time Opportunity';
+  const projectContext = () => isRecruiter ? '' : `\nWebsite: ${formData.website || 'Not provided'}\nMonthly media budget: ${formData.monthlyBudget || 'Not provided'}\nStart timeline: ${formData.timeline || 'Not provided'}`;
   const [copiedEmail, setCopiedEmail] = useState(false);
 
   const handleInputChange = (
@@ -1828,7 +1833,7 @@ const Footer = () => {
   };
 
   const handleWhatsAppSend = () => {
-    const text = `Hi Ayaz, I would like to book a consultation / growth audit.\nName: ${formData.name || 'Business Owner'}\nPhone: ${formData.phone || 'Not provided'}\nService: ${formData.inquiryType}\nDetails: ${formData.message || 'Please review our website/ads and share a growth plan.'}`;
+    const text = `Hi Ayaz, I found your personal portfolio.\nName: ${formData.name || 'Not provided'}\nPhone: ${formData.phone || 'Not provided'}\nEnquiry: ${formData.inquiryType}${projectContext()}\nDetails: ${formData.message || 'I would like to discuss the next step.'}`;
     window.open(`https://wa.me/919263588321?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
   };
 
@@ -1849,8 +1854,8 @@ const Footer = () => {
       return;
     }
 
-    const subject = `[${formData.inquiryType}] Consultation Request from ${formData.name}`;
-    const body = `Name: ${formData.name}\nPhone / WhatsApp: ${formData.phone || 'Not provided'}\nEmail: ${formData.email}\nEngagement Type: ${formData.inquiryType}\n\nProject / Role Details:\n${formData.message}`;
+    const subject = `[Ayaz Portfolio | ${isRecruiter ? 'Recruitment' : 'Consulting'}] ${formData.inquiryType} — ${formData.name}`;
+    const body = `Name: ${formData.name}\nPhone / WhatsApp: ${formData.phone || 'Not provided'}\nEmail: ${formData.email}\nEngagement Type: ${formData.inquiryType}${projectContext()}\n\nProject / Role Details:\n${formData.message}`;
     const mailtoLink = `mailto:ayazaftab9@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
     if (nativeEvent?.agentInvoked && typeof nativeEvent.respondWith === 'function') {
@@ -1863,7 +1868,7 @@ const Footer = () => {
       window.location.href = mailtoLink;
     }
 
-    setStatusMessage('Email draft prepared. Review and send it in your email app, or continue via WhatsApp.');
+    setStatusMessage('Email draft requested. Open your email app, review and send it yourself. No enquiry has been submitted by this form.');
     setTimeout(() => setStatusMessage(''), 4000);
   };
 
@@ -1875,9 +1880,11 @@ const Footer = () => {
             <span className="section-eyebrow">CONTACT / LET’S TALK</span>
             <h2 className="footer-title">Let’s work on what matters next.</h2>
             <p className="footer-subtitle">
-              Share your website, monthly spend range and one decision you need to make. For recruiters, share the role, market and scope.
+              For independent consulting, share the business problem and spend range. For recruitment, share the role, market and scope. Prepare and send the enquiry using your email app or WhatsApp.
             </p>
 
+            <p className="footer-agency-route"><strong>Looking for an agency?</strong> I founded <a href="https://cartlitic.com/">Cartlitic</a>. <a href="https://cartlitic.com/contact?utm_source=ayaz_portfolio&amp;utm_medium=referral&amp;utm_campaign=organic_consulting&amp;utm_content=footer_agency#website-enquiry">Request a Cartlitic project review ↗</a>.</p>
+            <p className="footer-agency-route"><strong>Recruiting?</strong> <a href="/resume">View my experience and résumé ↗</a> or select the full-time opportunity option below.</p>
             <div className="contact-direct-bar">
               <a
                 href={WHATSAPP_URL}
@@ -1986,14 +1993,34 @@ const Footer = () => {
                 </div>
               </div>
 
+              {!isRecruiter && <>
+                <div className="form-row">
+                  <div className="form-group">
+                    <label htmlFor="website" className="form-label">Business website (optional)</label>
+                    <input type="url" id="website" name="website" className="form-input" placeholder="https://example.com" value={formData.website} onChange={handleInputChange} />
+                  </div>
+                  <div className="form-group">
+                    <label htmlFor="monthlyBudget" className="form-label">Monthly media budget (optional)</label>
+                    <select id="monthlyBudget" name="monthlyBudget" className="form-select" value={formData.monthlyBudget} onChange={handleInputChange}>
+                      <option value="">Select a range</option><option>Not spending yet</option><option>Under ₹50,000</option><option>₹50,000–₹1 lakh</option><option>₹1–3 lakh</option><option>₹3 lakh+</option><option>Discuss first</option>
+                    </select>
+                  </div>
+                </div>
+                <div className="form-group">
+                  <label htmlFor="timeline" className="form-label">Start timeline (optional)</label>
+                  <select id="timeline" name="timeline" className="form-select" value={formData.timeline} onChange={handleInputChange}>
+                    <option value="">Select a timeline</option><option>Within 30 days</option><option>31–90 days</option><option>Exploring options</option>
+                  </select>
+                </div>
+              </>}
               <div className="form-group">
-                <label htmlFor="message" className="form-label">Website URL, Monthly Budget &amp; Goals *</label>
+                <label htmlFor="message" className="form-label">{isRecruiter ? 'Role, company & scope *' : 'Business goal & project details *'}</label>
                 <textarea
                   id="message"
                   name="message"
                   title="Detailed message describing your business, website URL, monthly ad budget, or growth goals"
                   className="form-textarea"
-                  placeholder="Share your store or website URL, monthly spend range, and the one decision you need to make..."
+                  placeholder={isRecruiter ? "Share the company, role, location and scope..." : "What is the one business outcome you need to improve?"}
                   toolparamdescription="Website URL, monthly spend range, business objective or role details"
                   rows={4}
                   value={formData.message}
@@ -2004,7 +2031,7 @@ const Footer = () => {
 
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '0.75rem' }}>
                 <button id="contact-submit-btn" type="submit" className="btn btn-primary form-submit-btn">
-                  <span>Prepare enquiry via email</span>
+                  <span>Open email draft</span>
                   <Icon name="arrow-right" size={15} />
                 </button>
                 <button
@@ -2014,9 +2041,10 @@ const Footer = () => {
                   className="btn btn-whatsapp form-submit-btn"
                 >
                   <Icon name="whatsapp" size={16} />
-                  <span>Send via WhatsApp</span>
+                  <span>Open WhatsApp draft</span>
                 </button>
               </div>
+              <p className="form-draft-note">Nothing is sent or stored by this form. Review and send the draft in your own email or WhatsApp app.</p>
               {statusMessage && <p className="form-status-message" role="status">{statusMessage}</p>}
             </form>
           </div>
@@ -2659,7 +2687,7 @@ const TermsPage = () => {
             </div>
             <ul className="legal-summary-list">
               <li><strong>100% Client Ownership:</strong> You retain complete legal and administrative ownership of all your ad accounts, pixel data, catalogs, and analytics.</li>
-              <li><strong>Zero Ad Markup Guarantee:</strong> Media spend is paid directly by your organization to Google, Meta, or Amazon. Zero hidden percentage surcharges.</li>
+              <li><strong>Direct media billing:</strong> Media spend is paid directly by your organization to Google, Meta, or Amazon. Zero hidden percentage surcharges.</li>
               <li><strong>Full Deliverable IP Transfer:</strong> All custom ad copy, creative briefs, tracking scripts, and dashboards created belong exclusively to you upon payment.</li>
               <li><strong>Zero Restrictive Lock-ins:</strong> Retainers operate on month-to-month or quarterly sprints with a standard 14-to-30 day mutual written notice period.</li>
             </ul>
@@ -3052,7 +3080,7 @@ const ServiceLandingPage = ({ service }: { service: ServicePageData }) => {
 
             <aside className="modal-sidebar" aria-label="Verified Client Proof Points">
               <div className="modal-sidebar-box">
-                <h2 className="modal-section-title">Verified Results &amp; ROI</h2>
+                <h2 className="modal-section-title">Reported results &amp; scope</h2>
                 <ul className="modal-results-list">
                   {service.proofPoints.map((pt, index) => (
                     <li key={index} className="modal-result-item">
@@ -3251,7 +3279,7 @@ const DedicatedLandingPage = ({ page }: { page: LandingPageData }) => {
               <div className="modal-section pricing-transparency-box">
                 <div className="legal-summary-badge">
                   <Icon name="check-circle" size={15} />
-                  <span>Zero Ad Spend Markup Guarantee</span>
+                  <span>Direct media billing</span>
                 </div>
                 <h2 className="modal-section-title" style={{ marginTop: '0.25rem' }}>{page.pricingTitle}</h2>
                 <p style={{ margin: 0 }}>{page.pricingSummary}</p>
@@ -3279,7 +3307,7 @@ const DedicatedLandingPage = ({ page }: { page: LandingPageData }) => {
 
             <aside className="modal-sidebar" aria-label="Verified Client Proof Points">
               <div className="modal-sidebar-box">
-                <h2 className="modal-section-title">Verified Track Record &amp; ROI</h2>
+                <h2 className="modal-section-title">Reported experience &amp; results</h2>
                 <ul className="modal-results-list">
                   {page.proofPoints.map((pt, index) => (
                     <li key={index} className="modal-result-item">

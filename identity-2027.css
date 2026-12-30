@@ -353,3 +353,15 @@ html[data-motion-tier="full"] .identity-route-arrival .subpage-hero h1{animation
  .identity-brand-entry>.identity-scope-label{min-height:0;padding-top:5px}
  .identity-brand-grid > .identity-brand-entry:only-child{max-width:none}
 }
+
+/* Organic entry-point hierarchy and distinct business / recruiter journeys. */
+.identity-hero h1{font-size:clamp(3rem,6.3vw,6rem);line-height:.96;max-width:none;margin-bottom:20px}
+.identity-hero h1 .identity-hero-role{display:block;font:500 clamp(1rem,1.7vw,1.42rem)/1.35 var(--font-sans);letter-spacing:0;max-width:31ch;margin-top:14px}
+.identity-editorial-hook{font:400 clamp(1.8rem,3.3vw,3.1rem)/1.08 var(--font-display);letter-spacing:-.025em;margin:0 0 18px;max-width:15ch;color:var(--text-primary)}
+.identity-editorial-hook em{font-weight:400}
+.identity-agency{font-size:.82rem;line-height:1.55;color:var(--text-muted);margin-top:12px;max-width:55ch}
+.identity-agency a{color:var(--text-primary);text-decoration:underline;text-underline-offset:3px;font-weight:650}
+.footer-agency-route{font-size:.9rem;line-height:1.55;margin:0 0 20px}
+.footer-agency-route a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:650}
+.form-draft-note{font-size:.78rem;line-height:1.5;margin:.5rem 0 0;opacity:.95}
+@media(max-width:767px){.identity-hero h1{font-size:clamp(2.75rem,11vw,4.1rem);margin-bottom:14px}.identity-hero h1 .identity-hero-role{font-size:1rem;margin-top:10px}.identity-editorial-hook{font-size:2rem;margin-bottom:15px}.identity-agency{margin-top:12px}.footer-agency-route{font-size:.84rem}}
