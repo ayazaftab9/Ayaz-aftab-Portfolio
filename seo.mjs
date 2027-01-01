@@ -40,8 +40,8 @@ export const pages = {
     label: 'Performance Marketing Services', type: 'service'
   },
   '/services/ecommerce-growth-shopify-woocommerce-amazon': {
-    title: 'Shopify, WooCommerce & Amazon Growth | Ayaz Aftab',
-    description: 'E-commerce growth support for Shopify, WooCommerce and Amazon: product listings, store merchandising, paid acquisition and checkout optimisation.',
+    title: 'Shopify Growth Consultant India | Ayaz Aftab',
+    description: 'Shopify growth consulting in India: product-page and checkout audits, store analytics, paid acquisition and contribution-aware decisions. Also WooCommerce and Amazon.',
     label: 'E-commerce Growth Services', type: 'service'
   },
   '/services/ga4-gtm-capi-tracking-cro': {
@@ -101,7 +101,7 @@ for(const project of expandedCases) pages['/case-studies/'+project.slug] = {titl
 export function getPageSEO(pathname) {
   const path = pathname === '/' ? '/' : pathname.replace(/\/+$/, '');
   const page = pages[path] || pages['/'];
-  const contentUpdatedOn = path === '/' || path === '/faq' || page.type === 'service' ? '2026-12-30' : updatedOn;
+  const contentUpdatedOn = path === '/' || path === '/resume' || page.type === 'service' || page.type === 'article' ? '2027-01-01' : path === '/faq' ? '2026-12-30' : updatedOn;
   return { ...page, updatedOn: contentUpdatedOn, canonical: siteOrigin + (pages[path] ? path : '/') };
 }
 

@@ -365,3 +365,11 @@ html[data-motion-tier="full"] .identity-route-arrival .subpage-hero h1{animation
 .footer-agency-route a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:650}
 .form-draft-note{font-size:.78rem;line-height:1.5;margin:.5rem 0 0;opacity:.95}
 @media(max-width:767px){.identity-hero h1{font-size:clamp(2.75rem,11vw,4.1rem);margin-bottom:14px}.identity-hero h1 .identity-hero-role{font-size:1rem;margin-top:10px}.identity-editorial-hook{font-size:2rem;margin-bottom:15px}.identity-agency{margin-top:12px}.footer-agency-route{font-size:.84rem}}
+
+/* Contextual decision guides: same editorial language as portfolio casework. */
+.acquisition-guide{border-top:1px solid var(--border-subtle);padding-top:clamp(20px,3vw,32px)}
+.acquisition-guide .service-list{margin:0.75rem 0 1.1rem}
+.acquisition-guide .service-list-item{padding:0.1rem 0}
+.acquisition-guide a:not(.btn),.service-channel-links a{color:var(--text-primary);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+.acquisition-guide a:hover,.service-channel-links a:hover{color:var(--accent-primary)}
+.service-channel-links{font-size:.87rem;margin-top:.65rem}

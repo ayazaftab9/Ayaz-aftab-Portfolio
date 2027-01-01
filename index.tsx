@@ -96,6 +96,8 @@ export interface LandingPageData {
   faqs: { q: string; a: string }[];
 }
 
+const enquiryWhatsApp=(source:string)=>'https://wa.me/919263588321?text='+encodeURIComponent('Hi Ayaz, I found your personal portfolio. Enquiry: Consulting. Source page: '+source);
+
 const WHATSAPP_URL =
   'https://wa.me/919263588321?text=Hi%20Ayaz%2C%20I%20visited%20your%20website%20and%20want%20to%20discuss%20digital%20marketing%20services%20to%20scale%20our%20leads%20and%20sales.';
 
@@ -119,7 +121,7 @@ export const servicePagesData: ServicePageData[] = [
       'High-Volume Lead Generation Funnels Connected Directly to WhatsApp & HubSpot CRM',
       'Transparent Daily Budget Pacing & Live Looker Studio ROAS/CPL Dashboards'
     ],
-    methodology: 'Every campaign is built on a simple, disciplined 3-step system: (1) Capture high-intent buyers actively searching on Google or scrolling on Instagram/Facebook, (2) Test 3–5 clear, thumb-stopping video and carousel ad hooks every week, and (3) Track every single call, WhatsApp lead, and purchase via server-side GA4 & Meta CAPI so budget flows strictly into profitable ads.',
+    methodology: 'Start with delivery, policy and conversion tracking. Next review commercial queries, creative and offers. Compare attributed purchases or enquiries with store and CRM outcomes before recommending budget changes; incomplete data stays explicitly unverified.',
     proofPoints: [
       'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
       'Scaled Google PMax, Search & Meta retargeting campaigns for Jaffri Creations at historically reported 4.5× ROAS (34,900+ commercial buyer clicks)',
@@ -137,7 +139,7 @@ export const servicePagesData: ServicePageData[] = [
       },
       {
         q: 'Why work directly with you instead of a traditional digital marketing agency?',
-        a: 'The appropriate budget and scope depend on the goal, economics, baseline and measurement quality. I assess these together and agree a test before recommending expansion.'
+        a: 'You work directly with me on a defined scope and decision cadence. I agree deliverables and reporting upfront; for broader agency execution I can route you to Cartlitic separately.'
       }
     ]
   },
@@ -145,11 +147,11 @@ export const servicePagesData: ServicePageData[] = [
     slug: 'ecommerce-growth-shopify-woocommerce-amazon',
     shortName: 'Shopify, WooCommerce & Amazon Growth',
     eyebrow: 'D2C Storefront & Marketplace Scaling Services India',
-    title: 'Shopify, WooCommerce & Amazon Growth Specialist in India: Scale Your Online Store Revenue',
+    title: 'Shopify E-commerce Growth Consultant in India | WooCommerce & Amazon',
     metaTitle: 'Shopify, WooCommerce & Amazon Marketing Expert India | E-commerce Growth — Ayaz Aftab',
     metaDescription: 'Shopify, WooCommerce and Amazon growth support: catalogue quality, merchandising, paid acquisition and checkout funnel diagnosis.',
     heroSummary: 'I help D2C founders and manufacturers review Shopify, WooCommerce and Amazon Seller Central merchandising, product content and checkout friction. We agree a baseline and test improvements before expanding.',
-    keyMetricBadge: '₹7.95L+ Direct GMV • +40% Amazon Reach',
+    keyMetricBadge: '6,300 all-channel Shopify orders · GM Modular',
     targetAudience: 'Ideal for D2C brands, luxury perfume & beauty labels, fashion & apparel stores, home decor manufacturers, and omnichannel sellers across Shopify, WooCommerce, and Amazon India/Global.',
     deliverables: [
       'End-to-End Shopify & WooCommerce Store Administration, Merchandising & Speed Optimization',
@@ -161,11 +163,11 @@ export const servicePagesData: ServicePageData[] = [
     ],
     methodology: 'Paid ads and storefront conversion should be reviewed together before deciding whether to scale. I pair fast, trust-rich Shopify and WooCommerce product pages, discovery set bundles, and streamlined checkouts with keyword-indexed Amazon A+ content.',
     proofPoints: [
-      'Leading end-to-end Shopify e-commerce operations, discovery sets, and checkout CRO for Decoy Luxury Perfumes (FFACE)',
+      'GM Modular: ₹93.85 lakh storewide Shopify sales and 6,300 orders (1 Nov 2025–26 Dec 2026); distinct from ad-attributed revenue.',
       'Generated ₹7.95 Lakhs in direct GMV across WooCommerce and Amazon Seller Central for Jaffri Creations across 100+ SKUs',
-      'Increased Amazon marketplace listing discoverability by +40% and organic store traffic by +30%'
+      'Decoy Luxury: 1,390 digital-paid orders in the October and November 2026 extracts; payment status does not establish delivered profit.'
     ],
-    relatedCaseStudyIds: [1, 2],
+    relatedCaseStudyIds: [10, 11, 6, 2],
     faqs: [
       {
         q: 'Can you manage both our D2C website (Shopify/WooCommerce) and our Amazon Seller Central account?',
@@ -245,7 +247,7 @@ export const servicePagesData: ServicePageData[] = [
       'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
       'Built automated HubSpot CRM lead segmentation and nurture workflows for HICO Tax Consultant'
     ],
-    relatedCaseStudyIds: [1, 3],
+    relatedCaseStudyIds: [6, 10, 15],
     faqs: [
       {
         q: 'Why is Meta Conversions API (CAPI) and GA4 custom tracking essential before scaling ad spend?',
@@ -305,13 +307,13 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
     localOrScopeTitle: '3. Pan-India & International Google Ads Coverage',
     localOrScopeBody: 'Based in Kolkata, I manage Google Search, Shopping, Performance Max, and YouTube campaigns for D2C stores and lead-gen businesses across Delhi NCR, Mumbai, Bengaluru, Hyderabad, Pune, Chennai, Ahmedabad, Jaipur, and international markets (UAE, UK, US). Certified in Google GA4, AI-Powered Performance Ads & Shopping.',
     pricingTitle: 'Transparent Monthly Retainers & Zero Ad Markup',
-    pricingSummary: 'Monthly retainers for dedicated Google Ads management typically range from a quoted scope-specific fee (or a performance-hybrid structure for qualifying D2C brands spending ₹2L+/mo). Media spend goes directly to Google from your own billing card with ₹0 markup and 100% account ownership.',
+    pricingSummary: 'I agree a scope-specific fee, deliverables, reporting cadence and test budget before work starts. Media spend is separate and paid directly to Google through your own ad account.',
     proofPoints: [
       'Managed ₹2L/mo Google PMax & Search retargeting for Jaffri Creations at historically reported 4.5× ROAS across 34,900+ commercial clicks',
       'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
       'Delivered 9,452 reported acquisitions (historical record) with -35% CPA reduction and +20% landing page CVR lift for MTEI Services'
     ],
-    relatedCaseStudyIds: [1, 2, 3],
+    relatedCaseStudyIds: [12, 15, 2],
     relatedServiceSlugs: ['performance-marketing-meta-google-ads', 'ga4-gtm-capi-tracking-cro'],
     faqs: [
       {
@@ -328,7 +330,7 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
       },
       {
         q: 'How much does a Google Ads freelancer in India cost per month?',
-        a: 'Retainers typically fall between ₹35,000 and ₹75,000/month depending on account complexity and SKU/location count, with zero percentage markup on your Google Ads bill.'
+        a: 'I quote a management fee after reviewing monthly media spend, account complexity, product and location count, and tracking requirements. Advertising spend is separate and paid directly to Google.'
       }
     ]
   },
@@ -373,13 +375,13 @@ export const dedicatedLandingPagesData: LandingPageData[] = [
     localOrScopeTitle: '3. D2C E-commerce & High-Volume Lead Gen Across India',
     localOrScopeBody: 'My experience includes FFACE commerce accounts and acquisition work through agency and in-house roles, with campaign and store data considered separately.',
     pricingTitle: 'Clear Retainer Pricing & 100% Business Manager Ownership',
-    pricingSummary: 'Fixed monthly retainers range from a quoted scope-specific fee (plus performance-hybrid structures for D2C brands spending ₹2L+/mo). Campaigns run exclusively inside your own Meta Business Manager, with full ad creative and audience history remaining yours permanently.',
+    pricingSummary: 'I quote a dedicated scope based on spend, creative requirements and measurement gaps. You retain control of your Meta ad account and pay the platform directly.',
     proofPoints: [
       'Generated 9,452 reported acquisitions (historical record) at ₹49.86 CPL (-35% CPA reduction) and +20% landing page CVR for MTEI Services',
       'Reviewed campaign delivery, product catalogues and store measurement across professional FFACE engagements.',
       'Executed Shopify discovery-set offers and catalog dynamic ads driving repeat luxury orders and dealer demand'
     ],
-    relatedCaseStudyIds: [1, 3, 2],
+    relatedCaseStudyIds: [5, 13, 6, 7],
     relatedServiceSlugs: ['performance-marketing-meta-google-ads', 'ecommerce-growth-shopify-woocommerce-amazon'],
     faqs: [
       {
@@ -1329,7 +1331,7 @@ const Services = () => (
           const service=serviceEditorial[i];
           return <article className="editorial-service" key={sp.slug}>
             <span className="service-seq">0{i+1}</span>
-            <div className="editorial-service-title"><h3><a href={`/services/${sp.slug}`}>{service.title}</a></h3><p>{service.description}</p></div>
+            <div className="editorial-service-title"><h3><a href={`/services/${sp.slug}`}>{service.title}</a></h3><p>{service.description}</p>{i===0&&<p className="service-channel-links"><a href="/google-ads-freelancer-india">Google Ads specialist ↗</a> · <a href="/meta-ads-freelancer-india">Meta Ads specialist ↗</a></p>}</div>
             <ul>{service.list.map(x=><li key={x}>{x}</li>)}</ul>
             <a id={`service-pillar-${sp.slug}`} href={`/services/${sp.slug}`} className="service-arrow" aria-label={`Explore ${service.title}`}>↗</a>
           </article>
@@ -1801,18 +1803,22 @@ const FAQSection = () => (
   </section>
 );
 
-const Footer = () => {
+const defaultInquiryForPath = (path:string) => path==='/resume' ? 'Executive Growth Lead / Full-Time Opportunity' : path.includes('ecommerce-growth') ? 'Shopify, WooCommerce & Amazon Revenue Growth' : path.includes('tracking-cro') ? 'Website CRO & GA4 / GTM / Meta CAPI Setup' : path.includes('seo-local') ? 'SEO, Local Google Maps & YouTube Ranking' : 'Google Ads & Meta Ads Scaling (Leads & Sales)';
+const Footer = ({currentPath}: {currentPath:string}) => {
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
     email: '',
-    inquiryType: 'Google Ads & Meta Ads Scaling (Leads & Sales)',
+    inquiryType: defaultInquiryForPath(currentPath),
     website: '',
     monthlyBudget: '',
     timeline: '',
     message: ''
   });
   const [statusMessage, setStatusMessage] = useState('');
+  const touched = useRef(false);
+  useEffect(()=>{if(!touched.current)setFormData(prev=>({...prev,inquiryType:defaultInquiryForPath(currentPath)}));},[currentPath]);
+  const sourceContext = `\nSource page: ${currentPath}`;
   const isRecruiter = formData.inquiryType === 'Executive Growth Lead / Full-Time Opportunity';
   const projectContext = () => isRecruiter ? '' : `\nWebsite: ${formData.website || 'Not provided'}\nMonthly media budget: ${formData.monthlyBudget || 'Not provided'}\nStart timeline: ${formData.timeline || 'Not provided'}`;
   const [copiedEmail, setCopiedEmail] = useState(false);
@@ -1821,6 +1827,7 @@ const Footer = () => {
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
   ) => {
     const { name, value } = e.target;
+    touched.current=true;
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
@@ -1833,7 +1840,7 @@ const Footer = () => {
   };
 
   const handleWhatsAppSend = () => {
-    const text = `Hi Ayaz, I found your personal portfolio.\nName: ${formData.name || 'Not provided'}\nPhone: ${formData.phone || 'Not provided'}\nEnquiry: ${formData.inquiryType}${projectContext()}\nDetails: ${formData.message || 'I would like to discuss the next step.'}`;
+    const text = `Hi Ayaz, I found your personal portfolio.\nName: ${formData.name || 'Not provided'}\nPhone: ${formData.phone || 'Not provided'}\nEnquiry: ${isRecruiter?'Recruitment':'Consulting'} | ${formData.inquiryType}${sourceContext}${projectContext()}\nDetails: ${formData.message || 'I would like to discuss the next step.'}`;
     window.open(`https://wa.me/919263588321?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
   };
 
@@ -1855,7 +1862,7 @@ const Footer = () => {
     }
 
     const subject = `[Ayaz Portfolio | ${isRecruiter ? 'Recruitment' : 'Consulting'}] ${formData.inquiryType} — ${formData.name}`;
-    const body = `Name: ${formData.name}\nPhone / WhatsApp: ${formData.phone || 'Not provided'}\nEmail: ${formData.email}\nEngagement Type: ${formData.inquiryType}${projectContext()}\n\nProject / Role Details:\n${formData.message}`;
+    const body = `Name: ${formData.name}\nPhone / WhatsApp: ${formData.phone || 'Not provided'}\nEmail: ${formData.email}\nEngagement Type: ${formData.inquiryType}${sourceContext}${projectContext()}\n\nProject / Role Details:\n${formData.message}`;
     const mailtoLink = `mailto:ayazaftab9@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
     if (nativeEvent?.agentInvoked && typeof nativeEvent.respondWith === 'function') {
@@ -1884,10 +1891,10 @@ const Footer = () => {
             </p>
 
             <p className="footer-agency-route"><strong>Looking for an agency?</strong> I founded <a href="https://cartlitic.com/">Cartlitic</a>. <a href="https://cartlitic.com/contact?utm_source=ayaz_portfolio&amp;utm_medium=referral&amp;utm_campaign=organic_consulting&amp;utm_content=footer_agency#website-enquiry">Request a Cartlitic project review ↗</a>.</p>
-            <p className="footer-agency-route"><strong>Recruiting?</strong> <a href="/resume">View my experience and résumé ↗</a> or select the full-time opportunity option below.</p>
+            <p className="footer-agency-route"><strong>Recruiting?</strong> <a href="/resume">View my experience and résumé ↗</a> or select the full-time opportunity option below. On the résumé page the recruiter option is preselected.</p>
             <div className="contact-direct-bar">
               <a
-                href={WHATSAPP_URL}
+                href={`https://wa.me/919263588321?text=${encodeURIComponent(`Hi Ayaz, I found your personal portfolio. Enquiry: ${isRecruiter?'Recruitment':'Consulting'}. Source page: ${currentPath}`)}`}
                 id="footer-whatsapp-direct"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -2279,6 +2286,38 @@ const ProjectModal = ({ project, onClose }: { project: Project | null; onClose: 
   );
 };
 
+const acquisitionGuides: Record<string, {title:string; text:string; links:[string,string][]}> = {
+ 'google-ads-freelancer-india': {title:'What I check in a Google Ads account before increasing spend',text:'Start with the search term report, brand versus non-brand demand, Shopping feed readiness and actual conversion actions. For ecommerce, compare tracked purchase value with store orders and contribution after returns. For lead generation, separate click-to-call or WhatsApp-button clicks from qualified leads. The review produces a measurement baseline, a list of waste or tracking issues, and a prioritised test plan.',links:[['/case-studies/zerya-google-ads-case-study','Google Ads vs Shopify attribution: Zerya'],['/case-studies/special-minds-google-meta-case-study','Google Ads conversion actions: Special Minds'],['/services/ga4-gtm-capi-tracking-cro','Conversion tracking audit']]},
+ 'meta-ads-freelancer-india': {title:'What I check in a Meta Ads account before increasing spend',text:'Review delivery and recent changes first, then look at CPA, frequency, CTR, creative breadth and the offer. For D2C, compare attributed purchases and spend across the same dates, then reconcile orders, returns and contribution. For WhatsApp and form campaigns, measure valid, qualified and converted enquiries separately instead of treating each message as a sale.',links:[['/case-studies/sudipti-sarees-meta-ads-case-study','Sudipti Sarees: full-report versus selected-row ROAS'],['/case-studies/classy-couture-meta-ads-case-study','Classy Couture: enquiry cost comparison'],['/services/ecommerce-growth-shopify-woocommerce-amazon','Shopify and checkout optimisation']]},
+ 'ecommerce-growth-shopify-woocommerce-amazon': {title:'Where the Shopify growth review starts',text:'Compare product-level traffic, add-to-cart and checkout reach with store sales, paid orders, returns and delivery. A high ad-platform ROAS can still hide unprofitable orders. Review catalogue quality, product-page trust, delivery information, checkout friction and merchandising before deciding what to test. For Amazon and WooCommerce, define channel-specific economics rather than combine unlike reports.',links:[['/case-studies/gm-modular-commerce-case-study','GM Modular: Shopify sales and Meta attribution'],['/case-studies/decoy-luxury-digital-orders-case-study','Decoy Luxury: paid digital orders'],['/case-studies/whispering-weaves-ecommerce-funnel-audit','Whispering Weaves: cart-to-checkout signals']]},
+ 'ga4-gtm-capi-tracking-cro': {title:'How to tell whether tracking is costing you good decisions',text:'Map each event to a real action: product view, cart, checkout, paid order, form submission or qualified enquiry. Check test events, browser/server deduplication and consent before using the signals for bidding. Compare reporting windows and business records; missing conversion values or repeated events must be flagged, not filled in.',links:[['/case-studies/whispering-weaves-ecommerce-funnel-audit','Funnel-event comparison'],['/case-studies/special-minds-google-meta-case-study','WhatsApp-click conversion breakdown'],['/google-ads-freelancer-india','Google Ads management']]},
+ 'seo-local-seo-youtube-growth': {title:'What useful organic growth looks like',text:'Start with Search Console coverage, crawlability and real search terms. Assign a clear intent to each service or collection page, link it from related first-hand work, and measure conversion intent separately from raw visits. For local search, maintain accurate business information and measure calls, directions and site visits separately. Rankings and AI citations are not guaranteed.',links:[['/case-studies/jaffri-creations-youtube-seo-organic-growth','YouTube organic discovery case'],['/digital-marketing-freelancer-in-kolkata','Local digital marketing services']]},
+};
+const AcquisitionGuide = ({slug}: {slug:string}) => {
+ const guide=acquisitionGuides[slug]; if(!guide) return null;
+ return <section className="modal-section acquisition-guide" aria-label="Decision guide"><h2 className="modal-section-title">{guide.title}</h2><p>{guide.text}</p><ul className="service-list">{guide.links.map(([url,label])=><li key={url} className="service-list-item"><a href={url}>{label}</a></li>)}</ul><a href="#contact" className="btn btn-secondary">Discuss your account or store ↗</a></section>;
+};
+const caseServiceLink = (p:Project):[string,string] => [12,15].includes(p.id) ? ['/google-ads-freelancer-india','Google Ads management in India'] : [5,7,8,9,13,16,17,18].includes(p.id) ? ['/meta-ads-freelancer-india','Meta Ads management in India'] : p.category==='seo' ? ['/services/seo-local-seo-youtube-growth','SEO and organic discovery'] : ['/services/ecommerce-growth-shopify-woocommerce-amazon','Shopify and e-commerce growth consulting'];
+const caseDecisions:Record<number,string> = {
+ 1:'The FFACE commerce reports describe two brands with separate media and storefront economics. Review each product category and account independently; do not combine Shopify sales and Meta-attributed revenue.',
+ 2:'The reported ₹7.95 lakh direct WooCommerce and Amazon GMV is a historical career result, not a forecast. Reconcile pricing, catalogue availability and order costs on each channel before selecting a new test.',
+ 3:'The historical acquisition record is useful for the design of an enquiry funnel, but the original period was not independently reverified. For a new account, capture valid leads and consult bookings with a consistent time window.',
+ 4:'Organic video views reflect discovery, not necessarily orders. Compare search terms, thumbnail click-through and meaningful viewing behaviour before deciding which product demonstration to develop next.',
+ 5:'December conversations rose from 409 to 474 while the shown media spend decreased from ₹5,095.45 to ₹3,785.14. The comparable cost per conversation fell 35.9%; ask the sales team whether conversation quality kept pace.',
+ 7:'City-specific messaging matters for a premium kitchen purchase. Compare the same form objective and media cost by location, then verify the actual city and enquiry quality before passing results to the sales team.',
+ 8:'The historical messaging and Dubai-form benchmarks represent different objectives. Compare each against its own cost and qualification baseline; do not add the event types together.',
+ 9:'The 1,982 conversation starts cover matched messaging clients in a 23-day rollup, not all objectives in the 21-client tracker. Use the relevant client and event definition, then reconcile CRM dispositions.',
+ 14:'The historical Fabriq Meta value/spend ratio was 0.44×. The Shopify snapshot has a different period. Investigate attribution and unit economics without combining them into a false return figure.',
+ 16:'Mayabini conversations increased from 34 to 339, but the cost per start also rose from ₹7.16 to ₹10.89. Compare valid and converted conversations before deciding whether the additional spend was worth it.',
+ 17:'Sahasra cost per conversation fell from ₹24.19 to ₹12.93 while starts fell from 72 to 61. Lower unit cost alone does not establish better quality; check genuine buyer feedback.',
+ 18:'Poppy Petals grew conversations from 102 to 160 with cost per start moving from ₹18.46 to ₹18.98. Validate order conversion and contribution rather than assume the higher volume is profitable.',
+ 10:'Storewide sales of ₹93.85 lakh cannot be divided by Meta spend to infer ad ROAS. Use the separately reported ₹78.24 lakh Meta value and ₹56.41 lakh all-objective spend (1.39×), then check delivered contribution before scaling.',
+ 11:'October and November digital-paid orders total 950 + 440 = 1,390. Payment adoption is not a delivery or profit measure. Confirm payment fees, returns and contribution by order before calling a promotion successful.',
+ 12:'The historical Google value/spend ratio was $5,839.20 ÷ $5,420 = 1.08×, compared with $5,145.40 ÷ $5,420 = 0.95× from the separate UTM reconciliation. Review measurement gaps; neither ratio is net profit.',
+ 13:'The full reporting ratio was ₹5,64,307.24 ÷ ₹2,06,754.14 = 2.73×. The purchase-positive subset was 4.27×; excluding spend on unsuccessful rows would overstate the full report.',
+ 6:'Checkout events per cart event fell from 45 ÷ 126 (35.7%) to 22 ÷ 146 (15.1%). These are event-count ratios, not unique visitor conversion rates. Validate checkout errors, payment and delivery friction, and purchase event quality.',
+ 15:'162 WhatsApp-button clicks and 2 sign-ups make up 164 Google conversion actions. Do not call these 164 qualified leads. Track actual sent messages and accepted enquiries before changing bids.',
+};
 const CaseStudyPage = ({ project }: { project: Project }) => {
   const relatedProjects = projectsData.filter((p) => p.id !== project.id).sort((a,b) => Number(b.category === project.category) - Number(a.category === project.category)).slice(0,4);
 
@@ -2357,6 +2396,11 @@ const CaseStudyPage = ({ project }: { project: Project }) => {
                 </tbody></table></div><p className="client-results-note">{project.evidence.note}</p>
                 {project.id===9 && <><h3>Client-by-client reporting coverage</h3><div className="client-results-table-wrap" tabIndex={0} role="region" aria-label="21 client reporting rows"><table className="client-results-table"><thead><tr>{['Client','Result type','Nov results','Dec results','Nov cost','Dec cost','Period'].map(c=><th key={c}>{c}</th>)}</tr></thead><tbody>{clientLedger.map(([name,...values])=><tr key={name}><th scope="row">{name}</th>{values.map((v,i)=><td key={i}>{v}</td>)}</tr>)}</tbody></table></div><p className="client-results-note">A dash means no verified comparable figure, not zero. Results have different objectives and cannot be added together.</p></>}
               </section>}
+              <section className="modal-section acquisition-guide" aria-label="Decision for the next test">
+                <h2 className="modal-section-title">What this means for the next test</h2>
+                <p>{caseDecisions[project.id] || 'Keep the reported objective, period and outcome separate from business results. Confirm qualification or delivered orders before assigning revenue impact and changing budget.'}</p>
+                <a href={caseServiceLink(project)[0]}>{caseServiceLink(project)[1]}</a>
+              </section>
               {project.visuals.length>0 && <div className="modal-section" style={{ marginTop: '2rem', marginBottom: 0 }}>
                 <h2 className="modal-section-title">Campaign Performance Visuals</h2>
                 <div className="visuals-stack">
@@ -2388,7 +2432,7 @@ const CaseStudyPage = ({ project }: { project: Project }) => {
                 </ul>
 
                 <div style={{ marginTop: '1.5rem', paddingTop: '1.25rem', borderTop: '1px solid var(--border-subtle)', display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
-                  <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp" style={{ width: '100%' }}>
+                  <a href={enquiryWhatsApp('/case-studies/'+project.slug)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp" style={{ width: '100%' }}>
                     <Icon name="whatsapp" size={16} />
                     <span>Book a Consultation</span>
                   </a>
@@ -3020,7 +3064,7 @@ const ServiceLandingPage = ({ service }: { service: ServicePageData }) => {
               <span>Request a project review</span>
               <Icon name="arrow-right" size={15} />
             </a>
-            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp">
+            <a href={enquiryWhatsApp('/services/'+service.slug)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp">
               <Icon name="whatsapp" size={16} />
               <span>Book a Consultation</span>
             </a>
@@ -3058,6 +3102,7 @@ const ServiceLandingPage = ({ service }: { service: ServicePageData }) => {
                 <p>{service.targetAudience}</p>
               </div>
 
+              <AcquisitionGuide slug={service.slug}/>
               <div className="modal-section" style={{ marginBottom: 0 }}>
                 <h2 className="modal-section-title">4. Service-Specific FAQs</h2>
                 <div className="faq-list" style={{ marginTop: '1rem' }}>
@@ -3091,7 +3136,7 @@ const ServiceLandingPage = ({ service }: { service: ServicePageData }) => {
                 </ul>
 
                 <div style={{ marginTop: '1.5rem', paddingTop: '1.25rem', borderTop: '1px solid var(--border-subtle)', display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
-                  <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp" style={{ width: '100%' }}>
+                  <a href={enquiryWhatsApp('/services/'+service.slug)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp" style={{ width: '100%' }}>
                     <Icon name="whatsapp" size={16} />
                     <span>Book a Consultation</span>
                   </a>
@@ -3208,7 +3253,7 @@ const DedicatedLandingPage = ({ page }: { page: LandingPageData }) => {
               <Icon name="arrow-right" size={15} />
             </a>
             <a
-              href={WHATSAPP_URL}
+              href={enquiryWhatsApp('/'+page.slug)}
               id={`landing-${page.slug}-whatsapp-cta`}
               target="_blank"
               rel="noopener noreferrer"
@@ -3276,6 +3321,7 @@ const DedicatedLandingPage = ({ page }: { page: LandingPageData }) => {
                 <p>{page.localOrScopeBody}</p>
               </div>
 
+              <AcquisitionGuide slug={page.slug}/>
               <div className="modal-section pricing-transparency-box">
                 <div className="legal-summary-badge">
                   <Icon name="check-circle" size={15} />
@@ -3318,7 +3364,7 @@ const DedicatedLandingPage = ({ page }: { page: LandingPageData }) => {
                 </ul>
 
                 <div style={{ marginTop: '1.5rem', paddingTop: '1.25rem', borderTop: '1px solid var(--border-subtle)', display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
-                  <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp" style={{ width: '100%' }}>
+                  <a href={enquiryWhatsApp('/'+page.slug)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp" style={{ width: '100%' }}>
                     <Icon name="whatsapp" size={16} />
                     <span>WhatsApp: +91 9263588321</span>
                   </a>
@@ -3681,7 +3727,7 @@ export const App = ({ initialPath }: { initialPath?: string } = {}) => {
           )}
         </div>
       </main>
-      <Footer />
+      <Footer currentPath={currentPath}/>
       {selectedProject && <ProjectModal project={selectedProject} onClose={handleCloseModal} />}
       <Analytics />
     </>
